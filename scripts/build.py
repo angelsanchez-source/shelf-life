@@ -500,8 +500,12 @@ def build_index(editions):
                     "url": story["url"],
                     "haystack": haystack,
                 })
+    # Derived purely from the stored editions, with no wall-clock timestamp, so
+    # rebuilding an unchanged set of editions produces a byte-identical file and
+    # never makes a no-op commit.
     return {
-        "generated": dt.datetime.now(tz=ET).isoformat(),
+        "latest": editions[0]["date"] if editions else None,
+        "count": len(editions),
         "editions": [
             {"date": ed["date"], "edition": ed["edition"],
              "headline": ed["big_one"]["headline"],
