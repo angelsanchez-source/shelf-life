@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Shelf Life daily builder.
+
+  A LaunchAgent, not a LaunchDaemon: it must run inside Angel's logged-in
+  session, because that is where the Claude Code subscription login lives.
+
+  Install:
+    cp launchd/com.shelflife.daily.plist ~/Library/LaunchAgents/
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.shelflife.daily.plist
+
+  Run it now:
+    launchctl kickstart -p gui/$(id -u)/com.shelflife.daily
+
+  Absolute paths everywhere: launchd does not load the shell's PATH.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.shelflife.daily</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/namanaclaw/Documents/shelf-life/scripts/run_daily.sh</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/namanaclaw/Documents/shelf-life</string>
+
+  <!-- 5:00 AM local. A successful 5:00 run makes the 7:00 retry a no-op. -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict>
+      <key>Hour</key><integer>5</integer>
+      <key>Minute</key><integer>0</integer>
+    </dict>
+    <dict>
+      <key>Hour</key><integer>7</integer>
+      <key>Minute</key><integer>0</integer>
+    </dict>
+  </array>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>TZ</key>
+    <string>America/New_York</string>
+    <key>HOME</key>
+    <string>/Users/namanaclaw</string>
+  </dict>
+
+  <!-- run_daily.sh tees its own dated log; these catch anything before that. -->
+  <key>StandardOutPath</key>
+  <string>/Users/namanaclaw/Library/Logs/shelf-life/launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/namanaclaw/Library/Logs/shelf-life/launchd.err.log</string>
+
+  <!-- If the mini was asleep or off at 5:00, run as soon as it is back. -->
+  <key>RunAtLoad</key>
+  <false/>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>LowPriorityIO</key>
+  <false/>
+  <key>Nice</key>
+  <integer>0</integer>
+</dict>
+</plist>

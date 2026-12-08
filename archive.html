@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shelf Life — Morning Brand Briefing</title>
+<style>
+  :root {
+    --paper: #FBF9F4;
+    --card: #FFFFFF;
+    --ink-strong: #0E0D0A;
+    --ink: #23211C;
+    --ink-soft: #6B675C;
+    --line: #E4E0D4;
+    --tag-red: #C93A2B;
+    --tag-red-ink: #FFFFFF;
+    --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7;
+    --note: #FFF6D8;
+    --note-edge: #E8D89A;
+    --chip-bg: #F1EEE4;
+  }
+
+  html { background: var(--paper); }
+  body {
+    font-family: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    margin: 0;
+    padding: 0 20px 64px;
+  }
+  .sheet { max-width: 680px; margin: 0 auto; }
+
+  header { padding: 40px 0 20px; border-bottom: 3px solid var(--ink); }
+  .demo-band {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--tag-red);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: "Futura", "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    line-height: 1;
+    color: var(--ink-strong);
+  }
+  h1 .accent { color: var(--tag-red); }
+  .tagline { font-size: 15px; color: var(--ink-soft); font-style: italic; margin: 0; }
+  .dateline {
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  .shelf-tag {
+    display: inline-flex; align-items: stretch;
+    margin: 44px 0 16px;
+    border: 1.5px solid var(--ink);
+    background: var(--card);
+  }
+  .shelf-tag .price {
+    background: var(--tag-red); color: var(--tag-red-ink);
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; padding: 6px 10px;
+    letter-spacing: 0.06em;
+  }
+  .shelf-tag .name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    display: flex; align-items: center; padding: 6px 12px;
+    color: var(--ink-strong);
+  }
+  .shelf-tag .barcode {
+    width: 34px; margin: 5px 8px 5px 0;
+    background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px);
+  }
+
+  .big {
+    background: var(--card); border: 1.5px solid var(--ink);
+    padding: 26px 28px 24px;
+    box-shadow: 5px 5px 0 var(--line);
+  }
+  .big h2 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 26px; line-height: 1.15;
+    margin: 10px 0 12px; text-wrap: balance;
+    color: var(--ink-strong);
+  }
+  .big p { margin: 0 0 12px; font-size: 15.5px; }
+  .kicker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--chip-bg); color: var(--ink-soft);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip.hot { background: var(--tag-red); color: var(--tag-red-ink); }
+  .chip.leaf { background: var(--leaf-soft); color: var(--leaf); }
+  .why {
+    border-left: 3px solid var(--tag-red);
+    padding: 2px 0 2px 14px; margin: 16px 0 0;
+    font-size: 14.5px;
+  }
+  .why b { color: var(--tag-red); font-family: "Futura", sans-serif; letter-spacing: 0.08em; font-size: 12px; text-transform: uppercase; }
+
+  .hit { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .hit:last-of-type { border-bottom: none; }
+  .hit h3 { font-size: 16.5px; margin: 0 0 5px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hit p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-soft); }
+  .hit .src {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--leaf); text-decoration: none;
+  }
+  .hit .src:hover, .hit .src:focus-visible { text-decoration: underline; }
+
+  .pattern {
+    background: var(--leaf-soft); border: 1.5px solid var(--leaf);
+    padding: 20px 24px;
+  }
+  .pattern h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 14px;
+    color: var(--leaf); margin: 0 0 8px;
+  }
+  .pattern p { margin: 0 0 10px; font-size: 14.5px; }
+  .tally {
+    font-family: "SF Mono", Menlo, monospace; font-size: 12.5px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .tally li { padding: 3px 0; }
+  .tally .d { color: var(--ink-soft); }
+
+  .note-card {
+    background: var(--note); border: 1px solid var(--note-edge);
+    padding: 20px 24px; transform: rotate(-0.4deg);
+  }
+  .note-card h3 {
+    font-family: "Futura", sans-serif; text-transform: uppercase;
+    letter-spacing: 0.1em; font-size: 13px; margin: 0 0 8px;
+    color: var(--ink-strong);
+  }
+  .note-card p { margin: 0; font-size: 15px; font-style: italic; }
+
+  .structure {
+    margin-top: 14px;
+    background: var(--card); border: 1.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--line);
+    padding: 20px 24px;
+  }
+  .structure-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 4px;
+  }
+  .structure-head h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; margin: 0;
+    color: var(--ink-strong);
+  }
+  .deal-btn {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--tag-red); color: var(--tag-red-ink);
+    border: 1.5px solid var(--ink);
+    padding: 7px 14px; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .deal-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--line); }
+  .deal-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--line); }
+  .deal-btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .structure-name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 21px; margin: 12px 0 2px; color: var(--ink-strong);
+  }
+  .structure-fit { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0 0 12px; }
+  .beats { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
+  .beats li {
+    counter-increment: beat;
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 7px 0; border-top: 1px dashed var(--line);
+    font-size: 14.5px;
+  }
+  .beats li::before {
+    content: counter(beat, decimal-leading-zero);
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; color: var(--tag-red); flex: 0 0 auto;
+  }
+  .beats b { color: var(--ink-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .structure.dealing .deal-body { animation: deal 0.28s ease; }
+    @keyframes deal {
+      from { opacity: 0; transform: translateY(6px) rotate(-0.5deg); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  footer {
+    margin-top: 52px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11.5px; color: var(--ink-soft);
+    border-top: 2px dashed var(--line);
+    padding-top: 18px;
+  }
+  footer .row { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  footer .total { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; color: var(--ink); }
+  a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { .note-card { transform: none; } }
+</style>
+<style>
+  /* Archive-only additions. The base sheet above is untouched. */
+  .arch-intro { font-size: 15px; color: var(--ink-soft); margin: 0 0 18px; }
+  .search-wrap { margin: 10px 0 0; }
+  .search-wrap label {
+    display: block;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--ink-soft); margin-bottom: 6px;
+  }
+  #q {
+    width: 100%; box-sizing: border-box;
+    font-family: "SF Mono", Menlo, monospace; font-size: 14px;
+    color: var(--ink); background: var(--card);
+    border: 1.5px solid var(--ink); border-radius: 0;
+    padding: 11px 13px; -webkit-appearance: none;
+  }
+  #q:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .search-meta {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11.5px;
+    color: var(--ink-soft); margin-top: 8px; min-height: 1.2em;
+  }
+  .row-ed { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .row-ed:last-of-type { border-bottom: none; }
+  .row-ed .meta {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11.5px;
+    color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 4px 14px;
+  }
+  .row-ed h3 { font-size: 16.5px; margin: 6px 0 8px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .row-ed h3 a { text-decoration: none; }
+  .row-ed h3 a:hover, .row-ed h3 a:focus-visible { text-decoration: underline; }
+  .row-ed .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hitline { padding: 14px 2px; border-bottom: 1px solid var(--line); }
+  .hitline:last-of-type { border-bottom: none; }
+  .hitline .meta {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 4px 12px;
+  }
+  .hitline h4 { font-size: 15.5px; margin: 5px 0 4px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hitline p { margin: 0 0 7px; font-size: 14px; color: var(--ink-soft); }
+  .hitline .where { font-family: "SF Mono", Menlo, monospace; font-size: 11px; color: var(--leaf); text-decoration: none; }
+  .hitline .where:hover, .hitline .where:focus-visible { text-decoration: underline; }
+  .brands { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0; padding: 0; list-style: none; }
+  .brands li { margin: 0; }
+  .brands button {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11.5px;
+    background: var(--chip-bg); color: var(--ink); border: 1px solid var(--line);
+    padding: 5px 10px; border-radius: 999px; cursor: pointer;
+  }
+  .brands button:hover { border-color: var(--ink); }
+  .brands button:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .brand-letter {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    letter-spacing: 0.12em; color: var(--tag-red); margin: 16px 0 7px;
+  }
+  .brand-letter:first-of-type { margin-top: 0; }
+  .empty { font-size: 14.5px; color: var(--ink-soft); font-style: italic; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="demo-band">▸ Compiled from live trade feeds · refreshed every morning</div>
+    <h1>Shelf<span class="accent">/</span>Life</h1>
+    <p class="tagline">Your morning walk down the aisle — brand moves, the day they happen.</p>
+    <div class="dateline">
+      <span>THE ARCHIVE</span>
+      <span>1 EDITIONS</span>
+      <span>DEC 07</span>
+    </div>
+    <nav class="dateline" style="margin-top:12px" aria-label="Editions"><a href="index.html">Latest edition →</a></nav>
+  </header>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">LOOK</span><span class="name">Search the aisles</span><span class="barcode"></span></div>
+
+  <p class="arch-intro">Search every edition by brand, headline, summary or tag.</p>
+
+  <div class="search-wrap">
+    <label for="q">Brand, headline or tag</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Nostalgia play, Heinz, rebrand">
+    <p class="search-meta" id="searchMeta" aria-live="polite"></p>
+  </div>
+
+  <section id="resultsSection" hidden>
+    <div class="shelf-tag" aria-hidden="true"><span class="price">HITS</span><span class="name">Matching stories</span><span class="barcode"></span></div>
+    <div id="results"></div>
+  </section>
+
+  <section id="listSection">
+    <div class="shelf-tag" aria-hidden="true"><span class="price">ALL</span><span class="name">Every edition</span><span class="barcode"></span></div>
+    <article class="row-ed">
+      <div class="meta"><span>Dec 7, 2026</span><span>Nº 125</span><span>READ ≈ 6 MIN</span><span>9 STORIES</span></div>
+      <h3><a href="editions/2026-12-07.html">Dove Buys the Most Expensive 30 Seconds in America to Show You Strangers</a></h3>
+      <div class="chips"><span class="chip hot">Whose Face Is It Anyway</span> <span class="chip">Heritage Defense</span> <span class="chip">Super Bowl</span></div>
+    </article>
+
+    <div class="shelf-tag" aria-hidden="true"><span class="price">A–Z</span><span class="name">Brands on the shelf</span><span class="barcode"></span></div>
+    <p class="brand-letter">B</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Base Design">Base Design <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">C</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="CAA">CAA <span class="d">1</span></button></li>
+      <li><button type="button" data-brand="Comscore">Comscore <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">D</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Dove">Dove <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">E</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Entertainment Tonight">Entertainment Tonight <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">H</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Hinge">Hinge <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">O</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Ogilvy">Ogilvy <span class="d">1</span></button></li>
+      <li><button type="button" data-brand="Olaplex">Olaplex <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">R</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Ro">Ro <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">S</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Supergoop">Supergoop <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">U</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Unilever">Unilever <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">V</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="Visa">Visa <span class="d">1</span></button></li>
+    </ul>
+    <p class="brand-letter">W</p>
+    <ul class="brands">
+      <li><button type="button" data-brand="WPP Media">WPP Media <span class="d">1</span></button></li>
+    </ul>
+  </section>
+
+  <footer>
+    <div class="row"><span>EDITIONS ON FILE</span><span>1</span></div>
+    <div class="row"><span>BRANDS TRACKED</span><span>13</span></div>
+    <div class="row total"><span>LATEST</span><span>Nº 125 · Dec 7, 2026</span></div>
+    <div class="row"><span>*** SHELF LIFE · THE BACK CATALOGUE ***</span><span></span></div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var q = document.getElementById("q");
+  var results = document.getElementById("results");
+  var resultsSection = document.getElementById("resultsSection");
+  var listSection = document.getElementById("listSection");
+  var meta = document.getElementById("searchMeta");
+  var stories = [];
+  var ready = false;
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  fetch("data/index.json", { cache: "no-cache" })
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+    .then(function (data) {
+      stories = (data && data.stories) || [];
+      ready = true;
+      if (q.value.trim()) { run(); }
+    })
+    .catch(function () {
+      meta.textContent = "Search index unavailable — browse the full list below.";
+    });
+
+  function score(story, terms) {
+    var hay = story.haystack;
+    for (var i = 0; i < terms.length; i++) {
+      if (hay.indexOf(terms[i]) === -1) { return 0; }
+    }
+    var brandHit = 0;
+    var brands = (story.brands || []).join(" ").toLowerCase();
+    for (var j = 0; j < terms.length; j++) {
+      if (brands.indexOf(terms[j]) !== -1) { brandHit = 1; break; }
+    }
+    return 1 + brandHit;
+  }
+
+  function render(matches) {
+    if (!matches.length) {
+      results.innerHTML = '<p class="empty">Nothing on the shelf for that one.</p>';
+      return;
+    }
+    var html = matches.map(function (s) {
+      var chips = (s.chips || []).map(function (c) {
+        return '<span class="chip' + (c.hot ? " hot" : "") + '">' + esc(c.label) + "</span>";
+      }).join(" ");
+      var brands = (s.brands || []).length
+        ? '<span>' + esc((s.brands || []).join(" · ")) + "</span>" : "";
+      return '<article class="hitline">' +
+        '<div class="meta"><span>' + esc(s.date_label) + "</span>" +
+        "<span>Nº " + esc(s.edition) + "</span>" +
+        "<span>" + esc(s.section) + "</span>" + brands + "</div>" +
+        "<h4>" + esc(s.headline) + "</h4>" +
+        (s.summary ? "<p>" + esc(s.summary) + "</p>" : "") +
+        '<div class="row-ed chips" style="padding:0;border:none">' + chips +
+        ' <a class="where" href="editions/' + esc(s.date) + '.html">read that edition ↗</a>' +
+        (s.url ? ' <a class="where" href="' + esc(s.url) + '" rel="noopener nofollow">source ↗</a>' : "") +
+        "</div></article>";
+    }).join("");
+    results.innerHTML = html;
+  }
+
+  function run() {
+    var raw = q.value.trim().toLowerCase();
+    if (!raw) {
+      resultsSection.hidden = true;
+      listSection.hidden = false;
+      meta.textContent = "";
+      return;
+    }
+    if (!ready) { meta.textContent = "Loading the index…"; return; }
+    var terms = raw.split(/\s+/).filter(Boolean);
+    var matches = [];
+    for (var i = 0; i < stories.length; i++) {
+      var s = score(stories[i], terms);
+      if (s) { matches.push([s, stories[i]]); }
+    }
+    matches.sort(function (a, b) {
+      if (b[0] !== a[0]) { return b[0] - a[0]; }
+      return a[1].date < b[1].date ? 1 : -1;
+    });
+    var only = matches.map(function (m) { return m[1]; });
+    var eds = {};
+    only.forEach(function (s) { eds[s.date] = 1; });
+    meta.textContent = only.length
+      ? only.length + (only.length === 1 ? " story" : " stories") +
+        " across " + Object.keys(eds).length +
+        (Object.keys(eds).length === 1 ? " edition" : " editions")
+      : "No matches.";
+    render(only);
+    resultsSection.hidden = false;
+    listSection.hidden = true;
+  }
+
+  var timer = null;
+  q.addEventListener("input", function () {
+    clearTimeout(timer);
+    timer = setTimeout(run, 110);
+  });
+
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target.closest && ev.target.closest("[data-brand]");
+    if (!btn) { return; }
+    q.value = btn.getAttribute("data-brand");
+    q.focus();
+    run();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  if (q.value.trim()) { run(); }
+})();
+</script>
+
+</body>
+</html>
