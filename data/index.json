@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-07",
- "count": 1,
+ "latest": "2026-12-08",
+ "count": 2,
  "editions": [
+  {
+   "date": "2026-12-08",
+   "edition": 126,
+   "headline": "Wrapped Ate December, and Now Every Brand Ships a Year in Review",
+   "chips": [
+    {
+     "label": "Hand Over the Mic",
+     "hot": true
+    },
+    {
+     "label": "Category Shift",
+     "hot": false
+    },
+    {
+     "label": "Owned Data as Creative",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "edition": 125,
@@ -23,6 +42,174 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "The Big One",
+   "headline": "Wrapped Ate December, and Now Every Brand Ships a Year in Review",
+   "summary": "Marketing Brew traces how the Spotify Wrapped format stopped being a Spotify thing and became a default December move, from Strava to software tools like Embark and Granola. The interesting part is not the format, it's the economics. A recap is a campaign made entirely out of the customer's own behavior, distributed by the customer, for the price of a data pull and a design system. No talent fee, no media plan, no script. The brand supplies the template and the audience supplies the content, then posts it to their own followers and argues about it in the replies.",
+   "brands": [
+    "Spotify",
+    "Strava",
+    "Embark",
+    "Granola"
+   ],
+   "chips": [
+    {
+     "label": "Hand Over the Mic",
+     "hot": true
+    },
+    {
+     "label": "Category Shift",
+     "hot": false
+    },
+    {
+     "label": "Owned Data as Creative",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola",
+   "haystack": "wrapped ate december, and now every brand ships a year in review marketing brew traces how the spotify wrapped format stopped being a spotify thing and became a default december move, from strava to software tools like embark and granola. the interesting part is not the format, it's the economics. a recap is a campaign made entirely out of the customer's own behavior, distributed by the customer, for the price of a data pull and a design system. no talent fee, no media plan, no script. the brand supplies the template and the audience supplies the content, then posts it to their own followers and argues about it in the replies. spotify strava embark granola hand over the mic category shift owned data as creative the big one dec 8, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "AT&T Is Buying Years in Women's Sports, Not Logos",
+   "summary": "The telecom is building long-run relationships with women's sports stars. Liberty guard Sabrina Ionescu says the community can feel the difference when the support is real.",
+   "brands": [
+    "AT&T",
+    "New York Liberty"
+   ],
+   "chips": [
+    {
+     "label": "Athlete as co-author",
+     "hot": true
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/at-and-t-womens-sports-sabrina-ionescu",
+   "haystack": "at&t is buying years in women's sports, not logos the telecom is building long-run relationships with women's sports stars. liberty guard sabrina ionescu says the community can feel the difference when the support is real. at&t new york liberty athlete as co-author fresh on the shelf dec 8, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "Entertainment Tonight Finally Gives Itself a Platform Instead of a Timeslot",
+   "summary": "The show's first topic-style brand campaign lands ahead of awards season. A nightly news magazine deciding it needs a positioning, not just a habit.",
+   "brands": [
+    "Entertainment Tonight"
+   ],
+   "chips": [
+    {
+     "label": "First brand platform",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/convergent-tv/exclusive-entertainment-tonight-in-training-mode-ahead-of-awards-season/",
+   "haystack": "entertainment tonight finally gives itself a platform instead of a timeslot the show's first topic-style brand campaign lands ahead of awards season. a nightly news magazine deciding it needs a positioning, not just a habit. entertainment tonight first brand platform fresh on the shelf dec 8, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "Morgan & Morgan Keeps Sponsoring Anything With Monster in the Name",
+   "summary": "The firm added a Monster Jam truck to a sponsorship roster already organized around one word. Dumb in the best way, and impossible to miss.",
+   "brands": [
+    "Morgan & Morgan",
+    "Monster Jam"
+   ],
+   "chips": [
+    {
+     "label": "Name-pun land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/morgan-and-morgan-monster-jam-truck",
+   "haystack": "morgan & morgan keeps sponsoring anything with monster in the name the firm added a monster jam truck to a sponsorship roster already organized around one word. dumb in the best way, and impossible to miss. morgan & morgan monster jam name-pun land grab fresh on the shelf dec 8, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "Selling The Hunger Games When Dystopia Stops Reading as Escapism",
+   "summary": "Marketing Brew asks how you market a Hunger Games movie right now, which is really a question about tone control on a franchise built out of unrest.",
+   "brands": [
+    "The Hunger Games"
+   ],
+   "chips": [
+    {
+     "label": "Tone calibration",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy",
+   "haystack": "selling the hunger games when dystopia stops reading as escapism marketing brew asks how you market a hunger games movie right now, which is really a question about tone control on a franchise built out of unrest. the hunger games tone calibration fresh on the shelf dec 8, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "Let's Grow Canada Gets a Mark That Takes Its Name Literally",
+   "summary": "Caserne built a new logo and identity for Let's Grow Canada, which Brand New filed under the headline \"Growth Spurt\". You can guess the rest.",
+   "brands": [
+    "Let's Grow Canada",
+    "Caserne"
+   ],
+   "chips": [
+    {
+     "label": "Identity overhaul",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_lets_grow_canada_by_caserne.php",
+   "haystack": "let's grow canada gets a mark that takes its name literally caserne built a new logo and identity for let's grow canada, which brand new filed under the headline \"growth spurt\". you can guess the rest. let's grow canada caserne identity overhaul fresh on the shelf dec 8, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "At the Register",
+   "headline": "Nielsen Breaks Into Four Pieces and Walls Off the TV Data",
+   "summary": "Restructuring into audience measurement, analytics, Gracenote and a new AI products unit. Separating TV data is the kind of tidying that makes each unit easier to value.",
+   "brands": [
+    "Nielsen",
+    "Gracenote"
+   ],
+   "chips": [
+    {
+     "label": "Structural split",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/media/nielsen-splits-into-four-units-separating-tv-data-from-other-businesses/",
+   "haystack": "nielsen breaks into four pieces and walls off the tv data restructuring into audience measurement, analytics, gracenote and a new ai products unit. separating tv data is the kind of tidying that makes each unit easier to value. nielsen gracenote structural split at the register dec 8, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "At the Register",
+   "headline": "Google Is Hiring Someone to Put Ads Inside Gemini",
+   "summary": "A DeepMind listing for a director of GeminiApp Monetization lays out an ad system built for a chatbot. The next big ad surface answers questions.",
+   "brands": [
+    "Google",
+    "Gemini"
+   ],
+   "chips": [
+    {
+     "label": "New ad surface",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
+   "haystack": "google is hiring someone to put ads inside gemini a deepmind listing for a director of geminiapp monetization lays out an ad system built for a chatbot. the next big ad surface answers questions. google gemini new ad surface at the register dec 8, 2026"
+  },
   {
    "date": "2026-12-07",
    "date_label": "Dec 7, 2026",

@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-08",
+ "edition": 126,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Hand Over the Mic",
+    "hot": true
+   },
+   {
+    "label": "Category Shift",
+    "hot": false
+   },
+   {
+    "label": "Owned Data as Creative",
+    "hot": false
+   }
+  ],
+  "headline": "Wrapped Ate December, and Now Every Brand Ships a Year in Review",
+  "summary": "Marketing Brew traces how the Spotify Wrapped format stopped being a Spotify thing and became a default December move, from Strava to software tools like Embark and Granola. The interesting part is not the format, it's the economics. A recap is a campaign made entirely out of the customer's own behavior, distributed by the customer, for the price of a data pull and a design system. No talent fee, no media plan, no script. The brand supplies the template and the audience supplies the content, then posts it to their own followers and argues about it in the replies.",
+  "why_it_matters": "Every brand is hunting for owned, repeatable creative that doesn't need a celebrity or a media buy. The recap is the purest version: proof of usage, personalized at scale, published by the user. The risk is saturation. When everyone ships a Wrapped in the same week, the format stops being a gift and becomes homework.",
+  "take_starter": "If your brand shipped a Wrapped, what would the data actually prove about why people use you, and would you want that public?",
+  "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola",
+  "brands": [
+   "Spotify",
+   "Strava",
+   "Embark",
+   "Granola"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "AT&T Is Buying Years in Women's Sports, Not Logos",
+   "summary": "The telecom is building long-run relationships with women's sports stars. Liberty guard Sabrina Ionescu says the community can feel the difference when the support is real.",
+   "chip": {
+    "label": "Athlete as co-author",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/at-and-t-womens-sports-sabrina-ionescu",
+   "brands": [
+    "AT&T",
+    "New York Liberty"
+   ]
+  },
+  {
+   "headline": "Entertainment Tonight Finally Gives Itself a Platform Instead of a Timeslot",
+   "summary": "The show's first topic-style brand campaign lands ahead of awards season. A nightly news magazine deciding it needs a positioning, not just a habit.",
+   "chip": {
+    "label": "First brand platform",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/exclusive-entertainment-tonight-in-training-mode-ahead-of-awards-season/",
+   "brands": [
+    "Entertainment Tonight"
+   ]
+  },
+  {
+   "headline": "Morgan & Morgan Keeps Sponsoring Anything With Monster in the Name",
+   "summary": "The firm added a Monster Jam truck to a sponsorship roster already organized around one word. Dumb in the best way, and impossible to miss.",
+   "chip": {
+    "label": "Name-pun land grab",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/morgan-and-morgan-monster-jam-truck",
+   "brands": [
+    "Morgan & Morgan",
+    "Monster Jam"
+   ]
+  },
+  {
+   "headline": "Selling The Hunger Games When Dystopia Stops Reading as Escapism",
+   "summary": "Marketing Brew asks how you market a Hunger Games movie right now, which is really a question about tone control on a franchise built out of unrest.",
+   "chip": {
+    "label": "Tone calibration",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy",
+   "brands": [
+    "The Hunger Games"
+   ]
+  },
+  {
+   "headline": "Let's Grow Canada Gets a Mark That Takes Its Name Literally",
+   "summary": "Caserne built a new logo and identity for Let's Grow Canada, which Brand New filed under the headline \"Growth Spurt\". You can guess the rest.",
+   "chip": {
+    "label": "Identity overhaul",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_lets_grow_canada_by_caserne.php",
+   "brands": [
+    "Let's Grow Canada",
+    "Caserne"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Nielsen Breaks Into Four Pieces and Walls Off the TV Data",
+   "summary": "Restructuring into audience measurement, analytics, Gracenote and a new AI products unit. Separating TV data is the kind of tidying that makes each unit easier to value.",
+   "chip": {
+    "label": "Structural split",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/nielsen-splits-into-four-units-separating-tv-data-from-other-businesses/",
+   "brands": [
+    "Nielsen",
+    "Gracenote"
+   ]
+  },
+  {
+   "headline": "Google Is Hiring Someone to Put Ads Inside Gemini",
+   "summary": "A DeepMind listing for a director of GeminiApp Monetization lays out an ad system built for a chatbot. The next big ad surface answers questions.",
+   "chip": {
+    "label": "New ad surface",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
+   "brands": [
+    "Google",
+    "Gemini"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Hand Over the Mic",
+  "tracks": "Who gets to speak for a brand: real people, athletes and creators handed actual control, versus faces that can be licensed, generated and run on demand.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Dove",
+    "what": "dozens of real women in Super Bowl 61 spot"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ro",
+    "what": "gave Mindy Kaling creative control of GLP-1 campaign"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ogilvy",
+    "what": "launched AI-generated celebrity ad platform with CAA"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Publicis",
+    "what": "built a creator practice at Le Truc to elevate creators"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Comscore",
+    "what": "priced the creator gap at $50B for 2026"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "AT&T",
+    "what": "long-run deals letting women's sports stars narrate the work"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Spotify",
+    "what": "Wrapped format turns users into the campaign"
+   }
+  ],
+  "reading": "The mic keeps moving down the roster: licensed celebrity faces, then athletes on multi-year deals, then the customers themselves for free. Expect at least one major brand to build its January campaign entirely out of customer data instead of booking talent."
+ },
+ "substack_prompt": "Post idea: \"Wrapped is the cheapest brand character you can buy.\" Open with Marketing Brew's piece on how the Spotify Wrapped format became a December default well past Spotify, then make the structural argument: a recap is a campaign with no talent fee, no media plan and no script, because the customer supplies the content and then distributes it for you. Sharpen it against this week's other answers to the same question of who speaks for us: AT&T signing women's sports stars for the long haul, and the generated-celebrity platforms selling faces by the campaign. Wrapped's answer is that the customer speaks, and it costs nothing. Then land on the part CPG can't dodge: most packaged-goods brands have almost no first-party usage data to recap, so is there a credible version built on retailer or loyalty data, or is the whole format simply closed to you? Timely because recaps are shipping right now and 2027 plans get locked in January, so the question is live for about three weeks.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 6,
+   "adweek": 9,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}
