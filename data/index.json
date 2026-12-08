@@ -5,18 +5,18 @@
   {
    "date": "2026-12-08",
    "edition": 126,
-   "headline": "Wrapped Ate December, and Now Every Brand Ships a Year in Review",
+   "headline": "General Mills Is Spending Super Bowl Money on a Bee It Already Owns",
    "chips": [
     {
      "label": "Hand Over the Mic",
      "hot": true
     },
     {
-     "label": "Category Shift",
+     "label": "Brand Character",
      "hot": false
     },
     {
-     "label": "Owned Data as Creative",
+     "label": "Super Bowl 61",
      "hot": false
     }
    ]
@@ -2384,13 +2384,13 @@
    "date_label": "Dec 8, 2026",
    "edition": 126,
    "section": "The Big One",
-   "headline": "Wrapped Ate December, and Now Every Brand Ships a Year in Review",
-   "summary": "Marketing Brew traces how the Spotify Wrapped format stopped being a Spotify thing and became a default December move, from Strava to software tools like Embark and Granola. The interesting part is not the format, it's the economics. A recap is a campaign made entirely out of the customer's own behavior, distributed by the customer, for the price of a data pull and a design system. No talent fee, no media plan, no script. The brand supplies the template and the audience supplies the content, then posts it to their own followers and argues about it in the replies.",
+   "headline": "General Mills Is Spending Super Bowl Money on a Bee It Already Owns",
+   "summary": "Cheerios is going to Super Bowl 61 in February, and the face of the spot is BuzzBee, the Honey Nut Cheerios mascot. Read that again, because there are two moves stacked in one buy. The master brand is renting the equity of its own line extension's character, which quietly admits that the sub-brand's mascot is the more famous asset. And General Mills is putting the most expensive thirty seconds in advertising behind a spokesperson who has no agent, no scandal risk, no usage window and no likeness fee. Every other brand on that roster is still negotiating for a human.",
    "brands": [
-    "Spotify",
-    "Strava",
-    "Embark",
-    "Granola"
+    "Cheerios",
+    "Honey Nut Cheerios",
+    "General Mills",
+    "Super Bowl"
    ],
    "chips": [
     {
@@ -2398,146 +2398,167 @@
      "hot": true
     },
     {
-     "label": "Category Shift",
+     "label": "Brand Character",
      "hot": false
     },
     {
-     "label": "Owned Data as Creative",
+     "label": "Super Bowl 61",
      "hot": false
     }
    ],
-   "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola"
+   "url": "https://www.adweek.com/brand-marketing/honey-nut-cheerios-mascot-buzzbee-will-headline-cheerios-ad-in-the-2027-super-bowl/"
   },
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
    "edition": 126,
    "section": "Fresh on the Shelf",
-   "headline": "AT&T Is Buying Years in Women's Sports, Not Logos",
-   "summary": "The telecom is building long-run relationships with women's sports stars. Liberty guard Sabrina Ionescu says the community can feel the difference when the support is real.",
+   "headline": "Expedia Books a Seat on the Last Flight Out of Emily's Paris",
+   "summary": "A co-branded campaign timed to the show's sixth and final season, with Lily Collins touring Europe and demoing Expedia's booking tools along the way.",
    "brands": [
-    "AT&T",
-    "New York Liberty"
+    "Expedia",
+    "Netflix"
    ],
    "chips": [
     {
-     "label": "Athlete as co-author",
+     "label": "IP co-brand",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/expedia-helps-emily-in-paris-tour-europe-in-whimsical-new-ads/876656/"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "Uber Builds a Christmas Ad Around a Settings Toggle",
+   "summary": "A quiet holiday spot set to a Billie Eilish track turns Women Preferences into a Christmas Eve ride home. Product feature, told as a story, not a feature bullet.",
+   "brands": [
+    "Uber"
+   ],
+   "chips": [
+    {
+     "label": "Feature as story",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/creativity/ubers-quiet-holiday-ad-puts-women-drivers-and-riders-in-the-spotlight/"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "Taco Bell's CMO Would Like Out of the QSR Category, Please",
+   "summary": "Luis Restrepo on using fandom, music collaborations and the brand's own live events to transcend fast food entirely. The menu is becoming the merch.",
+   "brands": [
+    "Taco Bell"
+   ],
+   "chips": [
+    {
+     "label": "Category jump",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "Pinterest Says 2027 Is Beans and Glitter, and Ulta Already Bought In",
+   "summary": "The annual trends forecast landed with a two-day NYC pop-up and brand partners including Ulta and Diet Coke. The forecast is the ad unit now.",
+   "brands": [
+    "Pinterest",
+    "Ulta Beauty",
+    "Diet Coke"
+   ],
+   "chips": [
+    {
+     "label": "Forecast as ad product",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/pinterest-predicts-a-2027-of-beans-glitter-and-grown-up-sleepovers-ulta-and-diet-coke-are-in/"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "Fresh on the Shelf",
+   "headline": "The Year's Best Work Was Made by Brands That Stopped Chasing the Week",
+   "summary": "Marketing Dive's 2026 superlatives, with Burger King, Coach and Coke rewarded for building long-term platforms instead of buying quick hits of attention.",
+   "brands": [
+    "Burger King",
+    "Coach",
+    "Coca-Cola"
+   ],
+   "chips": [
+    {
+     "label": "Long game over spike",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/"
+  },
+  {
+   "date": "2026-12-08",
+   "date_label": "Dec 8, 2026",
+   "edition": 126,
+   "section": "At the Register",
+   "headline": "Amazon Signs Kai Cenat to Everything at Once",
+   "summary": "A multiyear deal spanning Twitch and Prime Video, reflecting Amazon Creator Services' bet on a few marquee creators plugged into as many Amazon businesses as possible.",
+   "brands": [
+    "Amazon",
+    "Twitch",
+    "Prime Video"
+   ],
+   "chips": [
+    {
+     "label": "Creator lock-in",
      "hot": true
     }
    ],
-   "url": "https://www.marketingbrew.com/stories/at-and-t-womens-sports-sabrina-ionescu"
-  },
-  {
-   "date": "2026-12-08",
-   "date_label": "Dec 8, 2026",
-   "edition": 126,
-   "section": "Fresh on the Shelf",
-   "headline": "Entertainment Tonight Finally Gives Itself a Platform Instead of a Timeslot",
-   "summary": "The show's first topic-style brand campaign lands ahead of awards season. A nightly news magazine deciding it needs a positioning, not just a habit.",
-   "brands": [
-    "Entertainment Tonight"
-   ],
-   "chips": [
-    {
-     "label": "First brand platform",
-     "hot": false
-    }
-   ],
-   "url": "https://www.adweek.com/convergent-tv/exclusive-entertainment-tonight-in-training-mode-ahead-of-awards-season/"
-  },
-  {
-   "date": "2026-12-08",
-   "date_label": "Dec 8, 2026",
-   "edition": 126,
-   "section": "Fresh on the Shelf",
-   "headline": "Morgan & Morgan Keeps Sponsoring Anything With Monster in the Name",
-   "summary": "The firm added a Monster Jam truck to a sponsorship roster already organized around one word. Dumb in the best way, and impossible to miss.",
-   "brands": [
-    "Morgan & Morgan",
-    "Monster Jam"
-   ],
-   "chips": [
-    {
-     "label": "Name-pun land grab",
-     "hot": false
-    }
-   ],
-   "url": "https://www.marketingbrew.com/stories/morgan-and-morgan-monster-jam-truck"
-  },
-  {
-   "date": "2026-12-08",
-   "date_label": "Dec 8, 2026",
-   "edition": 126,
-   "section": "Fresh on the Shelf",
-   "headline": "Selling The Hunger Games When Dystopia Stops Reading as Escapism",
-   "summary": "Marketing Brew asks how you market a Hunger Games movie right now, which is really a question about tone control on a franchise built out of unrest.",
-   "brands": [
-    "The Hunger Games"
-   ],
-   "chips": [
-    {
-     "label": "Tone calibration",
-     "hot": false
-    }
-   ],
-   "url": "https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy"
-  },
-  {
-   "date": "2026-12-08",
-   "date_label": "Dec 8, 2026",
-   "edition": 126,
-   "section": "Fresh on the Shelf",
-   "headline": "Let's Grow Canada Gets a Mark That Takes Its Name Literally",
-   "summary": "Caserne built a new logo and identity for Let's Grow Canada, which Brand New filed under the headline \"Growth Spurt\". You can guess the rest.",
-   "brands": [
-    "Let's Grow Canada",
-    "Caserne"
-   ],
-   "chips": [
-    {
-     "label": "Identity overhaul",
-     "hot": false
-    }
-   ],
-   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_lets_grow_canada_by_caserne.php"
+   "url": "https://www.adweek.com/media/amazon-signs-kai-cenat-prime-mgm-twitch/"
   },
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
    "edition": 126,
    "section": "At the Register",
-   "headline": "Nielsen Breaks Into Four Pieces and Walls Off the TV Data",
-   "summary": "Restructuring into audience measurement, analytics, Gracenote and a new AI products unit. Separating TV data is the kind of tidying that makes each unit easier to value.",
+   "headline": "Retail Media Keeps Growing Because Buyers Feel They Have No Choice",
+   "summary": "A NewtonX study finds 59% of buyers feel pressured to buy retail ads, with search footing the category's bill heading into 2027.",
    "brands": [
-    "Nielsen",
-    "Gracenote"
+    "NewtonX"
    ],
    "chips": [
     {
-     "label": "Structural split",
+     "label": "Pressured spend",
      "hot": false
     }
    ],
-   "url": "https://www.adweek.com/media/nielsen-splits-into-four-units-separating-tv-data-from-other-businesses/"
+   "url": "https://www.adweek.com/commerce/search-is-footing-retail-medias-bill-in-2027/"
   },
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
    "edition": 126,
    "section": "At the Register",
-   "headline": "Google Is Hiring Someone to Put Ads Inside Gemini",
-   "summary": "A DeepMind listing for a director of GeminiApp Monetization lays out an ad system built for a chatbot. The next big ad surface answers questions.",
+   "headline": "Bigger Is Better Is Getting Expensive for Everyone Downstream",
+   "summary": "Adweek argues the megamerger wave, Paramount Skydance included, has made the environment for global consumer brands harder than it has ever been.",
    "brands": [
-    "Google",
-    "Gemini"
+    "Paramount",
+    "Skydance"
    ],
    "chips": [
     {
-     "label": "New ad surface",
+     "label": "Consolidation squeeze",
      "hot": false
     }
    ],
-   "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/"
+   "url": "https://www.adweek.com/brand-marketing/how-brands-and-agencies-can-survive-the-megamerger-era/"
   },
   {
    "date": "2026-12-07",
