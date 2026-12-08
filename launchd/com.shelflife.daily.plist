@@ -23,11 +23,11 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/namanaclaw/Documents/shelf-life/scripts/run_daily.sh</string>
+    <string>/Users/namanaclaw/shelf-life/scripts/run_daily.sh</string>
   </array>
 
   <key>WorkingDirectory</key>
-  <string>/Users/namanaclaw/Documents/shelf-life</string>
+  <string>/Users/namanaclaw/shelf-life</string>
 
   <!-- 5:00 AM local. A successful 5:00 run makes the 7:00 retry a no-op. -->
   <key>StartCalendarInterval</key>

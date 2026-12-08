@@ -5,58 +5,46 @@
  "big_one": {
   "chips": [
    {
-    "label": "Creative control",
+    "label": "Hand Over the Mic",
     "hot": true
    },
    {
-    "label": "Celebrity ambassador",
+    "label": "Super Bowl 61",
     "hot": false
    },
    {
-    "label": "GLP-1 category",
+    "label": "Heritage Defense",
     "hot": false
    }
   ],
-  "headline": "Ro Handed Mindy Kaling the Pen, and She Used It on Her Own Weight Loss",
-  "summary": "Ro's new campaign has Mindy Kaling speaking publicly about her GLP-1 use for the first time, laughing off the commentary about her body as the telehealth company's newest patient ambassador. The detail worth stealing isn't the casting, it's the deal: Ro gave her creative control instead of a script. Ro has been building a celebrity machine for a while, including a Super Bowl debut with Serena Williams. But handing over the pen changes the product entirely. A testimonial the brand wrote is something the brand has to defend. A point of view the talent wrote is something she defends.",
-  "why_it_matters": "GLP-1 is the most judged consumer category in years, and no brand-written line survives the comments section. So brands are buying the scarcest thing available: a person willing to own the sentence. Watch creative control shift from talent perk to the actual price of entry.",
-  "take_starter": "Where does giving talent creative control stop being a credibility play and start being outsourcing your brand's point of view?",
-  "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
+  "headline": "Dove Buys a Fourth Straight Super Bowl to Say the Quiet Part: These Are Real People",
+  "summary": "Dove is back in the Big Game for a fourth consecutive year, and Unilever tells Adweek the Super Bowl 61 spot will feature dozens of real women. On its face this is just Real Beauty, the platform that refuses to retire. In context it is sharper. Dove is spending the most expensive thirty seconds in advertising on provable humanity in the same week Ogilvy and CAA launched a platform for AI-generated celebrity ads and Ro handed a GLP-1 campaign to Mindy Kaling to narrate in her own words. Everyone is renegotiating who gets to be the face. Dove picked the answer that cannot be prompted.",
+  "why_it_matters": "Real Beauty always worked because the proof was in the casting. In a year when a face can be licensed and generated, that casting stops being a mood and starts being a moat. Brands that spent two decades banking human equity can finally charge for it. The ones renting synthetic likenesses are about to learn what it is worth.",
+  "take_starter": "If any face can now be generated on demand, what is a real one actually worth on a brand's balance sheet?",
+  "url": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
   "brands": [
-   "Ro"
+   "Dove",
+   "Unilever"
   ]
  },
  "fresh": [
   {
-   "headline": "Dove Drags Real Beauty Back to the Big Game, Fourth Year Running",
-   "summary": "Dove's fourth consecutive Super Bowl ad puts dozens of real women on screen, planting the Real Beauty platform in the middle of Super Bowl 61.",
+   "headline": "Ro Hands Mindy Kaling the Keys and Lets Her Say the Weight-Loss Part Out Loud",
+   "summary": "The telehealth brand gave Kaling creative control of its GLP-1 campaign, and she addresses her own GLP-1 use publicly for the first time in it.",
    "chip": {
-    "label": "Heritage defense",
-    "hot": false
+    "label": "Creative control handoff",
+    "hot": true
    },
-   "url": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
+   "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
    "brands": [
-    "Dove",
-    "Unilever"
+    "Ro"
    ]
   },
   {
-   "headline": "Hinge Turns Gen Z Dating Dread Into a Punchline",
-   "summary": "CMO Tamika Young breaks down how dating research became the humor engine behind the More Than A Profile campaign. Insight in, jokes out.",
+   "headline": "Visa Redraws Itself and the V Is Suddenly Up for Debate",
+   "summary": "Base Design has rebuilt the identity behind one of the most recognizable wordmarks in payments. Brand New's review is titled \"To V or Not to V\", which tells you where the argument landed.",
    "chip": {
-    "label": "Insight mining",
-    "hot": false
-   },
-   "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
-   "brands": [
-    "Hinge"
-   ]
-  },
-  {
-   "headline": "Visa Redraws Itself and the V Becomes the Whole Argument",
-   "summary": "Base Design hands the payments giant a new identity, and the design crowd is already litigating how much V a global brand actually needs.",
-   "chip": {
-    "label": "Identity reset",
+    "label": "Identity overhaul",
     "hot": false
    },
    "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_visa_by_base_design.php",
@@ -66,23 +54,22 @@
    ]
   },
   {
-   "headline": "Diamonds Are Trying to Become a Tuesday Purchase",
-   "summary": "Jewelry brands are repositioning diamonds from milestone gift to everyday accessory, which means competing with sneakers instead of with engagements.",
+   "headline": "Hinge Turns Gen Z's Dating Complaints Into Its Best Asset",
+   "summary": "CMO Tamika Young unpacks \"More Than A Profile\", a humor-led campaign built out of Gen Z dating insights instead of the usual romance-category syrup.",
    "chip": {
-    "label": "Occasion jump",
+    "label": "Insight-led humor",
     "hot": false
    },
-   "url": "https://www.marketingbrew.com/stories/diamond-brand-marketing-everyday-wearability-zales-ring-concierge",
+   "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
    "brands": [
-    "Zales",
-    "Ring Concierge"
+    "Hinge"
    ]
   },
   {
-   "headline": "Your Next Celebrity Endorser May Never Show Up to Set",
-   "summary": "Ogilvy and CAA are building a platform for AI-generated celebrity ads, opening the door to a lot more famous faces per campaign.",
+   "headline": "Ogilvy and CAA Open a Storefront for Celebrity Faces That Never Have to Show Up",
+   "summary": "A new platform for AI-generated celebrity ads, pitched as more opportunity for both advertisers and talent. Translation: a lot more famous faces per campaign, at a lot less cost.",
    "chip": {
-    "label": "Licensed face",
+    "label": "Synthetic spokesperson",
     "hot": true
    },
    "url": "https://www.marketingbrew.com/stories/ogilvy-caa-echo-ai-generated-celeb-ad-platform",
@@ -90,26 +77,27 @@
     "Ogilvy",
     "CAA"
    ]
+  },
+  {
+   "headline": "Diamonds Would Like to Be a Tuesday Purchase",
+   "summary": "Jewelry brands are repositioning diamonds from milestone proof to everyday accessory, which is a category trying to escape its own engagement-ring occasion trap.",
+   "chip": {
+    "label": "Category reframe",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/diamond-brand-marketing-everyday-wearability-zales-ring-concierge",
+   "brands": [
+    "Zales",
+    "Ring Concierge"
+   ]
   }
  ],
  "register": [
   {
-   "headline": "WPP Media Upgrades 2026, Then Clears Its Throat",
-   "summary": "A significant boost to this year's ad growth outlook, bundled with a warning about cooling growth ahead and a stack of AI-linked risks.",
+   "headline": "Unilever Puts a Two-Time Beauty CEO in Charge of Beauty Marketing",
+   "summary": "Ex-Olaplex and Supergoop CEO Amanda Baldwin starts in January as Unilever's beauty and personal care CGMO, as the CPG giant reorganizes.",
    "chip": {
-    "label": "Forecast whiplash",
-    "hot": false
-   },
-   "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
-   "brands": [
-    "WPP Media"
-   ]
-  },
-  {
-   "headline": "Unilever Puts a Founder-Brand Operator in Charge of Beauty",
-   "summary": "Ex-Olaplex and Supergoop CEO Amanda Baldwin starts in January as Beauty and Personal Care CGMO while the CPG giant reorganizes around it.",
-   "chip": {
-    "label": "Operator hire",
+    "label": "Operator in the CMO seat",
     "hot": false
    },
    "url": "https://www.adweek.com/brand-marketing/ex-olaplex-ceo-amanda-baldwin-joins-unilever-as-beauty-and-personal-care-cgmo/",
@@ -120,49 +108,65 @@
    ]
   },
   {
-   "headline": "Nielsen Breaks Itself Into Four Pieces",
-   "summary": "TV measurement gets walled off from analytics, Gracenote and a new AI products unit. Easier to explain to buyers, and easier to sell.",
+   "headline": "Comscore Says Advertisers Left $50B on the Creator Table",
+   "summary": "The measurement platform's analysis argues creators beat traditional advertising on loyalty, attention and exposure, and were underpaid by $50 billion in 2026.",
    "chip": {
-    "label": "Corporate unbundling",
+    "label": "Budget reallocation",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+   "brands": [
+    "Comscore"
+   ]
+  },
+  {
+   "headline": "2026 Ad Growth Gets an Upgrade, 2027 Gets a Warning Label",
+   "summary": "WPP Media raised its outlook for the year while flagging cooling growth ahead and a stack of new risks tied to the rise of AI.",
+   "chip": {
+    "label": "Forecast revision",
     "hot": false
    },
-   "url": "https://www.adweek.com/media/nielsen-splits-into-four-units-separating-tv-data-from-other-businesses/",
+   "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
    "brands": [
-    "Nielsen",
-    "Gracenote"
+    "WPP Media"
    ]
   }
  ],
  "pattern": {
-  "name": "Handing Over the Pen",
-  "tracks": "Brands and agencies moving from renting famous faces to giving talent and creators real control of the message, and building structure around it.",
+  "name": "Hand Over the Mic",
+  "tracks": "Who gets to speak for a brand: real people and creators handed actual control, versus faces that can be licensed, generated and run on demand.",
   "tally": [
    {
     "date": "2026-12-07",
+    "brand": "Dove",
+    "what": "dozens of real women in Super Bowl 61 spot"
+   },
+   {
+    "date": "2026-12-07",
     "brand": "Ro",
-    "what": "Gave Mindy Kaling creative control of a GLP-1 campaign"
+    "what": "gave Mindy Kaling creative control of GLP-1 campaign"
    },
    {
     "date": "2026-12-07",
     "brand": "Ogilvy",
-    "what": "Platform with CAA to license AI-generated celebrity ads"
+    "what": "launched AI-generated celebrity ad platform with CAA"
    },
    {
     "date": "2026-12-07",
-    "brand": "Le Truc",
-    "what": "New social and creator practice built to elevate the creator"
+    "brand": "Publicis",
+    "what": "built a creator practice at Le Truc to elevate creators"
    },
    {
     "date": "2026-12-07",
     "brand": "Comscore",
-    "what": "Pegs the 2026 underpricing of creator media at $50B"
+    "what": "priced the creator gap at $50B for 2026"
    }
   ],
-  "reading": "Four moves in one day all point the same direction: the talent is becoming the medium and the creative department at once, so the clause to watch in 2027 contracts is not the fee, it is who gets final cut."
+  "reading": "Two trades are running at once: brands paying a premium for humans who cannot be faked, and holding companies building the plumbing to rent synthetic ones cheap. Super Bowl 61 will split cleanly along that line, and someone will put a human-made badge on their own advertising before spring."
  },
- "substack_prompt": "Write 'The Creative Control Clause' and put today's three moves on one spectrum: Ro handing Mindy Kaling the pen on a GLP-1 campaign, Dove handing the screen to dozens of real women for Super Bowl 61, and Ogilvy and CAA building a platform that generates the celebrity face without the celebrity in the room. Argue that brands now choose between renting a face, lending the pen, or synthesizing the whole thing, and that each option buys a different kind of credibility at a different risk. Angle: credibility is now a function of who would take the hit if the ad goes wrong, which makes the AI-licensed face the cheapest and least defensible of the three. Timely because Super Bowl 61 casting and contracts are being locked right now, so this is the exact window when the clause gets negotiated.",
+ "substack_prompt": "Write Super Bowl 61 as a scoreboard on human provenance. Three data points from this week set it up: Dove buying a fourth consecutive Big Game to put dozens of real women on screen, Ogilvy and CAA opening a platform that generates celebrity faces on demand, and Ro handing Mindy Kaling creative control so the GLP-1 story comes out of her own mouth. Angle: realness has quietly become a line item rather than a value, and nobody has priced it yet. Open with Comscore's claim that advertisers underpaid creator media by $50 billion in 2026 as proof the market still cannot value a real person, then argue that the Big Game roster is where the first public price gets set. Timely because Super Bowl creative is being locked right now and the rosters go public in February, so you get to be on record before the split is obvious.",
  "footer": {
-  "time_et": "22:14",
+  "time_et": "22:24",
   "counts": {
    "marketingdive": 6,
    "adweek": 10,
