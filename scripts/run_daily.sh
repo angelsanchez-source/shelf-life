@@ -9,7 +9,9 @@
 
 set -uo pipefail
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+# pwd -P, not pwd: ~/Documents/shelf-life is a symlink to this checkout, and
+# ~/Documents is TCC-protected. Always work from the physical path.
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
 PYTHON=/usr/bin/python3
 GIT=/usr/bin/git
 CURL=/usr/bin/curl
@@ -77,7 +79,9 @@ Log: $LOG" \
   exit 1
 }
 
-cleanup() { [ -d "$LOCK" ] && /bin/rmdir "$LOCK" 2>/dev/null; }
+# rm -rf, not rmdir: the lock directory holds a pid file, so rmdir always
+# fails and the lock would never be released.
+cleanup() { [ -d "$LOCK" ] && /bin/rm -rf "$LOCK"; return 0; }
 
 # --------------------------------------------------------------------------- #
 # one run at a time
