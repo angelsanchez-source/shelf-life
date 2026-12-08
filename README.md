@@ -48,6 +48,27 @@ reads the web and can also run shell commands is the risk being designed away.
   step 1. This is what enforces "never invent a story".
 - Git access is a repo-scoped **deploy key**, not an account login.
 
+## Where this repo must live
+
+**This checkout lives at `~/shelf-life`, not in `~/Documents`, and must stay
+outside `~/Documents`, `~/Desktop` and `~/Downloads`.**
+
+Those three folders are protected by macOS TCC. A LaunchAgent running `/bin/bash`
+has no access to them, so the 5:00 AM job dies before it starts:
+
+```
+shell-init: error retrieving current directory: getcwd: Operation not permitted
+/bin/bash: .../scripts/run_daily.sh: Operation not permitted     (exit 126)
+```
+
+It fails silently at 5 AM — `launchctl kickstart` is the only way to catch it,
+which is why that is an acceptance test. `~/Documents/shelf-life` is a symlink
+here for convenience; the LaunchAgent deliberately uses the real path, because
+resolving a symlink *inside* `~/Documents` needs the same blocked permission.
+
+The alternative — granting Full Disk Access to `/bin/bash` — was rejected: it
+would hand every bash script on the machine full disk access, permanently.
+
 ## Schedule
 
 `launchd/com.shelflife.daily.plist` — a LaunchAgent (not a daemon), so it runs
