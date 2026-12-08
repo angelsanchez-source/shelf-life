@@ -5,22 +5,22 @@
  "big_one": {
   "chips": [
    {
-    "label": "Whose Face Is It Anyway",
+    "label": "Realness Premium",
     "hot": true
+   },
+   {
+    "label": "Super Bowl 61",
+    "hot": false
    },
    {
     "label": "Heritage Defense",
     "hot": false
-   },
-   {
-    "label": "Super Bowl",
-    "hot": false
    }
   ],
-  "headline": "Dove Buys the Most Expensive 30 Seconds in America to Show You Strangers",
-  "summary": "Dove is going back to the Big Game for the fourth straight year, and the brand told Adweek its Super Bowl 61 spot will be a Real Beauty message featuring dozens of real women. In a year when the cheapest way to fill a frame is a licensed celebrity likeness, and the most fashionable way is a weight-loss spokesperson, Dove is spending tentpole money on the slowest, least scalable asset in advertising: actual people who have to be cast, filmed and paid. The interesting part is that the brand did not reach for a new idea. It reached for the oldest one it has, at the highest-pressure moment on the calendar.",
-  "why_it_matters": "Real Beauty was built to counter retouching. It now lands in a market where faces can be generated and bodies are a pharmaceutical line item. Dove does not have to update the idea, only its villain, which is the quiet superpower of a platform that outlived the problem it was written for.",
-  "take_starter": "What does a brand platform owe its original enemy once that enemy has been replaced by a better one?",
+  "headline": "Dove Spends Super Bowl Money on Faces You've Never Seen Before",
+  "summary": "Dove is back in the Big Game for a fourth consecutive year, and it told Adweek the spot will feature dozens of real women under the Real Beauty banner. On paper, the least surprising media buy of the year. In context, a flex. The same week Dove committed its Super Bowl 61 budget to ordinary faces, Ogilvy and CAA launched a platform for generating licensed celebrity faces with AI. One of those two bets assumes recognizability is the scarce resource. The other assumes verifiable humans are. Only one of them gets more expensive every year.",
+  "why_it_matters": "Real Beauty was built as a differentiator against retouching. The threat just upgraded: synthetic talent is about to make flawless faces free and infinite. A whole roster of celebrity avatars will cost less than one casting session. Dove's answer is to make the casting session the product, on the loudest stage it can buy.",
+  "take_starter": "When AI makes a perfect face free, does casting real people stop being a values position and start being a competitive moat?",
   "url": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
   "brands": [
    "Dove",
@@ -29,10 +29,10 @@
  },
  "fresh": [
   {
-   "headline": "Ro Hands the Keys to Mindy Kaling",
-   "summary": "The telehealth brand gave Kaling creative control of a GLP-1 campaign, following a Super Bowl debut with Serena Williams. Spokesperson as co-author, not cast member.",
+   "headline": "Ro Hands Mindy Kaling the Keys",
+   "summary": "The telehealth brand gave Kaling creative control of a GLP-1 campaign, extending its celebrity-led streak after a Super Bowl debut with Serena Williams.",
    "chip": {
-    "label": "Celebrity Patient",
+    "label": "Celebrity as co-author",
     "hot": true
    },
    "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
@@ -41,23 +41,22 @@
    ]
   },
   {
-   "headline": "Visa Reopens the Most Settled Logo in Payments",
-   "summary": "Base Design has given Visa a new identity, and Brand New's review arrives under the title \"To V or Not to V.\" Rebranding a thing nobody asked you to rebrand.",
+   "headline": "Hinge Turns the Group Chat Into Media",
+   "summary": "Marketing chief Tamika Young breaks down \"More Than A Profile,\" a humor-led campaign built entirely from the Gen Z dating insights Hinge already owns.",
    "chip": {
-    "label": "Rebrand",
-    "hot": false
+    "label": "Insight mining",
+    "hot": true
    },
-   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_visa_by_base_design.php",
+   "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
    "brands": [
-    "Visa",
-    "Base Design"
+    "Hinge"
    ]
   },
   {
-   "headline": "Ogilvy and CAA Start Renting Out Celebrities Who Never Show Up",
-   "summary": "A new joint platform for AI-generated celebrity ads, pitched as more opportunity for both advertisers and talent. The supply of famous faces just stopped being finite.",
+   "headline": "The Celebrity Is Now a File Format",
+   "summary": "Ogilvy and CAA built a platform for AI-generated celebrity ads, pitched as more upside for advertisers and talent alike. Expect a lot more famous faces.",
    "chip": {
-    "label": "Synthetic Celebrity",
+    "label": "Synthetic celebrity",
     "hot": true
    },
    "url": "https://www.marketingbrew.com/stories/ogilvy-caa-echo-ai-generated-celeb-ad-platform",
@@ -67,48 +66,38 @@
    ]
   },
   {
-   "headline": "Hinge Keeps Mining the Group Chat",
-   "summary": "CMO Tamika Young walks through \"More Than A Profile\" and how Gen Z dating research gets turned into jokes people recognize themselves in.",
+   "headline": "Visa Reconsiders the V",
+   "summary": "Base Design handed the payments giant a new identity, and Brand New's review frames the whole thing as a referendum on that one letter.",
    "chip": {
-    "label": "Insight as Punchline",
+    "label": "Identity refresh",
     "hot": false
    },
-   "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_visa_by_base_design.php",
    "brands": [
-    "Hinge"
+    "Visa",
+    "Base Design"
    ]
   },
   {
-   "headline": "Entertainment Tonight Finally Advertises Itself",
-   "summary": "Ahead of awards season, the entertainment news magazine runs the first topic-style brand campaign in its history. A legacy show deciding what it wants to be known for.",
+   "headline": "Diamonds, But for a Tuesday",
+   "summary": "Jewelry brands are repositioning diamonds from milestone purchase to everyday accessory. A textbook occasion-expansion play, aimed squarely at frequency.",
    "chip": {
-    "label": "Heritage Property Repositioning",
+    "label": "Occasion expansion",
     "hot": false
    },
-   "url": "https://www.adweek.com/convergent-tv/exclusive-entertainment-tonight-in-training-mode-ahead-of-awards-season/",
+   "url": "https://www.marketingbrew.com/stories/diamond-brand-marketing-everyday-wearability-zales-ring-concierge",
    "brands": [
-    "Entertainment Tonight"
+    "Zales",
+    "Ring Concierge"
    ]
   }
  ],
  "register": [
   {
-   "headline": "WPP Media Raises 2026, Then Clears Its Throat",
-   "summary": "A meaningful upgrade to this year's ad growth outlook, paired with cooling forecasts and a long list of AI-shaped risks. Good news with an asterisk attached.",
+   "headline": "Creator Media Is Underpriced by $50 Billion",
+   "summary": "Comscore says advertisers undervalued creator media by $50B in 2026, citing advantages in loyalty, attention and exposure over traditional advertising.",
    "chip": {
-    "label": "Forecast Revision",
-    "hot": false
-   },
-   "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
-   "brands": [
-    "WPP Media"
-   ]
-  },
-  {
-   "headline": "Comscore Says You Underpaid Creators by $50 Billion",
-   "summary": "New analysis argues creator media delivers loyalty, attention and exposure that traditional advertising does not, and that budgets have not caught up.",
-   "chip": {
-    "label": "Repricing the Channel",
+    "label": "Mispriced media",
     "hot": true
    },
    "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
@@ -117,10 +106,10 @@
    ]
   },
   {
-   "headline": "Unilever Buys a Founder-Brand Operator",
-   "summary": "Ex-Olaplex and Supergoop CEO Amanda Baldwin becomes beauty and personal care CGMO in January as the company reorganizes. Indie playbook, conglomerate budget.",
+   "headline": "Unilever Goes Shopping for a Beauty Boss",
+   "summary": "Ex-Olaplex and Supergoop CEO Amanda Baldwin takes over as Unilever's beauty and personal care CGMO in January, as the CPG giant reorganizes.",
    "chip": {
-    "label": "Stunt Hire",
+    "label": "Talent raid",
     "hot": false
    },
    "url": "https://www.adweek.com/brand-marketing/ex-olaplex-ceo-amanda-baldwin-joins-unilever-as-beauty-and-personal-care-cgmo/",
@@ -129,38 +118,55 @@
     "Olaplex",
     "Supergoop"
    ]
+  },
+  {
+   "headline": "The Forecast Goes Up, the Nerves Stay Up",
+   "summary": "WPP Media raised its 2026 ad growth outlook, then flagged cooling growth ahead and a pile of risks tied to the rise of AI.",
+   "chip": {
+    "label": "Forecast revision",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+   "brands": [
+    "WPP Media"
+   ]
   }
  ],
  "pattern": {
-  "name": "Whose Face Is It Anyway",
-  "tracks": "Where brands are sourcing human credibility right now: real people, celebrity patients, licensed AI likenesses, or creators. The face is becoming the strategy.",
+  "name": "The Realness Premium",
+  "tracks": "Brands paying up for verifiable humans at exactly the moment synthetic talent gets cheap.",
   "tally": [
    {
     "date": "2026-12-07",
     "brand": "Dove",
-    "what": "Super Bowl spot cast with dozens of real women"
+    "what": "dozens of real women in Super Bowl 61 spot"
    },
    {
     "date": "2026-12-07",
     "brand": "Ro",
-    "what": "Gives Mindy Kaling creative control of GLP-1 campaign"
+    "what": "gave Mindy Kaling creative control"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Hinge",
+    "what": "real Gen Z dating insights as campaign fuel"
    },
    {
     "date": "2026-12-07",
     "brand": "Ogilvy",
-    "what": "Launches AI-generated celebrity ad platform with CAA"
+    "what": "AI celebrity ad platform built with CAA"
    },
    {
     "date": "2026-12-07",
     "brand": "Comscore",
-    "what": "Argues creator faces are underpriced by $50B"
+    "what": "prices creator media $50B too low"
    }
   ],
-  "reading": "Human faces are splitting into a cheap synthetic tier and an expensive verified-real tier, and the middle is evaporating; expect at least one brand in 2027 to advertise that nobody in its ad was generated."
+  "reading": "Realness is being priced like a scarce input while fame is being priced like software, so expect the next wave of real-people casting to arrive with provenance receipts attached - and expect at least one brand to get caught faking it by spring."
  },
- "substack_prompt": "Write the piece called \"The Real Beauty Problem Got Worse.\" Open on Dove booking a fourth straight Super Bowl to put dozens of real women on screen, then set it against two things that surfaced the same day: Ogilvy and CAA launching a platform for AI-generated celebrity ads, and Ro handing Mindy Kaling creative control of a GLP-1 campaign. Argue that Real Beauty's original antagonist, the retouched photo, has been replaced by two newer ones it never anticipated, and that this is the best possible stress test of whether a 20-year platform is a position or just a mood. Structure it as three faces: the cast real woman, the celebrity patient, and the licensed likeness, and ask which one a CPG brand can actually afford to build on. Timely because Super Bowl 61 creative is locking now, so every beauty and personal care brand is making this exact casting decision in the next six weeks.",
+ "substack_prompt": "Write the piece that puts Dove's Super Bowl 61 buy and the Ogilvy/CAA AI celebrity platform in the same frame, because they landed on the same day and they are the same bet run in opposite directions. Structure it as a three-point spectrum: Dove paying premium money for anonymous real women, Ro handing an actual human celebrity creative control rather than just her likeness, and Ogilvy/CAA turning celebrity into a licensable asset. Argue that the variable is not AI, it is authorship - who is allowed to be the author of a brand's claim. Then do the practitioner turn: if synthetic faces are about to be free, every brand needs a written position on what it will and will not generate, and Real Beauty just became a category benchmark rather than a Dove quirk. Timely because Super Bowl creative is locking now and the licensing platform is live, so the first brand to fumble this is weeks away, not years.",
  "footer": {
-  "time_et": "19:51",
+  "time_et": "20:07",
   "counts": {
    "marketingdive": 6,
    "adweek": 10,

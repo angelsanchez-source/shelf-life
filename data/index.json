@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-07T20:04:21.247275-05:00",
+ "generated": "2026-12-07T20:14:27.727176-05:00",
  "editions": [
   {
    "date": "2026-12-07",
    "edition": 125,
-   "headline": "Dove Buys the Most Expensive 30 Seconds in America to Show You Strangers",
+   "headline": "Dove Spends Super Bowl Money on Faces You've Never Seen Before",
    "chips": [
     {
-     "label": "Whose Face Is It Anyway",
+     "label": "Realness Premium",
      "hot": true
     },
     {
-     "label": "Heritage Defense",
+     "label": "Super Bowl 61",
      "hot": false
     },
     {
-     "label": "Super Bowl",
+     "label": "Heritage Defense",
      "hot": false
     }
    ]
@@ -27,171 +27,153 @@
    "date_label": "Dec 7, 2026",
    "edition": 125,
    "section": "The Big One",
-   "headline": "Dove Buys the Most Expensive 30 Seconds in America to Show You Strangers",
-   "summary": "Dove is going back to the Big Game for the fourth straight year, and the brand told Adweek its Super Bowl 61 spot will be a Real Beauty message featuring dozens of real women. In a year when the cheapest way to fill a frame is a licensed celebrity likeness, and the most fashionable way is a weight-loss spokesperson, Dove is spending tentpole money on the slowest, least scalable asset in advertising: actual people who have to be cast, filmed and paid. The interesting part is that the brand did not reach for a new idea. It reached for the oldest one it has, at the highest-pressure moment on the calendar.",
+   "headline": "Dove Spends Super Bowl Money on Faces You've Never Seen Before",
+   "summary": "Dove is back in the Big Game for a fourth consecutive year, and it told Adweek the spot will feature dozens of real women under the Real Beauty banner. On paper, the least surprising media buy of the year. In context, a flex. The same week Dove committed its Super Bowl 61 budget to ordinary faces, Ogilvy and CAA launched a platform for generating licensed celebrity faces with AI. One of those two bets assumes recognizability is the scarce resource. The other assumes verifiable humans are. Only one of them gets more expensive every year.",
    "brands": [
     "Dove",
     "Unilever"
    ],
    "chips": [
     {
-     "label": "Whose Face Is It Anyway",
+     "label": "Realness Premium",
      "hot": true
+    },
+    {
+     "label": "Super Bowl 61",
+     "hot": false
     },
     {
      "label": "Heritage Defense",
      "hot": false
-    },
-    {
-     "label": "Super Bowl",
-     "hot": false
     }
    ],
    "url": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
-   "haystack": "dove buys the most expensive 30 seconds in america to show you strangers dove is going back to the big game for the fourth straight year, and the brand told adweek its super bowl 61 spot will be a real beauty message featuring dozens of real women. in a year when the cheapest way to fill a frame is a licensed celebrity likeness, and the most fashionable way is a weight-loss spokesperson, dove is spending tentpole money on the slowest, least scalable asset in advertising: actual people who have to be cast, filmed and paid. the interesting part is that the brand did not reach for a new idea. it reached for the oldest one it has, at the highest-pressure moment on the calendar. dove unilever whose face is it anyway heritage defense super bowl the big one dec 7, 2026"
+   "haystack": "dove spends super bowl money on faces you've never seen before dove is back in the big game for a fourth consecutive year, and it told adweek the spot will feature dozens of real women under the real beauty banner. on paper, the least surprising media buy of the year. in context, a flex. the same week dove committed its super bowl 61 budget to ordinary faces, ogilvy and caa launched a platform for generating licensed celebrity faces with ai. one of those two bets assumes recognizability is the scarce resource. the other assumes verifiable humans are. only one of them gets more expensive every year. dove unilever realness premium super bowl 61 heritage defense the big one dec 7, 2026"
   },
   {
    "date": "2026-12-07",
    "date_label": "Dec 7, 2026",
    "edition": 125,
    "section": "Fresh on the Shelf",
-   "headline": "Ro Hands the Keys to Mindy Kaling",
-   "summary": "The telehealth brand gave Kaling creative control of a GLP-1 campaign, following a Super Bowl debut with Serena Williams. Spokesperson as co-author, not cast member.",
+   "headline": "Ro Hands Mindy Kaling the Keys",
+   "summary": "The telehealth brand gave Kaling creative control of a GLP-1 campaign, extending its celebrity-led streak after a Super Bowl debut with Serena Williams.",
    "brands": [
     "Ro"
    ],
    "chips": [
     {
-     "label": "Celebrity Patient",
+     "label": "Celebrity as co-author",
      "hot": true
     }
    ],
    "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
-   "haystack": "ro hands the keys to mindy kaling the telehealth brand gave kaling creative control of a glp-1 campaign, following a super bowl debut with serena williams. spokesperson as co-author, not cast member. ro celebrity patient fresh on the shelf dec 7, 2026"
+   "haystack": "ro hands mindy kaling the keys the telehealth brand gave kaling creative control of a glp-1 campaign, extending its celebrity-led streak after a super bowl debut with serena williams. ro celebrity as co-author fresh on the shelf dec 7, 2026"
   },
   {
    "date": "2026-12-07",
    "date_label": "Dec 7, 2026",
    "edition": 125,
    "section": "Fresh on the Shelf",
-   "headline": "Visa Reopens the Most Settled Logo in Payments",
-   "summary": "Base Design has given Visa a new identity, and Brand New's review arrives under the title \"To V or Not to V.\" Rebranding a thing nobody asked you to rebrand.",
+   "headline": "Hinge Turns the Group Chat Into Media",
+   "summary": "Marketing chief Tamika Young breaks down \"More Than A Profile,\" a humor-led campaign built entirely from the Gen Z dating insights Hinge already owns.",
    "brands": [
-    "Visa",
-    "Base Design"
+    "Hinge"
    ],
    "chips": [
     {
-     "label": "Rebrand",
-     "hot": false
+     "label": "Insight mining",
+     "hot": true
     }
    ],
-   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_visa_by_base_design.php",
-   "haystack": "visa reopens the most settled logo in payments base design has given visa a new identity, and brand new's review arrives under the title \"to v or not to v.\" rebranding a thing nobody asked you to rebrand. visa base design rebrand fresh on the shelf dec 7, 2026"
+   "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+   "haystack": "hinge turns the group chat into media marketing chief tamika young breaks down \"more than a profile,\" a humor-led campaign built entirely from the gen z dating insights hinge already owns. hinge insight mining fresh on the shelf dec 7, 2026"
   },
   {
    "date": "2026-12-07",
    "date_label": "Dec 7, 2026",
    "edition": 125,
    "section": "Fresh on the Shelf",
-   "headline": "Ogilvy and CAA Start Renting Out Celebrities Who Never Show Up",
-   "summary": "A new joint platform for AI-generated celebrity ads, pitched as more opportunity for both advertisers and talent. The supply of famous faces just stopped being finite.",
+   "headline": "The Celebrity Is Now a File Format",
+   "summary": "Ogilvy and CAA built a platform for AI-generated celebrity ads, pitched as more upside for advertisers and talent alike. Expect a lot more famous faces.",
    "brands": [
     "Ogilvy",
     "CAA"
    ],
    "chips": [
     {
-     "label": "Synthetic Celebrity",
+     "label": "Synthetic celebrity",
      "hot": true
     }
    ],
    "url": "https://www.marketingbrew.com/stories/ogilvy-caa-echo-ai-generated-celeb-ad-platform",
-   "haystack": "ogilvy and caa start renting out celebrities who never show up a new joint platform for ai-generated celebrity ads, pitched as more opportunity for both advertisers and talent. the supply of famous faces just stopped being finite. ogilvy caa synthetic celebrity fresh on the shelf dec 7, 2026"
+   "haystack": "the celebrity is now a file format ogilvy and caa built a platform for ai-generated celebrity ads, pitched as more upside for advertisers and talent alike. expect a lot more famous faces. ogilvy caa synthetic celebrity fresh on the shelf dec 7, 2026"
   },
   {
    "date": "2026-12-07",
    "date_label": "Dec 7, 2026",
    "edition": 125,
    "section": "Fresh on the Shelf",
-   "headline": "Hinge Keeps Mining the Group Chat",
-   "summary": "CMO Tamika Young walks through \"More Than A Profile\" and how Gen Z dating research gets turned into jokes people recognize themselves in.",
+   "headline": "Visa Reconsiders the V",
+   "summary": "Base Design handed the payments giant a new identity, and Brand New's review frames the whole thing as a referendum on that one letter.",
    "brands": [
-    "Hinge"
+    "Visa",
+    "Base Design"
    ],
    "chips": [
     {
-     "label": "Insight as Punchline",
+     "label": "Identity refresh",
      "hot": false
     }
    ],
-   "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
-   "haystack": "hinge keeps mining the group chat cmo tamika young walks through \"more than a profile\" and how gen z dating research gets turned into jokes people recognize themselves in. hinge insight as punchline fresh on the shelf dec 7, 2026"
+   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_visa_by_base_design.php",
+   "haystack": "visa reconsiders the v base design handed the payments giant a new identity, and brand new's review frames the whole thing as a referendum on that one letter. visa base design identity refresh fresh on the shelf dec 7, 2026"
   },
   {
    "date": "2026-12-07",
    "date_label": "Dec 7, 2026",
    "edition": 125,
    "section": "Fresh on the Shelf",
-   "headline": "Entertainment Tonight Finally Advertises Itself",
-   "summary": "Ahead of awards season, the entertainment news magazine runs the first topic-style brand campaign in its history. A legacy show deciding what it wants to be known for.",
+   "headline": "Diamonds, But for a Tuesday",
+   "summary": "Jewelry brands are repositioning diamonds from milestone purchase to everyday accessory. A textbook occasion-expansion play, aimed squarely at frequency.",
    "brands": [
-    "Entertainment Tonight"
+    "Zales",
+    "Ring Concierge"
    ],
    "chips": [
     {
-     "label": "Heritage Property Repositioning",
+     "label": "Occasion expansion",
      "hot": false
     }
    ],
-   "url": "https://www.adweek.com/convergent-tv/exclusive-entertainment-tonight-in-training-mode-ahead-of-awards-season/",
-   "haystack": "entertainment tonight finally advertises itself ahead of awards season, the entertainment news magazine runs the first topic-style brand campaign in its history. a legacy show deciding what it wants to be known for. entertainment tonight heritage property repositioning fresh on the shelf dec 7, 2026"
+   "url": "https://www.marketingbrew.com/stories/diamond-brand-marketing-everyday-wearability-zales-ring-concierge",
+   "haystack": "diamonds, but for a tuesday jewelry brands are repositioning diamonds from milestone purchase to everyday accessory. a textbook occasion-expansion play, aimed squarely at frequency. zales ring concierge occasion expansion fresh on the shelf dec 7, 2026"
   },
   {
    "date": "2026-12-07",
    "date_label": "Dec 7, 2026",
    "edition": 125,
    "section": "At the Register",
-   "headline": "WPP Media Raises 2026, Then Clears Its Throat",
-   "summary": "A meaningful upgrade to this year's ad growth outlook, paired with cooling forecasts and a long list of AI-shaped risks. Good news with an asterisk attached.",
-   "brands": [
-    "WPP Media"
-   ],
-   "chips": [
-    {
-     "label": "Forecast Revision",
-     "hot": false
-    }
-   ],
-   "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
-   "haystack": "wpp media raises 2026, then clears its throat a meaningful upgrade to this year's ad growth outlook, paired with cooling forecasts and a long list of ai-shaped risks. good news with an asterisk attached. wpp media forecast revision at the register dec 7, 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "date_label": "Dec 7, 2026",
-   "edition": 125,
-   "section": "At the Register",
-   "headline": "Comscore Says You Underpaid Creators by $50 Billion",
-   "summary": "New analysis argues creator media delivers loyalty, attention and exposure that traditional advertising does not, and that budgets have not caught up.",
+   "headline": "Creator Media Is Underpriced by $50 Billion",
+   "summary": "Comscore says advertisers undervalued creator media by $50B in 2026, citing advantages in loyalty, attention and exposure over traditional advertising.",
    "brands": [
     "Comscore"
    ],
    "chips": [
     {
-     "label": "Repricing the Channel",
+     "label": "Mispriced media",
      "hot": true
     }
    ],
    "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
-   "haystack": "comscore says you underpaid creators by $50 billion new analysis argues creator media delivers loyalty, attention and exposure that traditional advertising does not, and that budgets have not caught up. comscore repricing the channel at the register dec 7, 2026"
+   "haystack": "creator media is underpriced by $50 billion comscore says advertisers undervalued creator media by $50b in 2026, citing advantages in loyalty, attention and exposure over traditional advertising. comscore mispriced media at the register dec 7, 2026"
   },
   {
    "date": "2026-12-07",
    "date_label": "Dec 7, 2026",
    "edition": 125,
    "section": "At the Register",
-   "headline": "Unilever Buys a Founder-Brand Operator",
-   "summary": "Ex-Olaplex and Supergoop CEO Amanda Baldwin becomes beauty and personal care CGMO in January as the company reorganizes. Indie playbook, conglomerate budget.",
+   "headline": "Unilever Goes Shopping for a Beauty Boss",
+   "summary": "Ex-Olaplex and Supergoop CEO Amanda Baldwin takes over as Unilever's beauty and personal care CGMO in January, as the CPG giant reorganizes.",
    "brands": [
     "Unilever",
     "Olaplex",
@@ -199,12 +181,31 @@
    ],
    "chips": [
     {
-     "label": "Stunt Hire",
+     "label": "Talent raid",
      "hot": false
     }
    ],
    "url": "https://www.adweek.com/brand-marketing/ex-olaplex-ceo-amanda-baldwin-joins-unilever-as-beauty-and-personal-care-cgmo/",
-   "haystack": "unilever buys a founder-brand operator ex-olaplex and supergoop ceo amanda baldwin becomes beauty and personal care cgmo in january as the company reorganizes. indie playbook, conglomerate budget. unilever olaplex supergoop stunt hire at the register dec 7, 2026"
+   "haystack": "unilever goes shopping for a beauty boss ex-olaplex and supergoop ceo amanda baldwin takes over as unilever's beauty and personal care cgmo in january, as the cpg giant reorganizes. unilever olaplex supergoop talent raid at the register dec 7, 2026"
+  },
+  {
+   "date": "2026-12-07",
+   "date_label": "Dec 7, 2026",
+   "edition": 125,
+   "section": "At the Register",
+   "headline": "The Forecast Goes Up, the Nerves Stay Up",
+   "summary": "WPP Media raised its 2026 ad growth outlook, then flagged cooling growth ahead and a pile of risks tied to the rise of AI.",
+   "brands": [
+    "WPP Media"
+   ],
+   "chips": [
+    {
+     "label": "Forecast revision",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+   "haystack": "the forecast goes up, the nerves stay up wpp media raised its 2026 ad growth outlook, then flagged cooling growth ahead and a pile of risks tied to the rise of ai. wpp media forecast revision at the register dec 7, 2026"
   }
  ]
 }

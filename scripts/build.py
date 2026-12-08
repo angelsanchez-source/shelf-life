@@ -455,6 +455,8 @@ def render_archive(editions, template):
 
     tokens = {
         "{{COUNT}}": e(len(editions)),
+        "{{COUNT_LABEL}}": e("%d %s" % (len(editions),
+                                        "EDITION" if len(editions) == 1 else "EDITIONS")),
         "{{RANGE}}": e(rng),
         "{{ROWS}}": "\n".join(rows) if rows else '    <p class="empty">No editions yet.</p>',
         "{{BRANDS}}": "\n".join(brand_html),
