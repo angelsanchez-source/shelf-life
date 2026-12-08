@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-05",
+ "edition": 123,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Category First",
+    "hot": true
+   },
+   {
+    "label": "Institutional Borrow",
+    "hot": false
+   },
+   {
+    "label": "Sports Marketing",
+    "hot": false
+   }
+  ],
+  "headline": "Ulta Didn't Buy a Super Bowl Ad. It Bought the NFL's Whole Fan Base.",
+  "summary": "Ulta Beauty signed a multiyear deal to become the NFL's first-ever official beauty retail partner — rights to the shield, all 32 team logos, licensed product lines, fan experiences and retail integrations, plus a debut activation at Super Bowl 61 in Los Angeles. The announcement landed the same day as Ulta's Q3 earnings call, where CEO Kecia Steelman framed the tie-up as deepening engagement with football fans, and it builds directly on Ulta's halftime-show styling work for SZA and Cardi B's Bad Bunny cameo. Instead of renting 30 seconds of broadcast time, Ulta bought standing, year-round access to the league's entire footprint — international games included.",
+  "why_it_matters": "Ulta joins a run of brands this week — Adobe signing its first-ever F1 deal, four very different retailers cutting collabs with the New York Public Library — all skipping the campaign brief in favor of attaching to an institution's built-in trust and audience. It also tracks a real demographic shift: traditionally female-skewed brands are racing into the NFL as its own audience diversifies, and a beauty retailer owning shield rights before a legacy sports-apparel brand gets there says something about who's moving fastest.",
+  "take_starter": "Is \"official beauty partner of the NFL\" a genuine category-first, or just the next league logo any big enough budget can rent?",
+  "url": "",
+  "brands": [
+   "Ulta Beauty",
+   "NFL",
+   "Super Bowl"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "The New York Public Library Is Now a Brand Collab Machine",
+   "summary": "Uniqlo, Puma, Madewell and Talea Beer Co. have all cut deals with the NYPL this season — library-card sign-up events, a Madewell tote and $100K donation, Puma track pants, even a canned Liberty Beer — chasing the trust a 130-year-old institution hands over for free.",
+   "chip": {
+    "label": "Institutional Borrow",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/brands-partering-with-the-new-york-public-library",
+   "brands": [
+    "New York Public Library",
+    "Uniqlo",
+    "Puma",
+    "Madewell",
+    "Talea Beer Co."
+   ]
+  },
+  {
+   "headline": "Adobe Just Became an F1 Team's AI Co-Pilot, Not Just Its Logo",
+   "summary": "Adobe's first-ever Formula 1 sponsorship, with BWT Alpine, swaps a car-decal buy for access to its CX Enterprise suite — turning a B2B software brand into the team's fan-experience tech partner instead of just a name on the livery.",
+   "chip": {
+    "label": "Institutional Borrow",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/adobes-f1-sports-sponsorship",
+   "brands": [
+    "Adobe",
+    "F1",
+    "BWT Alpine"
+   ]
+  },
+  {
+   "headline": "A Hunger Games Prequel Is Selling Luxury Makeup Drops for a Story About Inequality",
+   "summary": "Lionsgate's push for \"Sunrise on the Reaping\" leans on a Stila makeup collection, a Musée Rodin costume gala during Paris Fashion Week and Capitol-style propaganda billboards — and critics say glamorizing a franchise built on anti-elite rage is the exact spectacle it's supposed to satirize.",
+   "chip": {
+    "label": "Tone Risk",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy",
+   "brands": [
+    "Lionsgate",
+    "Stila",
+    "The Hunger Games"
+   ]
+  },
+  {
+   "headline": "Pentagram Gives a Greek Bank a New Face — Brand New Calls It a \"Coin Toss\"",
+   "summary": "Alpha Bank unveiled a new logo and identity by Pentagram, landing in Brand New's \"Reviewed\" column with a verdict title that's doing a lot of work — the design crowd is still arguing over whether it lands.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_alpha_bank_by_pentagram.php",
+   "brands": [
+    "Alpha Bank",
+    "Pentagram"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "ChatGPT's Ad Business Tripled in Four Months — and OpenAI Still Missed Its Own Forecast",
+   "summary": "OpenAI's ad run rate hit $3B annualized (up from $1B four months ago), fueled by Cyber Monday retail spend and 100,000+ advertisers across 90 countries — but overall revenue sits nearly 20% below OpenAI's own Q4 outlook.",
+   "chip": {
+    "label": "Ad Dollar Shift",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+   "brands": [
+    "OpenAI",
+    "ChatGPT"
+   ]
+  },
+  {
+   "headline": "Ulta's Comp Sales Are Up 5.8% — Right Before It Bet Big on the NFL",
+   "summary": "Ulta's Q3 earnings call showed 5.8% comparable-sales growth and a loyalty program that hit 47 million active members, up 3% — the financial backdrop that greenlit the new NFL shield-rights deal.",
+   "chip": {
+    "label": "Earnings",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/",
+   "brands": [
+    "Ulta Beauty",
+    "NFL"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the institutional borrow",
+  "tracks": "Tracking brands skipping their own campaign brief in favor of attaching to a trusted institution's built-in audience and credibility — a league, a library, a landmark.",
+  "tally": [
+   {
+    "date": "2026-12-03",
+    "brand": "NYPL brands",
+    "what": "Uniqlo, Puma, Madewell and Talea Beer Co. all strike library collabs for cred and library-card sign-ups"
+   },
+   {
+    "date": "2026-12-03",
+    "brand": "Adobe",
+    "what": "becomes BWT Alpine F1's first-ever AI fan-experience partner instead of just buying a car decal"
+   },
+   {
+    "date": "2026-12-04",
+    "brand": "Ulta",
+    "what": "becomes the NFL's first beauty retail partner, trading a 30-second ad for shield-and-32-team licensing rights"
+   }
+  ],
+  "reading": "Three different categories — DTC retail, enterprise software, beauty — all skipped the campaign brief this week and bought into somebody else's trust instead. Prediction: as production costs climb and attention fragments, expect more brands to treat \"official partner of ___\" status as the new hero spot, especially with any institution — a league, a museum, a legacy retailer — whose audience a brand can't organically reach on its own."
+ },
+ "substack_prompt": "Write \"The Institutional Borrow\": this week alone, Ulta bought into the NFL, Adobe bought into F1, and four very different brands bought into the New York Public Library — all choosing to rent an institution's trust and built-in audience instead of producing their own campaign. For a brand manager watching production budgets shrink and media costs climb, the real question isn't \"what's our next ad\" — it's \"whose audience can we access by becoming an official partner instead.\" Timely because Q1 partnership pitches are already being drafted, and most will copy the dollar amount, not the actual shift in logic — buying access over buying attention.",
+ "footer": {
+  "time_et": "05:14",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "05:14 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (1 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (1 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "4 sources (4 used; Brand New: 6 rebrands found, 1 used; Marketing Brew: 5 stories found, 3 used; Ad Age + The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-12-05-edition-123.html"
+}

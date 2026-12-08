@@ -1,0 +1,309 @@
+{
+ "date": "2026-09-07",
+ "edition": 36,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Identity overhaul",
+    "hot": true
+   },
+   {
+    "label": "Heritage mascot refresh",
+    "hot": false
+   },
+   {
+    "label": "C-suite fix",
+    "hot": false
+   }
+  ],
+  "headline": "KFC finally gives Colonel Sanders a boss",
+  "summary": "KFC just created a global chief brand officer role for the first time in its history, handing it to Amy Ellis Durini — ex-Taco Bell international, plus eight years inside KFC's own international business — starting November 1. Her mandate covers \"brand strategy, loyalty, retail, new concept development and innovation,\" reporting straight to CEO Scott Mezvinsky, with a brief to refresh \"iconic assets, including Colonel Sanders\" and the bucket, and recenter the menu on boneless chicken, sauces and beverages instead of treating them as afterthoughts. The hire caps a \"coordinated global effort\" that's been underway since June, aimed squarely at what KFC itself frames as sprawling, fragmented operations across markets.",
+  "why_it_matters": "This is yesterday's Axe story in reverse: instead of a brand joking about its own dated reputation, KFC is installing a permanent executive to make sure its most iconic asset never drifts inconsistent again. It's a structural fix, not a campaign — proof that \"global brand consistency\" has become a boardroom-level problem serious enough to get its own chair. Watch for more legacy chains following with their own brand-czar title bump instead of just briefing the agency harder.",
+  "take_starter": "A 70-year-old brand just needed its first-ever global chief brand officer to keep Colonel Sanders looking like Colonel Sanders across markets. Is that overdue discipline, or an admission that the \"iconic asset\" was already quietly drifting into irrelevance in half the world?",
+  "url": "",
+  "brands": [
+   "KFC"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Poppi and Lucky Charms just made rush week a media buy",
+   "summary": "Five years in, brands are pouring real budget into sorority recruitment content — Poppi reportedly steering close to a third of its back-to-school spend there — betting organic rush-season social beats a traditional campaign.",
+   "chip": {
+    "label": "Campus marketing play",
+    "hot": false
+   },
+   "url": "https://morningbrew.com/stories/sorority-rush-brand-sponsorships-poppi-lucky-charms-strategy",
+   "brands": [
+    "Poppi",
+    "Lucky Charms"
+   ]
+  },
+  {
+   "headline": "Snickers points its most durable idea at AI",
+   "summary": "Adweek's weekly roundup flags Snickers \"reimagining a classic platform for the AI era\" — light on specifics, but another data point for legacy platforms getting an algorithmic remix instead of a full replacement.",
+   "chip": {
+    "label": "Legacy platform reboot",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-hersheys-to-cheez-it/",
+   "brands": [
+    "Snickers"
+   ]
+  },
+  {
+   "headline": "Credit One Bank brings its fake dating show back for another round",
+   "summary": "The card issuer's parody dating-show bit returns, per Adweek — the kind of recurring, low-stakes comedic property regional players lean on to build a personality bigger than their media budget.",
+   "chip": {
+    "label": "Recurring bit",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-hersheys-to-cheez-it/",
+   "brands": [
+    "Credit One Bank"
+   ]
+  },
+  {
+   "headline": "Allstate wants your tailgate superstitions",
+   "summary": "New work leans into \"the quirky rituals and superstitions of sports fandom\" — meeting football-season audiences on their own weird terms instead of pitching coverage features.",
+   "chip": {
+    "label": "Fandom insight",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-hersheys-to-cheez-it/",
+   "brands": [
+    "Allstate"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Amazon hit with a $20B ad-auction lawsuit",
+   "summary": "The FTC and 22 states allege Amazon manipulated its ad auctions, raising minimum prices in some so advertisers paid more than they needed to — a retail-media reckoning with real numbers behind it.",
+   "chip": {
+    "label": "Antitrust heat",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-amazons-20-billion-lawsuit-and-commerce-medias-first-upfronts/",
+   "brands": [
+    "Amazon",
+    "FTC"
+   ]
+  },
+  {
+   "headline": "Stellantis loses the exec behind its wildest Super Bowl ads",
+   "summary": "CMO Olivier Francois — credited with some of the automaker's biggest, strangest Big Game spots over two decades — steps down; 16-year Stellantis veteran Arnaud Belloni returns to pick up part of the brief.",
+   "chip": {
+    "label": "Leadership exit",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/8-marketer-moves-to-know-this-week-stellantis-kfc-cleveland-clinic-and-more/",
+   "brands": [
+    "Stellantis"
+   ]
+  },
+  {
+   "headline": "The Trade Desk cuts 15% of staff after a rough Q2",
+   "summary": "About 585 roles gone as CEO Jeff Green frames it as sharpening focus — a reminder that even adtech's biggest independent player isn't immune to slowing growth.",
+   "chip": {
+    "label": "Adtech contraction",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/programmatic/the-trade-desk-sheds-15-of-staff-on-heels-of-lackluster-q2-showing/",
+   "brands": [
+    "The Trade Desk"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   }
+  ],
+  "reading": "Labor Day weekend did what long weekends do — a dead Saturday and Sunday, and Monday's freshest wire is an org-chart change at KFC, not a new famous face. Tally holds at 30. Expect the pattern to reload fast once fall programming and NFL Week 2 media fully kick in this week."
+ },
+ "substack_prompt": "The Brand-Officer Fix: KFC just created a global chief brand officer — for the first time in 70 years — specifically to fix what it calls \"sprawling, fragmented\" operations and keep Colonel Sanders consistent across markets. Write about what it actually takes to fix inconsistent global branding: is a new C-suite title real structural change, or a demonstration project that quietly fades once the reorg news cycle passes? Timely because Amy Ellis Durini starts November 1 — set your checkpoint now and score the follow-through in Q1.",
+ "footer": {
+  "time_et": "06:20",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:20 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "1 item (Brand New quiet since Aug 27; AdAge/TheDrum blocked)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-07-edition-036.html"
+}

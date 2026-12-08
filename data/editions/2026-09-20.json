@@ -1,0 +1,394 @@
+{
+ "date": "2026-09-20",
+ "edition": 49,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Repositioning",
+    "hot": true
+   },
+   {
+    "label": "Comeback story",
+    "hot": false
+   },
+   {
+    "label": "CMO playbook",
+    "hot": false
+   }
+  ],
+  "headline": "Sonos ditches the spec sheet to talk its way back into your living room",
+  "summary": "Two years after a botched app redesign torched customer trust, reportedly cost the company somewhere between $100–500 million in revenue and eventually the CEO his job, Sonos is retiring the audiophile spec-talk that used to define its marketing. The new platform, \"Love the Sound. Feel the System,\" swaps \"calibrated acoustics\" for hand-drawn diagrams, dance cards and sensory storytelling about what a great system does to a kitchen dance party or a bedroom wind-down — backed by video, podcast, print and a heavy New York out-of-home push (subway takeovers, painted billboards, digital projections) behind the new Ace Ultra headphones and Beam Ultra soundbar. CMO Colleen DeCourcy says the goal is twofold: \"to appeal to a more mass audience, not just early adopters, and to reconnect with longtime customers by getting back to what we do best.\" Fiscal Q3 revenue hit $375 million, up 9%, with execs crediting \"more intentional marketing\" as a growth driver.",
+  "why_it_matters": "This is the repositioning playbook for any brand that broke trust with its core user and needs to widen the funnel without looking like it's running from its past: don't apologize again, just talk differently. It's also a live bet that a lot of premium brands are quietly making — that emotional storytelling outgrows the spec sheet once you've already won the enthusiasts, and the real growth sits with people who never cared about THD ratings in the first place.",
+  "take_starter": "DeCourcy is running two audiences through one campaign — the mass market she wants and the burned loyalists she needs to win back. Which message do you think actually lands in the creative, and is that the right call for a brand still rebuilding trust?",
+  "url": "",
+  "brands": [
+   "Sonos"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Staples gives its Easy Button a menacing black twin",
+   "summary": "The new \"Hard vs. Easy\" platform pits a black Hard Button against the 20-year-old red icon, dramatizing office disasters that Staples' B2B services fix — CMO Bob Sherwin calls it \"a platform more than just a campaign.\"",
+   "chip": {
+    "label": "New brand character",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/staples-cmo-on-introducing-a-hard-button-amid-bigger-b2b-push/830611/",
+   "brands": [
+    "Staples"
+   ]
+  },
+  {
+   "headline": "Wonderful Pistachios drafts seven college athletes instead of one celebrity",
+   "summary": "\"Don't Hold Back All-Stars\" debuts a trading-card-style roster spanning track, basketball, football and volleyball — an athlete-first bet on authenticity over a single famous face.",
+   "chip": {
+    "label": "NIL play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/wonderful-pistachios-spotlights-first-nil-roster-in-social-campaign/830629/",
+   "brands": [
+    "Wonderful Pistachios"
+   ]
+  },
+  {
+   "headline": "Denny's, JCPenney and Skittles all decided the '90s sitcom is the new ad unit",
+   "summary": "Laugh tracks, gauzy filters and reality-show-style auditions are standing in for straight pitches — Denny's \"Welcome to Denny's,\" JCPenney's \"Retail Rejuvenation\" and Skittles' TikTok sitcom \"Ghost Roommate\" all disguise the ad as the show.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/ad-campaigns-classic-tv-show-formats-dennys-jc-penney",
+   "brands": [
+    "Denny's",
+    "JCPenney",
+    "Skittles",
+    "TikTok"
+   ]
+  },
+  {
+   "headline": "Applebee's turns one viral burger into an entire cheese-dunked menu platform",
+   "summary": "The queso-dipped O-M-Cheese Burger became Applebee's most-ordered burger within months of its January launch, and now spins off the O-M-Cheese-adilla — CMO Michelle Chin says it's about \"elevat[ing] an American icon.\"",
+   "chip": {
+    "label": "Platform extension",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/applebees-omcheese-platform-expansion/830642/",
+   "brands": [
+    "Applebee's"
+   ]
+  },
+  {
+   "headline": "A Slovak music festival goes full rave nostalgia for its 2026 identity",
+   "summary": "Andrej & Andrej Studio's redesign for Pohoda Festival leans into '90s geometric type, italic motion and neon color for a system built to move the way the event does.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_pohoda_festival_2026_by_andrej_andrej_studio.php",
+   "brands": [
+    "Pohoda Festival",
+    "Andrej & Andrej Studio"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Meta builds itself a front door for the $37B creator economy",
+   "summary": "A new global Creator Marketing Hub consolidates discovery, AI-assisted matchmaking and expanding live-shopping video ads to Instagram — Meta's bid to own the brand-creator handshake, not just the media buy.",
+   "chip": {
+    "label": "Distribution shift",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/meta-streamlines-creator-brand-tie-ups-with-new-marketing-hub/830593/",
+   "brands": [
+    "Meta",
+    "Instagram"
+   ]
+  },
+  {
+   "headline": "Pinterest officially stops calling itself a discovery platform",
+   "summary": "New visual search ads, self-serve A/B testing and an AI \"taste cluster\" engine back CEO Bill Ready's declaration at the company's ad event: \"Pinterest is now a performance platform.\"",
+   "chip": {
+    "label": "Ad-tech pivot",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/pinterest-visual-search-performance-marketing-tools",
+   "brands": [
+    "Pinterest"
+   ]
+  },
+  {
+   "headline": "Lowe's folds e-commerce into the CMO's job description",
+   "summary": "Jen Wilson's newly expanded EVP role now owns Lowes.com and Marketplace alongside retail media and loyalty — a bet that \"omnichannel, end-to-end personalization\" only works with one person owning the whole funnel.",
+   "chip": {
+    "label": "CMO scope creep",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/why-lowes-cmo-jen-wilson-added-digital-commerce-to-her-portfolio/830308/",
+   "brands": [
+    "Lowe's"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in this week's ad roundup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Zoom",
+    "what": "casts Kate McKinnon as a scheming \"evil CEO\" in the sequel to its Bowen Yang-led global brand reset"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Samsung",
+    "what": "recruits Couples Therapy's Dr. Orna Guralnik plus three celebrity duos, including Clay Matthews and Nick Foles, to sell phone-switching as a breakup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "IHOP",
+    "what": "soundtracks its stuffed French toast relaunch with Katseye's \"Pinky Up\" — the same track Hershey's used two weeks earlier"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Guardant Health",
+    "what": "casts Grey's Anatomy's Patrick Dempsey to front \"The Reckoning,\" a colorectal-cancer-screening campaign built around a wall of victims' names"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Accredited Debt Relief",
+    "what": "taps former NFL coach Bill Cowher as its debt-relief pitchman, timed to its first-ever media AOR appointment"
+   },
+   {
+    "date": "2026-09-16",
+    "brand": "Coach",
+    "what": "casts Elle Fanning as a bus driver ferrying musician PinkPantheress for its \"Live Your Story\" Tabby campaign"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Zoom",
+    "what": "writes SNL's Colin Jost into the same campaign universe as Bowen Yang and Kate McKinnon, stacking a third comedian onto one franchise"
+   },
+   {
+    "date": "2026-09-18",
+    "brand": "Converse",
+    "what": "puts new global ambassador Karina of aespa at the center of a Chuck 70 X spot that backfires into an apology, exposing the read-risk of the celebrity bet"
+   }
+  ],
+  "reading": "A rare quiet beat — no new entry today, the first gap in six weeks, and it lands right after Converse's apology rattled the format. Prediction: this is a pause, not a retreat. Expect the tally to resume by midweek once the Converse story cools, but watch for the first brand that visibly adds a \"global read\" sign-off to its celebrity creative before launch — that's the tell that the format is maturing, not shrinking."
+ },
+ "substack_prompt": "Two very different categories used the same word this week to describe their marketing: platform, not campaign. Staples' CMO calls Hard Button \"a platform more than just a campaign,\" and Applebee's is doing the exact same move with O-M-Cheese — turning one viral hit into a reusable idea engine instead of a one-and-done push. Angle: write about the shift from campaign-thinking to platform-thinking in brand marketing — what makes an idea \"platform-worthy\" versus a stunt that should stay a stunt, and give P&G brand managers a quick test for pressure-checking their own campaigns before they greenlight one more launch that never gets a season two. It's timely because both stories broke within a day of each other, neither company is treating it as a coincidence — Chin says \"you'll continue to see us reimagine,\" Sherwin says the same construct can \"tell many, many\" more stories — and it gives you a structural lens the trade coverage isn't using yet.",
+ "footer": {
+  "time_et": "06:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (6 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (0 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "9 items (Ad Age & The Drum blocked 403; 3 used)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "9"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 9
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-20-edition-049.html"
+}

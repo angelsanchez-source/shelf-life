@@ -1,0 +1,179 @@
+{
+ "date": "2026-11-30",
+ "edition": 118,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Ingredient-ification",
+    "hot": true
+   },
+   {
+    "label": "Kraft Heinz",
+    "hot": false
+   },
+   {
+    "label": "Sphere Stunt",
+    "hot": false
+   }
+  ],
+  "headline": "Jell-O Just Declared It's Not a Kids' Dessert Anymore",
+  "summary": "Kraft Heinz handed Jell-O its biggest marketing outlay in more than a decade for \"Oh Hello, Jell-O,\" a Johannes Leonardo platform that drags the 80-year-old wobble-dessert out of the Jell-O-mold aisle and into the cooking aisle — pitching the powder as a base for cake mixes, cookies and tiramisu, not just a kids' snack cup. The rollout leans on a Las Vegas Sphere takeover and Jell-O's first-ever connected-TV buy, the kind of media weight usually reserved for a launch, not a 125-year-old SKU.",
+  "why_it_matters": "This isn't a one-off. Sister brand Philadelphia is running the identical play this same week, raising its holiday spend 15% to reposition cream cheese as \"a cooking essential\" rather than a bagel spread (see Fresh on the Shelf). Two legacy Kraft Heinz brands, same week, same brief: stop being a category of one occasion and become an ingredient with ten. That's the actual move packaged food is making right now as the \"better-for-you\" and GLP-1 pressure squeezes the snack aisle — widen the use case instead of reformulating the product.",
+  "take_starter": "If \"ingredient-ification\" is the new survival move for stalled legacy brands, which category does it next — and can a Sphere stunt actually move a brand that's spent 80 years being a punchline before it moves the P&L?",
+  "url": "",
+  "brands": [
+   "Jell-O",
+   "Kraft Heinz",
+   "Johannes Leonardo",
+   "Sphere",
+   "Philadelphia"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Coke Quietly Walked Back Its AI Santa",
+   "summary": "Coca-Cola dropped the generative-AI creative it ran last holiday season and returned to traditionally shot, human-made spots for this year's \"Enjoy Joy\" campaign, after the AI ads beat internal benchmarks but split viewers anyway.",
+   "chip": {
+    "label": "AI Retreat",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215/",
+   "brands": [
+    "Coca-Cola"
+   ]
+  },
+  {
+   "headline": "Chewy Went Full Puppet to Dodge the \"AI Slop\" Label",
+   "summary": "Chewy's first national stop-motion push — handmade puppets, zero AI, tied to its Chewy Claus pet-letter bit — joins Levi's claymation spot in a season where \"we made this with our hands\" is becoming its own marketing claim.",
+   "chip": {
+    "label": "Anti-AI Slop",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/chewy-jumps-on-stop-motion-animation-trend-lighting-up-holiday-ads/875412/",
+   "brands": [
+    "Chewy",
+    "Levi's"
+   ]
+  },
+  {
+   "headline": "Philadelphia Wants to Be Your Cooking Essential, Not Your Bagel's Sidekick",
+   "summary": "Philadelphia is raising holiday marketing spend 15% and shipping 100+ new content pieces behind \"Really Philly Good,\" pushing the cream cheese from spread to baking-and-cooking staple — the same brief Jell-O got this week, from the same parent.",
+   "chip": {
+    "label": "Ingredient-ification",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/philadelphia-whips-up-bigger-holiday-marketing-spend-amid-brand-revamp/875325/",
+   "brands": [
+    "Philadelphia",
+    "Jell-O"
+   ]
+  },
+  {
+   "headline": "Hershey Made a 90-Minute Movie and Swears It's Not an Ad",
+   "summary": "Hershey's company-backed biopic of founder Milton Hershey anchors a wider push — 5-cent retro candy bars on Amazon and Walmart, QR-coded vintage packaging, creator content — all built to feel like heritage, not a commercial, echoing the Macy's-parade move from this weekend.",
+   "chip": {
+    "label": "Heritage as Content",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-hershey-strategized-its-brand-film-to-be-more-than-a-90-minute-ad/875365/",
+   "brands": [
+    "Hershey",
+    "Amazon",
+    "Walmart",
+    "Macy's"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Carl's Jr. Finally Gets an Agency of Record",
+   "summary": "Carl's Jr. hired David&Goliath (an Innocean unit) as its first dedicated AOR for brand strategy and creative, backing the chain's pivot to cooked-to-order burgers and a louder brand personality.",
+   "chip": {
+    "label": "Agency Move",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/carls-jr-taps-davidgoliath-as-marketing-focus-turns-to-boldness/875471/",
+   "brands": [
+    "Carl's Jr.",
+    "David&Goliath",
+    "Innocean"
+   ]
+  },
+  {
+   "headline": "Walmart's Growth Chief Is Already Pricing Out Agentic Ads",
+   "summary": "Walmart Chief Growth Officer Seth Dallaire says shopper curiosity hasn't changed even as AI reshapes browsing, and signaled Walmart is actively working out how advertising fits into a conversational, agent-led shopping flow.",
+   "chip": {
+    "label": "Retail Media Future",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/walmart-mulls-role-advertising-will-play-in-an-agentic-shopping-world/875185/",
+   "brands": [
+    "Walmart"
+   ]
+  },
+  {
+   "headline": "Cyber Week's Real Traffic Spike Isn't Human",
+   "summary": "Human Security projects AI-agent traffic to retailers will run roughly 150x last year's volume this Cyber Week, with Meta's Muse driving nearly 70% of it — forcing retailers to decide fast whether to welcome agent-led shopping or keep blocking it.",
+   "chip": {
+    "label": "Agentic Commerce",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/ai-agent-traffic-to-surge-150x-this-cyber-week-driven-mostly-by-meta-muse/",
+   "brands": [
+    "Human Security",
+    "Meta"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-11-26",
+    "brand": "Aflac",
+    "what": "reunites with Ben Affleck and his Artists Equity for \"High Stakes,\" casting the real Affleck to \"translate\" the Aflac Duck — the tally's first booking built entirely on a mascot-to-surname pun"
+   },
+   {
+    "date": "2026-11-27",
+    "brand": "30 — (none)",
+    "what": "zero new celebrity-centerpiece bookings for a fifth straight day — the freeze now runs clean through Cyber Monday itself"
+   }
+  ],
+  "reading": "Yesterday's call was that Cyber Monday coverage would snap the tally back. It didn't — not yet. What actually broke through this morning instead was a different, cheaper flex: Coke and Chewy both built their pitch around \"no AI, human hands,\" Hershey and Macy's both built theirs around \"we own 80-100 years of this, we don't need to rent a face,\" and two Kraft Heinz brands ran the identical ingredient-reposition brief in the same week. Translation: when the celebrity-casting budget pauses, legacy-brand owned-equity plays fill the vacuum, not silence. Prediction: the celebrity tally reopens this week, but on Cyber Monday deal-day casting (QVC-adjacent hosts, shopping-app faces) rather than another Affleck-scale swing — watch for a \"shop with me\" booking before a cinematic one."
+ },
+ "substack_prompt": "Write \"The Kraft Heinz Ingredient Play\" off Jell-O and Philadelphia running the exact same brief in the same week: stop being a one-occasion product (dessert, bagel spread) and reposition as a cooking essential with ten occasions. Use Jell-O's Sphere takeover and first CTV buy as the splashy half, Philadelphia's quieter 15%-spend-increase-plus-100-pieces-of-content as the grind-it-out half, and argue this is the real move for stalled legacy packaged food — wider use case over reformulation. Timely because it's happening inside the same parent company, the same week, which makes the playbook legible in a way a single brand's move never is.",
+ "footer": {
+  "time_et": "05:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "05:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (0 new in 36h window; 4 backlog items used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (0 new in 36h window; 1 backlog item used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "4 sources (0 used; Brand New: no new rebrands since Nov 20; Marketing Brew: nothing new/unused; Ad Age + The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-11-30-edition-118.html"
+}

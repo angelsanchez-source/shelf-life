@@ -1,0 +1,344 @@
+{
+ "date": "2026-09-11",
+ "edition": 40,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Positioning play",
+    "hot": true
+   },
+   {
+    "label": "Election-season marketing",
+    "hot": false
+   },
+   {
+    "label": "Category disruption",
+    "hot": false
+   }
+  ],
+  "headline": "Johnsonville turns the dinner table into the one ad-free zone left this election season",
+  "summary": "Johnsonville just launched \"Sausage for Dinner,\" a campaign that borrows every trapping of a political ad — red-and-blue lawn signs, billboards, a 30-second spot, community events in swing-adjacent cities — to sell the opposite of politics: an easy, affordable dinner. The tagline doing the work is \"A Sausage in Every Air Fryer,\" and it's the latest chapter of the brand's \"Keep It Juicy\" platform, launched in 2024 around positivity over divisiveness. The timing isn't subtle — Harris Poll data the brand is citing found 81% of Americans think society has gotten too political, and 31% say they've been so distracted by the news cycle they forgot to plan dinner.",
+  "why_it_matters": "This is a category playing defense by going on offense: instead of just avoiding political content near its ads (the standard brand-safety move every media buyer already makes every two years), Johnsonville is actively colonizing the *format* of a political ad to sell calm. It's a sharper, funnier version of the \"neutral ground\" positioning that keeps resurfacing whenever the news cycle gets loud — expect more midterm-adjacent categories to try the same move by October.",
+  "take_starter": "If \"we're the brand that isn't political\" becomes its own crowded, cliché position — every category running the same anti-politics play by Halloween — does the *format* trick (literally mimicking campaign ads) actually buy Johnsonville more shelf space in that pile-up than a brand that just quietly stays out of it?",
+  "url": "",
+  "brands": [
+   "Johnsonville",
+   "Harris Poll"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Bonobos hires The Boys' Jack Quaid to save fall pants from becoming a spec sheet",
+   "summary": "CMO Joe Berean's team swapped product photography for \"The Weekday Warrior Show,\" a sitcom-style, fourth-wall-breaking episodic series starring Quaid — built to carry the brand's \"wry smile\" positioning across social before it ever mentions a single pant feature.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/why-bonobos-fall-campaign-centers-on-episodic-content-with-jack-quaid/829938/",
+   "brands": [
+    "Bonobos"
+   ]
+  },
+  {
+   "headline": "Dunkin' digs up the Spice Girls to out-nostalgia everyone else's ad week",
+   "summary": "The reunion cameo lands as one of 13 star-powered spots in Adweek's weekly roundup — right as trade press keeps crowning \"familiar\" the best-performing brand strategy of the moment (see: Mr. Pibb, yesterday's edition).",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-13-campaigns-that-caught-our-eye-from-dunkin-to-apple/",
+   "brands": [
+    "Dunkin'"
+   ]
+  },
+  {
+   "headline": "Grillo's Pickles is racking up 10 million views by never once acting like a brand",
+   "summary": "No agency polish, no influencer budget — just employees handing out pickles in front of landmarks (the Statue of Liberty bit alone cleared 10M+ views), a recurring \"Sam Sam the Pickle Man\" bit, and a team that optimizes for shares over reach.",
+   "chip": {
+    "label": "Unfiltered brand voice",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/grillos-pickles-social-media-strategy",
+   "brands": [
+    "Grillo's Pickles"
+   ]
+  },
+  {
+   "headline": "Duolingo turns your inability to pronounce \"Balenciaga\" into a fashion capsule",
+   "summary": "Timed to New York Fashion Week, the owl brand teamed with \"Next in Fashion\" designer Megan O'Cain on a capsule collection built entirely around the phonetic spellings of luxury houses nobody can say out loud.",
+   "chip": {
+    "label": "Category jump",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-13-campaigns-that-caught-our-eye-from-dunkin-to-apple/",
+   "brands": [
+    "Duolingo",
+    "Balenciaga"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Amazon just bought its way into your ChatGPT small talk",
+   "summary": "A new pilot lets brands buy sponsored text-and-image units under ChatGPT answers through Amazon's DSP — Delta Vacations is the first advertiser live — with Amazon eyeing non-endemic categories like travel that never needed an Amazon storefront before.",
+   "chip": {
+    "label": "Retail media expansion",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/amazon-pilots-ad-services-in-chatgpt-what-marketers-need-to-know/829945/",
+   "brands": [
+    "Amazon",
+    "ChatGPT",
+    "Delta Vacations"
+   ]
+  },
+  {
+   "headline": "Walmart keeps quietly turning the store itself into a media network",
+   "summary": "New in-store screens push Walmart's ad business further into the same land grab as Amazon's ChatGPT move — retailers are racing to become full-stack ad platforms before anyone else claims the shelf.",
+   "chip": {
+    "label": "Retail media expansion",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-amazon-befriends-openai-and-walmarts-advertising-ambitions-grow/",
+   "brands": [
+    "Walmart",
+    "Amazon"
+   ]
+  },
+  {
+   "headline": "Sony just handed WPP's accuser a receipt WPP didn't want anyone to see",
+   "summary": "New filings show Sony voluntarily shared internal documents corroborating ex-GroupM exec Richard Foster's whistleblower claims of a \"global illegal rebate scheme\" — undercutting WPP's own motion to seal the case.",
+   "chip": {
+    "label": "Holding co. reckoning",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/new-filings-suggest-sony-proactively-shared-internal-wpp-rebate-probe-in-whistleblower-case/",
+   "brands": [
+    "Sony",
+    "WPP",
+    "GroupM"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in this week's ad roundup"
+   }
+  ],
+  "reading": "Tally hits 36 and the two new entries split the pattern right down the middle — Bonobos hires for persona (Quaid's easy-calm energy carrying a scripted bit), Dunkin' hires for pure recall (the Spice Girls need zero introduction). Thirty-six campaigns in, \"borrow a persona\" vs. \"borrow a memory\" is running roughly 50/50 — expect the count to keep climbing weekly through the rest of NFL season."
+ },
+ "substack_prompt": "The Authenticity Arbitrage: Grillo's Pickles is pulling 10M+ organic views off zero media spend — just employees filming themselves at landmarks — while, the same week, Dunkin' paid to reunite the Spice Girls and Bonobos hired Jack Quaid to front a scripted mini-sitcom. Put the three side by side and argue which approach actually compounds brand equity over 12 months versus which one just spikes a single week's view count. Timely because all three surfaced within 24 hours of each other, handing you a clean, low-effort-vs-high-spend head-to-head without needing to manufacture the comparison yourself.",
+ "footer": {
+  "time_et": "06:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:15 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "12 items (Ad Age & The Drum blocked 403; Brand New's rebrand posts unverifiable/paywalled, none used)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-11-edition-040.html"
+}

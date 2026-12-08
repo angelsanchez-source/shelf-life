@@ -1,0 +1,318 @@
+{
+ "date": "2026-09-09",
+ "edition": 38,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "AI backlash positioning",
+    "hot": true
+   },
+   {
+    "label": "Human-first repositioning",
+    "hot": false
+   },
+   {
+    "label": "NFL tentpole buy",
+    "hot": false
+   }
+  ],
+  "headline": "Autodesk picks the NFL Kickoff Game to tell you AI isn't the point",
+  "summary": "Autodesk and Giant Spoon launched \"The World Is Yours for the Making\" during last night's NFL Kickoff Game — a 12-month, all-channel platform that opens on a newborn and moves through real customers (an architect, a dad animating his daughter's teddy bear) making things with Autodesk software. There's emotion, not a single AI capability slide. CMO Dara Treseder's line: \"Technology is for people. What we want to compound is human ingenuity, human agency, and ultimately human progress for good and for everyone.\" The brief explicitly chose sentiment over the category's usual humor, aimed at a stat Treseder cited internally — 39% of Americans now believe AI does more harm than good.",
+  "why_it_matters": "Twenty-four hours after yesterday's story about brands optimizing product pages so AI agents recommend them correctly, here's the mirror image: a software company spending real money to reassure the humans who feel replaced by that exact technology. Same industry, two audiences, two completely different pitches — and Autodesk bet its biggest buy of the year on the human one.",
+  "take_starter": "If \"no AI, just us\" becomes the safe creative choice for every B2B software brand this year, does human-first messaging stop being differentiation and start being category wallpaper — the new stock footage of hands typing on a laptop?",
+  "url": "",
+  "brands": [
+   "Autodesk",
+   "Giant Spoon",
+   "NFL"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Hyundai cuts the car out of its own car commercial",
+   "summary": "Hope on Wheels' \"Little Warrior\" campaign casts a child in gladiator paint as the hero of Pediatric Cancer Awareness Month, with no vehicle in the hero spot — CEO Sean Gilpin: \"This commercial is not about our product. It's just our mission as a brand.\"",
+   "chip": {
+    "label": "Purpose over product",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/inside-the-brand/new-hyundai-campaign-casts-childhood-cancer-survivors-as-warriors/",
+   "brands": [
+    "Hyundai",
+    "Hope on Wheels"
+   ]
+  },
+  {
+   "headline": "Modelo declares college football a tradition, not a sponsorship",
+   "summary": "\"It's Not Just Game Day. It's Tradition.\" is Modelo's biggest college football bet yet — 18% more media spend, Fox/ESPN/Barstool placements and Homefield merch — aimed squarely at closing the awareness gap with Michelob Ultra.",
+   "chip": {
+    "label": "Category challenger",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/modelo-hikes-marketing-spend-on-college-football-for-new-platform/829785/",
+   "brands": [
+    "Modelo",
+    "Michelob",
+    "Fox",
+    "ESPN"
+   ]
+  },
+  {
+   "headline": "The WNBA's Portland Fire hatches a glitter-breathing dragon",
+   "summary": "Rose, the Fire's first mascot, got a full pre-launch ARG (scorch marks, pink glitter clues around Portland) before her reveal, plus a custom Pantone \"Rose Pink\" the team leaned into on purpose — the latest team-sport property discovering a mascot is a brand-building event now.",
+   "chip": {
+    "label": "New brand character",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/portland-fire-mascot-rose-dragon-wnba",
+   "brands": [
+    "Portland Fire",
+    "WNBA"
+   ]
+  },
+  {
+   "headline": "7 Brew's first-ever CMO is running the brand like a TikTok account",
+   "summary": "Ex-KFC marketer Nick Chavez built a \"social by design\" app (#1 on iOS at launch) and a movie-parody content engine on top of 7 Brew's existing 685K-follower TikTok, betting culture-hacking beats a traditional ad budget for the fastest-growing brand in the U.S.",
+   "chip": {
+    "label": "Culture-hacking",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-7-brews-first-cmo-is-marketing-the-fastest-growing-brand-in-the-us/829755/",
+   "brands": [
+    "7 Brew",
+    "TikTok"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Campbell's funds its comeback by firing 13% of its workforce",
+   "summary": "A $500M cost-savings plan (including a 13% headcount cut) is bankrolling a pivot to put 85% of working media into social, influencer, e-commerce and AI platforms — concentrated on Rao's, Goldfish and Pepperidge Farm after an 8% sales decline.",
+   "chip": {
+    "label": "Budget reallocation",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/campbells-heats-up-digital-focus-amid-marketing-reformulation/829764/",
+   "brands": [
+    "Campbell's",
+    "Rao's",
+    "Goldfish",
+    "Pepperidge Farm"
+   ]
+  },
+  {
+   "headline": "Boston Beer poaches Samsung's marketing chief to fix Truly",
+   "summary": "Allison Stransky leaves Samsung US after three years to become Boston Beer's CMO in October, arriving right as the company cuts roughly $20M from underperforming spend — most of it Truly hard seltzer's.",
+   "chip": {
+    "label": "CMO move",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/samsung-us-marketing-chief-allison-stransky-to-join-boston-beer-co-as-cmo/",
+   "brands": [
+    "Boston Beer",
+    "Samsung",
+    "Truly"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   }
+  ],
+  "reading": "Tally holds at 32 — Wednesday's crop was all repositioning and CMO shuffles instead of new faces, the first quiet day since the pattern started in early August. Doesn't mean it's cooling: NFL Week 2 creative is still landing through Thursday, and Boston Beer's incoming CMO has a struggling Truly to fix fast, which is exactly the kind of problem a borrowed face usually solves."
+ },
+ "substack_prompt": "The Two-Front War: In the same 24 hours, Autodesk spent its biggest buy of the year telling humans \"technology is for people\" — while, per yesterday's reporting, Time and Wayfair are quietly rewriting product pages so AI agents recommend them correctly. Same industry, two campaigns running in opposite directions: one built to win over a skeptical human, one built to win over an indifferent algorithm. Write about what happens when a brand's persuasion budget has to fund both pitches at once — does the emotional, human-facing work start reading as compensation for how mechanical the agent-facing work has become? Timely because Autodesk just proved which one still gets the Kickoff Game budget, even as the machine-facing spend is the one nobody's measured yet.",
+ "footer": {
+  "time_et": "07:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "7 items (Ad Age & The Drum blocked; Brand New's 4 rebrands were all small-studio, none consumer-scale)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-09-edition-038.html"
+}

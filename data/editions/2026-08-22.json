@@ -1,0 +1,218 @@
+{
+ "date": "2026-08-22",
+ "edition": 20,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Crisis response",
+    "hot": true
+   },
+   {
+    "label": "Legacy reckoning",
+    "hot": false
+   },
+   {
+    "label": "Mental health",
+    "hot": false
+   }
+  ],
+  "headline": "Neutrogena just apologized for a decision it made eleven years ago — brand reputations have no statute of limitations anymore",
+  "summary": "In 2015, Neutrogena quietly ended its decade-long partnership with actress Hayden Panettiere after she spoke publicly about her postpartum depression. Nobody was litigating that footnote — until Panettiere's death on Aug. 16 sent old interviews and old timelines back into circulation, and the internet did the math out loud. On Aug. 20, more than a decade after the fact, Neutrogena issued a statement conceding the point: \"We are proud to have partnered with her and understand that we made her feel unsupported during a very difficult time.\"",
+  "why_it_matters": "This isn't a live crisis a comms team mismanaged this week; it's a 2015 decision getting re-tried in 2026, because the internet never actually closes a file. The ambassador-management playbook used to assume old contracts stayed old news. That assumption is gone: any past call your brand made about \"who we stand behind and when\" is one resurfaced clip away from becoming this week's headline, apology draft included.",
+  "take_starter": "If a decision that looked defensible in 2015 can become a liability in 2026, how far back should brand teams be auditing their own quiet exits from ambassador deals — and whose job is it to keep that list before the internet keeps it for you?",
+  "url": "",
+  "brands": [
+   "Neutrogena"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Ann Taylor swaps the sale-rack pitch for a Substack column",
+   "summary": "\"This Is Ann,\" the brand's first big campaign since 2017, pairs a New York Fashion Week pop-up and a new visual identity with The Desk — a Substack newsletter built to out-loyal Instagram and outlast whatever's scraping editorial content for AI answers.",
+   "chip": {
+    "label": "Heritage comeback",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/ann-taylor-stages-a-brand-comeback-with-substack-fall-fashion-blitz/828397/",
+   "brands": [
+    "Ann Taylor",
+    "Substack"
+   ]
+  },
+  {
+   "headline": "Gap hires away Walmart's storyteller to make content, not commercials",
+   "summary": "Justin Breton lands at Gap Inc. to run \"Fashiontainment\" — original entertainment built to live where the audience already is, rather than interrupt whatever they were actually watching.",
+   "chip": {
+    "label": "Content-not-ads play",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/5-marketer-moves-to-know-this-week-klarna-microsoft-and-gap/",
+   "brands": [
+    "Gap",
+    "Walmart"
+   ]
+  },
+  {
+   "headline": "Vuori poaches its CMO straight out of the luxury aisle",
+   "summary": "Carey Collins Krug arrives after runs through Abercrombie & Fitch and Ralph Lauren, a pointed signal that the yoga-pants brand wants to talk like premium, not just athleisure.",
+   "chip": {
+    "label": "Premium pedigree hire",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/5-marketer-moves-to-know-this-week-klarna-microsoft-and-gap/",
+   "brands": [
+    "Vuori",
+    "Abercrombie & Fitch",
+    "Ralph Lauren"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Klarna's marketing chief heads for the exit after a decade at the wheel",
+   "summary": "CMO David Sandström departs at the start of 2027, leaving the fintech to find new marketing leadership right as it keeps pushing deeper into commerce media.",
+   "chip": {
+    "label": "Leadership exit",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/5-marketer-moves-to-know-this-week-klarna-microsoft-and-gap/",
+   "brands": [
+    "Klarna"
+   ]
+  },
+  {
+   "headline": "Microsoft's AI marketing chief is already gone — six months in",
+   "summary": "Andréa Mallard exits the newly created AI CMO role after arriving from a seven-year run at Pinterest, an early data point on just how unstable \"AI marketing\" titles still are at the top.",
+   "chip": {
+    "label": "AI marketing churn",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/5-marketer-moves-to-know-this-week-klarna-microsoft-and-gap/",
+   "brands": [
+    "Microsoft",
+    "Pinterest"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   }
+  ],
+  "reading": "First quiet day for the tally since it started — nobody added a fifteenth-plus face to a campaign today. That's not the pattern breaking, it's the market digesting IM8's equity move from Thursday. The next entry will tell us which era we're actually in: a straight fee deal reverts to type, an equity offer from a rival wellness brand confirms the shift is real."
+ },
+ "substack_prompt": "\"The Decade-Later Apology.\" Neutrogena just proved brand accountability has no expiration date: a 2015 ambassador decision required a 2026 public apology, triggered not by a new complaint but by a death and a resurfaced timeline. Use The Receipt Check structure — treat the 2015 exit as the \"promise\" (an implicit statement of what the brand claimed to value), track what actually happened to the relationship in the years since, then score whether the apology closes the gap or is just a PR patch. Timely because it's a live test case for \"duty of care to talent\" becoming a brand-value line item instead of a legal one — and every brand manager running an ambassador program right now is quietly re-reading their own contracts today.",
+ "footer": {
+  "time_et": "06:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 1 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 5 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "0 used — Brand New & Marketing Brew scanned, nothing in window; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-22-edition-020.html"
+}

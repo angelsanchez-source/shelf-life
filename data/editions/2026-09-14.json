@@ -1,0 +1,283 @@
+{
+ "date": "2026-09-14",
+ "edition": 43,
+ "read_time_min": 3,
+ "big_one": {
+  "chips": [
+   {
+    "label": "New CMO debut",
+    "hot": true
+   },
+   {
+    "label": "Positioning pivot",
+    "hot": false
+   },
+   {
+    "label": "AI-search hedge",
+    "hot": false
+   }
+  ],
+  "headline": "ZocDoc quietly retires \"any doctor\" — its new CMO's debut campaign is really a hedge against AI answer engines",
+  "summary": "ZocDoc's \"Ready to Be Seen?\" campaign launched Monday across TV, audio, social and digital from agency SpecialGuest, running three vignettes — an injured athlete, a guy with cat allergies, a woman with abnormal menstrual pain — that all land on the same beat: the goal was never just finding a doctor, it's finding the right one. The brand's own interface plays \"a fourth character\" in each spot, the thing patients confide in before they ever sit in an exam room. It's the first campaign under new CMO Brian Irving, who frames the reset plainly: \"when we start with the patient, that becomes our North Star.\" It also drops the same stretch ZocDoc rolled out a Google Gemini integration, backed by a company survey claiming 71% of patients care as much about finding the right doctor as getting seen fast.",
+  "why_it_matters": "On-demand service brands have spent a decade selling pure speed: get matched now, get seen now. Once AI answer engines can do that fast-matching step themselves, the only durable value left to own is match quality, not availability — which is exactly the ground ZocDoc just planted its flag on, a few weeks into a new CMO's tenure. Same instinct as Sunday's Mr. Pibb story, just pointed at a promise instead of a can: when the market gets tight, brands don't invent something new, they relaunch what they already had the rights to.",
+  "take_starter": "If AI search is about to commoditize \"find me a doctor/plumber/mechanic fast,\" which category leader still hasn't repositioned around match quality instead of speed — and what happens to them if they wait until it's someone else's headline?",
+  "url": "",
+  "brands": [
+   "ZocDoc",
+   "SpecialGuest",
+   "Gemini"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "OutFront poaches a Droga5 creative director to run its first-ever creative C-suite seat",
+   "summary": "Mariano Jeger — ex-R/GA Latin America CCO, ex-Apple hand at TBWA\\Media Arts Lab, most recently an executive creative director at Droga5 — becomes the first chief creative officer of IRL Studios, OutFront's newly merged Creative Studios-plus-XLabs unit for out-of-home clients.",
+   "chip": {
+    "label": "Creative leadership shake-up",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/droga5-mariano-jeger-outfront-irl-studios/",
+   "brands": [
+    "OutFront",
+    "IRL Studios",
+    "Droga5"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Howl sells off the creator business it rebranded itself around — after reportedly owing creators up to $900K",
+   "summary": "Taboola's Connexity commerce platform quietly bought Howl's creator-affiliate division in August for an undisclosed sum and has already paid off Howl's backlog of creator debts; Howl says it's pivoting next to \"AI-native commerce.\"",
+   "chip": {
+    "label": "Creator-commerce consolidation",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/dealroom/howl-sells-creator-business-taboola-connexity/",
+   "brands": [
+    "Howl",
+    "Taboola",
+    "Connexity"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in this week's ad roundup"
+   }
+  ],
+  "reading": "Third straight quiet morning for new celebrity centerpieces — today's whole slate skipped star power: a CMO's debut positioning reset, an agency creative-chair hire, and a distressed creator-commerce sale. Read that as a Monday-morning trickle, not a trend reversal — trade press is still clearing out its holiday weekend backlog, and this tally has always reloaded within 48 hours of going quiet before."
+ },
+ "substack_prompt": "The New-CMO Tell: ZocDoc's first campaign under CMO Brian Irving doesn't just swap \"book a doctor fast\" for \"book the *right* doctor\" — it lands the same stretch the company plugged into Google Gemini, which means the real audience for this positioning shift might be AI answer engines as much as patients. Write about what a debut repositioning campaign reveals about the brief a new CMO inherited, then name one category — travel, home services, financial advice — where the \"fast\" promise is about to get commoditized by AI search, and call who repositions first. Timely because \"Ready to Be Seen?\" is days old and nobody's connected it to the Gemini integration yet.",
+ "footer": {
+  "time_et": "07:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (0 within 36h)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (3 within 36h)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "7 items (0 new; Ad Age & The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "3"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 3
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-14-edition-043.html"
+}

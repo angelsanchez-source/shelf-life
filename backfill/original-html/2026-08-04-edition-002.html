@@ -1,0 +1,471 @@
+<title>Shelf Life — Morning Brand Briefing</title>
+<style>
+  :root {
+    --paper: #FBF9F4;
+    --card: #FFFFFF;
+    --ink-strong: #0E0D0A;
+    --ink: #23211C;
+    --ink-soft: #6B675C;
+    --line: #E4E0D4;
+    --tag-red: #C93A2B;
+    --tag-red-ink: #FFFFFF;
+    --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7;
+    --note: #FFF6D8;
+    --note-edge: #E8D89A;
+    --chip-bg: #F1EEE4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #1C1B17;
+      --card: #26241F;
+      --ink-strong: #FFFDF3;
+      --ink: #EDEAE0;
+      --ink-soft: #A39E8F;
+      --line: #3A372E;
+      --tag-red: #E05543;
+      --tag-red-ink: #1C1B17;
+      --leaf: #8FBB9C;
+      --leaf-soft: #2C332C;
+      --note: #33301F;
+      --note-edge: #555030;
+      --chip-bg: #33312A;
+    }
+  }
+  :root[data-theme="light"] {
+    --paper: #FBF9F4; --card: #FFFFFF; --ink-strong: #0E0D0A; --ink: #23211C; --ink-soft: #6B675C;
+    --line: #E4E0D4; --tag-red: #C93A2B; --tag-red-ink: #FFFFFF; --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7; --note: #FFF6D8; --note-edge: #E8D89A; --chip-bg: #F1EEE4;
+  }
+  :root[data-theme="dark"] {
+    --paper: #1C1B17; --card: #26241F; --ink-strong: #FFFDF3; --ink: #EDEAE0; --ink-soft: #A39E8F;
+    --line: #3A372E; --tag-red: #E05543; --tag-red-ink: #1C1B17; --leaf: #8FBB9C;
+    --leaf-soft: #2C332C; --note: #33301F; --note-edge: #555030; --chip-bg: #33312A;
+  }
+
+  html { background: var(--paper); }
+  body {
+    font-family: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    line-height: 1.55;
+    margin: 0;
+    padding: 0 20px 64px;
+  }
+  .sheet { max-width: 680px; margin: 0 auto; }
+
+  /* ---------- masthead ---------- */
+  header { padding: 40px 0 20px; border-bottom: 3px solid var(--ink); }
+  .demo-band {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--tag-red);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: "Futura", "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    line-height: 1;
+  }
+  h1 .accent { color: var(--tag-red); }
+  .tagline { font-size: 15px; color: var(--ink-soft); font-style: italic; margin: 0; }
+  .dateline {
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  /* ---------- shelf tag section labels ---------- */
+  .shelf-tag {
+    display: inline-flex; align-items: stretch;
+    margin: 44px 0 16px;
+    border: 1.5px solid var(--ink);
+    background: var(--card);
+  }
+  .shelf-tag .price {
+    background: var(--tag-red); color: var(--tag-red-ink);
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; padding: 6px 10px;
+    letter-spacing: 0.06em;
+  }
+  .shelf-tag .name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    display: flex; align-items: center; padding: 6px 12px;
+  }
+  .shelf-tag .barcode {
+    width: 34px; margin: 5px 8px 5px 0;
+    background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px);
+  }
+
+  /* ---------- big one ---------- */
+  .big {
+    background: var(--card); border: 1.5px solid var(--ink);
+    padding: 26px 28px 24px;
+    box-shadow: 5px 5px 0 var(--line);
+  }
+  .big h2 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 26px; line-height: 1.15;
+    margin: 10px 0 12px; text-wrap: balance;
+  }
+  .big p { margin: 0 0 12px; font-size: 15.5px; }
+  .kicker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--chip-bg); color: var(--ink-soft);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip.hot { background: var(--tag-red); color: var(--tag-red-ink); }
+  .chip.leaf { background: var(--leaf-soft); color: var(--leaf); }
+  .why {
+    border-left: 3px solid var(--tag-red);
+    padding: 2px 0 2px 14px; margin: 16px 0 0;
+    font-size: 14.5px;
+  }
+  .why b { color: var(--tag-red); font-family: "Futura", sans-serif; letter-spacing: 0.08em; font-size: 12px; text-transform: uppercase; }
+
+  /* ---------- quick hits ---------- */
+  .hit { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .hit:last-of-type { border-bottom: none; }
+  .hit h3 { font-size: 16.5px; margin: 0 0 5px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hit p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-soft); }
+  .hit .src {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--leaf); text-decoration: none;
+  }
+  .hit .src:hover, .hit .src:focus-visible { text-decoration: underline; }
+
+  /* ---------- pattern watch ---------- */
+  .pattern {
+    background: var(--leaf-soft); border: 1.5px solid var(--leaf);
+    padding: 20px 24px;
+  }
+  .pattern h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 14px;
+    color: var(--leaf); margin: 0 0 8px;
+  }
+  .pattern p { margin: 0 0 10px; font-size: 14.5px; }
+  .tally {
+    font-family: "SF Mono", Menlo, monospace; font-size: 12.5px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .tally li { padding: 3px 0; }
+  .tally .d { color: var(--ink-soft); }
+
+  /* ---------- prompt note ---------- */
+  .note-card {
+    background: var(--note); border: 1px solid var(--note-edge);
+    padding: 20px 24px; transform: rotate(-0.4deg);
+  }
+  .note-card h3 {
+    font-family: "Futura", sans-serif; text-transform: uppercase;
+    letter-spacing: 0.1em; font-size: 13px; margin: 0 0 8px;
+  }
+  .note-card p { margin: 0; font-size: 15px; font-style: italic; }
+
+  /* ---------- structure generator ---------- */
+  .structure {
+    margin-top: 14px;
+    background: var(--card); border: 1.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--line);
+    padding: 20px 24px;
+  }
+  .structure-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 4px;
+  }
+  .structure-head h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; margin: 0;
+    color: var(--ink-strong);
+  }
+  .deal-btn {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--tag-red); color: var(--tag-red-ink);
+    border: 1.5px solid var(--ink);
+    padding: 7px 14px; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .deal-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--line); }
+  .deal-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--line); }
+  .deal-btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .structure-name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 21px; margin: 12px 0 2px; color: var(--ink-strong);
+  }
+  .structure-fit { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0 0 12px; }
+  .beats { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
+  .beats li {
+    counter-increment: beat;
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 7px 0; border-top: 1px dashed var(--line);
+    font-size: 14.5px;
+  }
+  .beats li::before {
+    content: counter(beat, decimal-leading-zero);
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; color: var(--tag-red); flex: 0 0 auto;
+  }
+  .beats b { color: var(--ink-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .structure.dealing .deal-body { animation: deal 0.28s ease; }
+    @keyframes deal {
+      from { opacity: 0; transform: translateY(6px) rotate(-0.5deg); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  /* ---------- receipt footer ---------- */
+  footer {
+    margin-top: 52px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11.5px; color: var(--ink-soft);
+    border-top: 2px dashed var(--line);
+    padding-top: 18px;
+  }
+  footer .row { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  footer .total { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; color: var(--ink); }
+  a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { .note-card { transform: none; } }
+</style>
+
+<div class="sheet">
+  <header>
+    <div class="demo-band">▸ Compiled from live trade feeds · refreshed every morning</div>
+    <h1>Shelf<span class="accent">/</span>Life</h1>
+    <p class="tagline">Your morning walk down the aisle — brand moves, the day they happen.</p>
+    <div class="dateline">
+      <span>TUE · AUG 4 · 2026</span>
+      <span>EDITION Nº 002</span>
+      <span>READ TIME ≈ 5 MIN</span>
+    </div>
+  </header>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№1</span><span class="name">The Big One</span><span class="barcode"></span></div>
+
+  <article class="big">
+    <div class="kicker-row">
+      <span class="chip hot">Nostalgia play</span>
+      <span class="chip">Celebrity casting</span>
+      <span class="chip">CPG · Retail · QSR</span>
+    </div>
+    <h2>Every brand just hired your 2004 crush</h2>
+    <p>In the span of a few weeks, Chad Michael Murray has fronted an 85-second Bubly fantasy spot and a Snackish ad leaning on his <i>A Cinderella Story</i> fame; Devon Sawa is the new face of Vera Bradley; Panera brought in <i>Gilmore Girls</i> alums Jared Padalecki and Matt Czuchry; and Jarlsberg and Starbucks both tapped Adrian Grenier's <i>Devil Wears Prada</i> residue. Five brands, five categories — beverage, snacks, handbags, cheese, coffee — running the identical casting insight at the identical moment.</p>
+    <div class="why">
+      <b>Why it matters</b> — this isn't a standalone stunt, it's the same nostalgia defense the industry has been running all week (Pedigree, Express, Goldfish — see Pattern Watch) wearing a different costume. Instead of reviving a brand's own heritage, marketers are renting yours: the actors who defined your middle school crush era, now selling you cheese. Industry logic is explicit — "everything is so complicated and scary right now," so nostalgia offers "what felt simple" with zero political undertone, aimed at millennials with real purchasing power and a Gen Z audience developing "borrowed nostalgia" for eras they never lived.
+    </div>
+    <div class="why" style="border-left-color: var(--leaf); margin-top:10px;">
+      <b style="color:var(--leaf)">Your take starter</b> — When five unrelated categories converge on the same emotional insight in the same month, is that sharp audience research, or is the whole industry just scared to try anything original?
+    </div>
+  </article>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№2</span><span class="name">Fresh on the Shelf</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Gap sends Hailey Bieber back to 1996</h3>
+    <p>Low-rise jeans, one campaign, zero subtlety — the borrowed-nostalgia machine keeps running.</p>
+    <span class="chip hot">Nostalgia play</span> &nbsp;<a class="src" href="https://www.adweek.com/brand-marketing/adweek-brand-advantage-nostalgia-marketing-needs-a-gen-alpha-strategy/">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Pizza Hut reopens the 2000s value menu</h3>
+    <p>$3 personal pan pizzas return as a throwback line — nostalgia now doubles as an inflation hedge.</p>
+    <span class="chip hot">Nostalgia play</span> &nbsp;<a class="src" href="https://www.adweek.com/brand-marketing/adweek-brand-advantage-nostalgia-marketing-needs-a-gen-alpha-strategy/">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Bath &amp; Body Works brings back Lizzie McGuire</h3>
+    <p>Hilary Duff fronts the new Fruit Fusion range — the third heartthrob-adjacent casting call this week.</p>
+    <span class="chip hot">Nostalgia play</span> &nbsp;<a class="src" href="https://www.adweek.com/brand-marketing/adweek-brand-advantage-nostalgia-marketing-needs-a-gen-alpha-strategy/">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Applebee's CEO admits he was wrong about Survivor</h3>
+    <p>He called the island-catering tie-in "the dumbest thing" he'd heard; it's now one of Applebee's longest-running integrations, with 42M+ social reach off Liz Wilcox's viral meltdown.</p>
+    <span class="chip">Stunt payoff</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/john-peyton-applebees-survivor">marketingbrew.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Meditopia rebrands around "Self Centered"</h3>
+    <p>The mental-health app's new identity, from Artı Stüdyo, reframes self-focus as the whole pitch, not a guilty afterthought.</p>
+    <span class="chip">Rebrand</span> &nbsp;<a class="src" href="https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_meditopia_by_arti_studyo.php">underconsideration.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№3</span><span class="name">At the Register</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Paramount execs say they'll win the WBD merger trial</h3>
+    <p>Leadership goes public with its confidence as the courtroom fight over the Warner Bros. Discovery deal plays out.</p>
+    <span class="chip">M&amp;A</span> &nbsp;<a class="src" href="https://www.adweek.com/convergent-tv/paramount-execs-reveal-why-they-believe-theyll-win-wbd-merger-trial/">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Teads sues Google over ad practices it says never really retired</h3>
+    <p>A direct legal challenge to Google's claimed ad-tech cleanup — accusing it of relabeling, not retiring.</p>
+    <span class="chip">Legal</span> &nbsp;<a class="src" href="https://www.adweek.com/media/teads-sues-google-claiming-some-disputed-ad-practices-were-never-really-retired/">adweek.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№4</span><span class="name">Pattern Watch</span><span class="barcode"></span></div>
+
+  <div class="pattern">
+    <h3>Running tally: the nostalgia index</h3>
+    <p>Campaigns spotted leaning on brand heritage, childhood memory, or borrowed-era casting, last 120 days:</p>
+    <ul class="tally">
+      <li>APR 24 — Pedigree · <span class="d">"Good Then, Better Now" (childhood dogs)</span></li>
+      <li>AUG 03 — Express · <span class="d">Y2K heyday revival with Tinashe</span></li>
+      <li>AUG 04 — Goldfish · <span class="d">heritage assets + better-for-you reframe</span></li>
+      <li>AUG 04 — Gap · <span class="d">Hailey Bieber, 1996 low-rise jeans</span></li>
+      <li>AUG 04 — Pizza Hut · <span class="d">throwback value menu, $3 personal pan pizzas</span></li>
+      <li>AUG 04 — Bath &amp; Body Works · <span class="d">Hilary Duff / Lizzie McGuire, Fruit Fusion</span></li>
+      <li>AUG 04 — Bubly, Vera Bradley, Panera, Jarlsberg, Starbucks · <span class="d">early-2000s heartthrob casting wave (5 brands, 1 week)</span></li>
+    </ul>
+    <p style="margin-top:10px"><b>Reading:</b> nostalgia stopped being a campaign choice and became the default brief — 8 brands in 10 days, spanning CPG, retail, dining, and beverage. Adweek is already publishing "how to do nostalgia for Gen Alpha" think-pieces, which means the format is maturing fast; expect a contrarian backlash piece within the month, and watch for the first brand to visibly overplay it.</p>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№5</span><span class="name">Write This Down</span><span class="barcode"></span></div>
+
+  <div class="note-card">
+    <h3>Today's Substack prompt</h3>
+    <p>"The Nostalgia Ceiling" — eight brands ran the identical play in ten days, from Pedigree to PepsiCo's Bubly, and Adweek is already calling for a "Gen Alpha strategy" to keep the well from running dry. Use the Contrarian Flip structure: steelman why the play is working so well right now, then name the condition under which it curdles — and call the first brand that's going to overplay it.</p>
+  </div>
+
+  <section class="structure" id="structure">
+    <div class="structure-head">
+      <h3>Article structure — a shape for today's prompt</h3>
+      <button class="deal-btn" id="dealBtn" type="button">↻ Deal me another</button>
+    </div>
+    <div class="deal-body" id="dealBody" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>SOURCES SCANNED THIS MORNING</span><span>19:08 ET</span></div>
+    <div class="row"><span>MARKETING DIVE (RSS)</span><span>10 items</span></div>
+    <div class="row"><span>ADWEEK (RSS)</span><span>10 items</span></div>
+    <div class="row"><span>BRAND NEW · MARKETING BREW (page scan)</span><span>14 items — Ad Age, The Drum blocked</span></div>
+    <div class="row total"><span>STORIES THAT MADE THE CUT</span><span>8</span></div>
+    <div class="row"><span>*** THANK YOU · SEE YOU TOMORROW ***</span><span></span></div>
+  </footer>
+</div>
+
+<script>
+  const STRUCTURES = [
+    {
+      name: "The Trend Triangulation",
+      fit: "Best when you have 3+ examples of the same play — like today.",
+      beats: [
+        ["Name the pattern", "give the trend a sticky label in the first two sentences (“the heritage defense”)."],
+        ["Exhibit A, B, C", "one tight paragraph per campaign — what they did, not everything about them."],
+        ["Why now", "the market condition all three brands are reacting to. This is the actual insight."],
+        ["Who's next", "predict the next brand or category to run the play. Be specific; you can score yourself later."],
+        ["Your verdict", "does the play work, and for whom does it backfire?"]
+      ]
+    },
+    {
+      name: "The Brief Reconstruction",
+      fit: "Best for a single standout campaign you can reverse-engineer.",
+      beats: [
+        ["The work", "describe the campaign in two sentences, like you'd pitch it to a friend."],
+        ["Reconstruct the brief", "write the one-page brief that must have produced this — objective, insight, audience, single-minded proposition."],
+        ["The tell", "one detail in the execution that reveals the strategy (casting, tagline verb, channel choice)."],
+        ["What you'd have pushed back on", "your practitioner's edge — the risk the team accepted."],
+        ["Steal this", "one transferable move a reader could use Monday morning."]
+      ]
+    },
+    {
+      name: "The Contrarian Flip",
+      fit: "Best when trade press is unanimously praising something.",
+      beats: [
+        ["The consensus", "steelman the praise — why everyone loves it."],
+        ["The crack", "the assumption the consensus rests on, stated plainly."],
+        ["The evidence", "one historical campaign where this same play aged badly."],
+        ["The condition", "under what circumstances the critics (you) turn out wrong — intellectual honesty is the moat."],
+        ["The reframe", "what you'd measure in 6 months to settle it."]
+      ]
+    },
+    {
+      name: "The Head-to-Head",
+      fit: "Best when two brands run the same play with different execution.",
+      beats: [
+        ["The matchup", "two campaigns, same strategy, framed as a bout."],
+        ["Round 1: insight", "whose consumer truth is sharper?"],
+        ["Round 2: craft", "whose execution actually delivers the insight?"],
+        ["Round 3: fit", "which brand had the right to run this play — and which is borrowing clothes?"],
+        ["Scorecard", "call a winner and say what the loser should have done instead."]
+      ]
+    },
+    {
+      name: "The Time Capsule",
+      fit: "Best for heritage brands making a move that echoes their past.",
+      beats: [
+        ["The move", "today's campaign in one paragraph."],
+        ["Rewind", "the brand's 2–3 defining positioning eras, fast — a timeline, not a history lesson."],
+        ["Continuity or break", "is the new work a return to form or a reinvention? Take a side."],
+        ["The audience shift", "who they were talking to then vs. now (often: the same people, older)."],
+        ["What it signals", "what this tells you about where the category thinks it's headed."]
+      ]
+    },
+    {
+      name: "The Practitioner's Eye",
+      fit: "Best for flexing insider credibility on any single campaign.",
+      beats: [
+        ["What civilians see", "the campaign as a normal person experiences it."],
+        ["What you see", "3 things only someone who's sat in the brand-team chair would notice."],
+        ["The invisible decision", "the hardest internal call this work implies (budget shift, agency change, killed alternative)."],
+        ["The metric that matters", "what the team is actually being graded on — rarely what the press release says."],
+        ["The lesson", "one principle, stated like you'd tell a junior brand manager."]
+      ]
+    },
+    {
+      name: "The Symptom Diagnosis",
+      fit: "Best when a campaign feels like evidence of something bigger.",
+      beats: [
+        ["The symptom", "the campaign, presented as a data point rather than the story."],
+        ["The disease", "the underlying market pressure producing it (ingredient anxiety, retail media squeeze, AI search)."],
+        ["Second opinions", "two other symptoms of the same disease from different categories."],
+        ["Prognosis", "how this pressure reshapes briefs over the next year."],
+        ["Prescription", "what you'd do if you ran a brand exposed to it."]
+      ]
+    },
+    {
+      name: "The Receipt Check",
+      fit: "Best for revisiting a campaign 3–6 months later — nobody does this.",
+      beats: [
+        ["The promise", "what the brand and its agency claimed at launch (quote the press release)."],
+        ["The receipts", "what actually happened — search interest, shelf presence, follow-up work, silence."],
+        ["Kept or broken", "your honest scoring of promise vs. outcome."],
+        ["Why the gap", "the structural reason launches over-promise (award season, CMO tenure, agency PR)."],
+        ["The watchlist", "today's fresh launch you're filing away to receipt-check next quarter."]
+      ]
+    }
+  ];
+
+  const dealBody = document.getElementById("dealBody");
+  const dealBtn = document.getElementById("dealBtn");
+  const section = document.getElementById("structure");
+  let current = -1;
+
+  function deal() {
+    let next;
+    do { next = Math.floor(Math.random() * STRUCTURES.length); } while (next === current && STRUCTURES.length > 1);
+    current = next;
+    const s = STRUCTURES[current];
+    dealBody.innerHTML =
+      '<p class="structure-name">' + s.name + '</p>' +
+      '<p class="structure-fit">' + s.fit + '</p>' +
+      '<ol class="beats">' +
+      s.beats.map(function (b) { return '<li><span><b>' + b[0] + '</b> — ' + b[1] + '</span></li>'; }).join('') +
+      '</ol>';
+    section.classList.remove("dealing");
+    void section.offsetWidth;
+    section.classList.add("dealing");
+  }
+
+  dealBtn.addEventListener("click", deal);
+  deal();
+</script>

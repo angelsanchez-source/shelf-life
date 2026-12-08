@@ -1,0 +1,313 @@
+{
+ "date": "2026-09-04",
+ "edition": 33,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "M&A",
+    "hot": false
+   },
+   {
+    "label": "Legacy vs. insurgent",
+    "hot": false
+   },
+   {
+    "label": "Premiumization",
+    "hot": false
+   }
+  ],
+  "headline": "Barilla eats Goodles — and buys itself a seat at the better-for-you table",
+  "summary": "Barilla, the world's largest pasta maker, announced it will acquire Goodles, the six-year-old \"better-for-you\" mac and cheese brand co-founded by Jen Zeszut, Paul Earle, Gal Gadot and Jaron Varsano. Goodles built its name on higher protein and fiber, ingredients like black truffle and hatch chile, and a $3.79 box price against Kraft's $1.39 — in a mac and cheese category that's grown allergic to price increases but is still expanding 4.5% a year. Terms weren't disclosed. Barilla Group chairman Guido Barilla said he'd \"been following Goodles closely for some time,\" impressed by \"the strength of the brand, the quality of its products, and the momentum behind its growth.\"",
+  "why_it_matters": "Legacy CPG can't organically manufacture the credibility a DTC challenger earns in six years, so it buys it instead. This is the same math behind a decade of Big Food acquiring \"better-for-you\" upstarts — and it's a bet that a $3.79 box price survives first contact with a parent company's margin targets and quarterly reviews.",
+  "take_starter": "The graveyard of acquired challenger brands that lost their edge post-deal is long. What does Barilla specifically have to get right in year one to keep Goodles weird enough to still be worth $3.79?",
+  "url": "",
+  "brands": [
+   "Barilla",
+   "Goodles",
+   "Kraft"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Hoka turns five NYC boroughs into a live leaderboard",
+   "summary": "\"Run Your City\" pipes real Strava mileage and pace data onto digital OOH in Times Square, Tribeca, SoHo and Williamsburg all September, building to an October block party — Hoka's answer to Nike's walker backlash.",
+   "chip": {
+    "label": "Data-personalization stunt",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/hoka-builds-strava-running-stats-into-digital-ooh-campaign/829480/",
+   "brands": [
+    "Hoka",
+    "Strava",
+    "Nike"
+   ]
+  },
+  {
+   "headline": "Mondelēz goes all-in on Chiefs Kingdom and campus football",
+   "summary": "The snack giant signed on with the Kansas City Chiefs and five NCAA programs at once, scaling regional sports marketing instead of one national buy.",
+   "chip": {
+    "label": "Sponsorship land-grab",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/mondelez-sports-marketing-chiefs-ncaa",
+   "brands": [
+    "Mondelez",
+    "Kansas City Chiefs",
+    "NCAA"
+   ]
+  },
+  {
+   "headline": "BMW puts Common behind the wheel",
+   "summary": "The rapper fronts BMW's newest spot, the latest entry in Adweek's \"Ads of the Week\" roundup and one more name added to marketing's favorite casting call.",
+   "chip": {
+    "label": "Celebrity casting",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-hersheys-to-cheez-it/",
+   "brands": [
+    "BMW"
+   ]
+  },
+  {
+   "headline": "Credit One Bank re-ups its dating-show parody",
+   "summary": "The card issuer brings back its reality-TV spoof format for another season, betting comedy recall beats another straight rewards-rate pitch.",
+   "chip": {
+    "label": "Format parody",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-hersheys-to-cheez-it/",
+   "brands": [
+    "Credit One Bank"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "FTC hits Amazon with a $20B ad-auction lawsuit",
+   "summary": "The FTC and 22 states allege Amazon quietly raised minimum prices in its ad auctions and used other tactics to force advertisers into inflated rates.",
+   "chip": {
+    "label": "Regulatory heat",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-amazons-20-billion-lawsuit-and-commerce-medias-first-upfronts/",
+   "brands": [
+    "FTC",
+    "Amazon"
+   ]
+  },
+  {
+   "headline": "Retail media holds its first-ever upfronts",
+   "summary": "Albertsons, Instacart and PayPal pitched brands directly for the first time in a formal upfront setting — commerce media growing up into a real ad channel.",
+   "chip": {
+    "label": "New format",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-amazons-20-billion-lawsuit-and-commerce-medias-first-upfronts/",
+   "brands": [
+    "Albertsons",
+    "Instacart",
+    "PayPal"
+   ]
+  },
+  {
+   "headline": "WPP and S4 catch a bid on \"less bad\" earnings",
+   "summary": "Both holdcos posted revenue declines yet saw stock jump 26% as investors read slowing declines as a bottom — a possible crack in Publicis's runaway lead.",
+   "chip": {
+    "label": "Holdco power shift",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/adweek-agencies-advantage-turnaround-signs-at-wpp-and-s4-could-tip-the-holdco-power-scales/",
+   "brands": [
+    "WPP",
+    "S4 Capital",
+    "Publicis"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   }
+  ],
+  "reading": "Correction from yesterday: we called this pattern quiet. One day later, Common's driving a BMW and Alan Cumming's touring New York for Expedia — 29 entries now and the streak never actually broke, we just had one slow morning. At this pace the real story isn't whether a brand casts someone, it's which category still hasn't."
+ },
+ "substack_prompt": "The Acquisition Autopsy: Barilla just bought Goodles, a six-year-old challenger brand, promising to keep its $3.79 premium and truffle-mac weirdness intact. Pick two prior legacy-buys-insurgent deals (pasta, beer, skincare — pick your category) and check the receipts: did the acquired brand keep its edge, or did it quietly Kraft-ify within 18 months? Timely because the ink on this one is still wet, which means you can put a marker down now and be provably right or wrong later — rarer than it sounds in this business.",
+ "footer": {
+  "time_et": "06:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:15 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "10 items (AdAge/TheDrum blocked)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-04-edition-033.html"
+}

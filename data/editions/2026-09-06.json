@@ -1,0 +1,320 @@
+{
+ "date": "2026-09-06",
+ "edition": 35,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   {
+    "label": "Positioning shift",
+    "hot": false
+   },
+   {
+    "label": "Legacy fragrance revival",
+    "hot": false
+   }
+  ],
+  "headline": "Axe turns its own cringe bro-era into the punchline — and the pitch",
+  "summary": "Unilever's Axe is out with \"You Got Better. So Did We.,\" a social-first campaign that spoofs its own early-2000s reputation instead of running from it. In \"Afterdate\" (live now) and \"Wedding\" (rolling out this week), guys catch themselves reverting to spiked hair, popped collars and puka shells before snapping back — while three limited-edition legacy fragrances (Kilo, Touch, Anarchy, originally sold 2002-2012) return in Y2K-style packaging. \"Heritage, remixed for today — grounded in confidence and self-expression,\" is how Dolores Assalini, Head of Axe U.S., frames it. It follows February's \"History of Overdoing It\" and lands while parent Unilever also owns Dr. Squatch — the brand that spent a decade winning market share by mocking exactly the guy Axe used to sell to.",
+  "why_it_matters": "This is a heritage brand deciding its most dated reputation is an asset if you get there first and laugh loudest. It only works because Axe now controls both ends of the joke: the brand everyone mocked, and — since the Dr. Squatch acquisition — the insurgent that built its entire pitch on that mockery. Watch for more conglomerates letting a legacy brand self-parody once they own the disruptor that was profiting off the same bit.",
+  "take_starter": "Unilever now owns both Axe and the brand whose whole identity was \"we're not the Axe body spray guy.\" When the legacy brand starts running the insurgent's old playbook against its former self, is that smart portfolio choreography — or proof the \"edgy disruptor\" pitch has a shelf life the moment its target stops taking the joke personally?",
+  "url": "",
+  "brands": [
+   "Axe",
+   "Unilever",
+   "Dr. Squatch"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Hoka turns your own Strava stats into a Times Square billboard",
+   "summary": "\"Run Your City\" pulls real runners' mileage and pace onto digital screens across four NYC neighborhoods all September, paired with a six-creator borough program timed to Fashion Week.",
+   "chip": {
+    "label": "Data-as-creative",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/hoka-builds-strava-running-stats-into-digital-ooh-campaign/829480/",
+   "brands": [
+    "Hoka",
+    "Strava"
+   ]
+  },
+  {
+   "headline": "A DTC olive oil brand puts two NASCAR drivers on the label of its ad",
+   "summary": "Graza's \"Hot Lap Test\" makes Cup Series drivers Brad Keselowski and Ryan Preece its faces through November — proof this playbook isn't just for brands with Super Bowl budgets.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/how-graza-hopes-to-lap-the-competition-with-some-help-from-nascar/829333/",
+   "brands": [
+    "Graza",
+    "NASCAR"
+   ]
+  },
+  {
+   "headline": "The UPS Store gets its first-ever mascot: meet Blu",
+   "summary": "A new multiyear campaign fronted by brand character Blu — plus NFL-player-turned-small-business-owner Aidan Hutchinson — tries to convince franchisees the chain does more than ship boxes.",
+   "chip": {
+    "label": "New brand character",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/the-ups-store-enlists-first-brand-character-to-support-franchisees/829215/",
+   "brands": [
+    "The UPS Store"
+   ]
+  },
+  {
+   "headline": "Mondelez trades its one big jersey for five college ones",
+   "summary": "Oreo and Ritz's parent adds NCAA tie-ins at Arkansas, Florida, Michigan, USC and Texas, betting regional tailgates cut through harder than one national platform.",
+   "chip": {
+    "label": "Regional playbook",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/mondelez-sports-marketing-chiefs-ncaa",
+   "brands": [
+    "Mondelez",
+    "Oreo",
+    "Ritz",
+    "NCAA"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Barilla buys the mac and cheese brand that made Kraft look cheap",
+   "summary": "The $5.6B pasta giant acquires six-year-old Goodles, which sells for nearly 3x Kraft's price on a plant-nutrient pitch; terms undisclosed.",
+   "chip": {
+    "label": "Premium-izing M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/pasta-powerhouse-barilla-helps-itself-to-posh-mac-and-cheese-upstart-goodles/",
+   "brands": [
+    "Barilla",
+    "Goodles",
+    "Kraft"
+   ]
+  },
+  {
+   "headline": "PepsiCo dumps Omnicom, hands global media to Publicis",
+   "summary": "The switch bankrolls a \"One PepsiCo\" global media model and forces Publicis to drop out of the competing Coca-Cola media pitch.",
+   "chip": {
+    "label": "Agency reshuffle",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/pepsico-hands-global-media-to-publicis-amid-transformation-at-cpg-giant/829556/",
+   "brands": [
+    "PepsiCo",
+    "Omnicom",
+    "Publicis",
+    "Coca-Cola"
+   ]
+  },
+  {
+   "headline": "Athletic Brewing hires a wine-and-spirits guy to run NA beer marketing",
+   "summary": "Dan Kleinman (ex-Deutsch Family Wine & Spirits) becomes CMO Sept. 8 as the category leader — 20.7% off-premise share — keeps spending up double digits.",
+   "chip": {
+    "label": "Leadership hire",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/athletic-brewing-appoints-new-cmo-amid-marketing-push/829349/",
+   "brands": [
+    "Athletic Brewing",
+    "Deutsch Family Wine & Spirits"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   }
+  ],
+  "reading": "Weekend's still mostly dark as expected — but Graza is the tell that this isn't just enterprise-budget behavior anymore. A scrappy DTC olive oil brand reached for two race-car drivers instead of paying for product photography. Tally: 30. Expect challenger brands to lean on borrowed faces even harder as Q4 budgets tighten and original creative gets treated as the expensive option."
+ },
+ "substack_prompt": "The Self-Parody Portfolio: Unilever owns Axe, the brand every millennial mocked for its body-spray cloud — and Dr. Squatch, the brand that built a decade of growth on being \"not that guy.\" This week, Axe started doing Dr. Squatch's old bit to its own history. Write about what happens when a conglomerate owns both sides of a rivalry it helped manufacture: smart portfolio choreography, or proof the \"edgy disruptor\" positioning has an expiration date the moment its target starts telling the joke first? Timely because Axe's second spot, \"Wedding,\" drops this week — giving you a live piece of creative to score against Dr. Squatch's current campaign while both are fresh.",
+ "footer": {
+  "time_et": "06:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "2 items (Brand New quiet; AdAge/TheDrum blocked)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-06-edition-035.html"
+}

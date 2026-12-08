@@ -1,0 +1,448 @@
+{
+ "date": "2026-09-28",
+ "edition": 57,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Owned Equity",
+    "hot": true
+   },
+   {
+    "label": "Patriotic Positioning",
+    "hot": false
+   },
+   {
+    "label": "Tonal Reset",
+    "hot": false
+   }
+  ],
+  "headline": "Jeep swaps its jokes for a flag and bets the rebrand on 85 years of \"built for Uncle Sam\"",
+  "summary": "Jeep's new platform, \"This Is Jeep Country\" from Highdive, is a tonal U-turn: black-and-white war footage, a Revolutionary War reenactment and user-generated outdoor clips cut together under the line \"Build for Uncle Sam long enough, and you start to share a code,\" running across NFL media, streaming and digital through the fall. It's a deliberate break from the comedy-and-multicultural-partnership tone that defined Jeep's marketing for years — head of U.S. advertising Lindsay Dyer Fifelski says the brand is leaning into \"ties to Americana, freedom and adventure\" under new leadership, while separate 30-second cuts still target Black and Hispanic audiences with the same patriotic framing.",
+  "why_it_matters": "This is the same instinct behind Target's red bag and McDonald's media network: reach for equity you already own — in Jeep's case, 85 years of actual history — instead of renting a celebrity. But Jeep is making a riskier bet than a shopping bag. Patriotism as brand platform lands differently in 2026 than it did for a 1940s military contractor, and \"Americana\" is contested ground right as the automaker also needs the multicultural buyers its comedy-first years were built to court.",
+  "take_starter": "Is \"This Is Jeep Country\" smart heritage-equity storytelling for an America-first moment, or does hitching a global auto brand to explicit flag-and-war imagery risk the very buyers Jeep spent a decade winning over with comedy?",
+  "url": "",
+  "brands": [
+   "Jeep",
+   "Highdive"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Chase turns \"Scream\" into a cash-back pitch, 30 years and two stars later",
+   "summary": "Drew Barrymore reprises her iconic opening-scene role opposite Kevin Hart in a \"Scream Halloween\" parody for Chase Freedom, timed to the film's 30th anniversary and aimed at holiday-shopping cash-back awareness.",
+   "chip": {
+    "label": "Celebrity Centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-9-campaigns-that-caught-our-eye-from-beats-to-peloton/",
+   "brands": [
+    "Chase",
+    "Scream"
+   ]
+  },
+  {
+   "headline": "Stiller's Soda puts Ben Stiller in a full cat costume so you don't have to imagine it",
+   "summary": "The new spot leans entirely on the surreal image of Stiller in feline get-up — a meme-first launch push with zero product-benefit copy in sight.",
+   "chip": {
+    "label": "Celebrity Centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-9-campaigns-that-caught-our-eye-from-beats-to-peloton/",
+   "brands": [
+    "Stiller's Soda"
+   ]
+  },
+  {
+   "headline": "Alan Cumming picks up his second brand deal in three weeks, this time shaking cocktails for Campari",
+   "summary": "Cumming fronts a new cocktail-craft content series for the spirits brand, barely three weeks after starring in BBC x Expedia's New York tour campaign — one face, two ad budgets, same month.",
+   "chip": {
+    "label": "Spokesperson Overlap",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-9-campaigns-that-caught-our-eye-from-beats-to-peloton/",
+   "brands": [
+    "Campari",
+    "BBC",
+    "Expedia"
+   ]
+  },
+  {
+   "headline": "A cookie brand rebrands around a consent joke: \"Yes, I Accept Cookies\"",
+   "summary": "Fishfinger gives &Cookies a full identity refresh built on the browser-cookie-banner pun, the newest entry on a busy week for Brand New's rebrand feed.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/",
+   "brands": [
+    "&Cookies",
+    "Fishfinger"
+   ]
+  },
+  {
+   "headline": "Chili's readies its comparison-ad playbook to go after Mexican fast food next",
+   "summary": "Fresh off two years of \"Better Than Fast Food\" digs at the Big Mac and Quarter Pounder, CMO George Felix says Chili's will extend the same category-poaching comparisons to Mexican QSRs within about two years — its case: it already sells quesadillas and fajitas.",
+   "chip": {
+    "label": "Category Poaching",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-chilis-marketing-works-and-why-mexican-qsrs-are-its-next-target/830959/",
+   "brands": [
+    "Chili's",
+    "Big Mac",
+    "Quarter Pounder"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Paramount officially owns CNN now, and the exodus has already started",
+   "summary": "A settlement with state attorneys general clears Paramount Skydance's acquisition of Warner Bros. Discovery, handing it full control of CNN; contributor Kara Swisher is already out the door, having requested early exit ahead of her Dec. 31 contract end.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/tvnewser/ticker-kara-swisher-confirms-cnn-exit-after-paramount-wbd-merger-is-complete/",
+   "brands": [
+    "Paramount",
+    "CNN",
+    "Warner Bros. Discovery"
+   ]
+  },
+  {
+   "headline": "Global Citizen swaps star power for creator power — for free",
+   "summary": "The anti-poverty nonprofit inked a pro bono deal with Publicis-owned Influential, whose creator network has grown from 5M to 18M since 2024, putting roughly 20 creators on the ground at its Central Park festival because celebrity headliners alone no longer guarantee reach.",
+   "chip": {
+    "label": "Creator Economy",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/global-citizen-influential-official-creator-partner/",
+   "brands": [
+    "Global Citizen",
+    "Influential",
+    "Publicis"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in that week's ad roundup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Zoom",
+    "what": "casts Kate McKinnon as a scheming \"evil CEO\" in the sequel to its Bowen Yang-led global brand reset"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Samsung",
+    "what": "recruits Couples Therapy's Dr. Orna Guralnik plus three celebrity duos, including Clay Matthews and Nick Foles, to sell phone-switching as a breakup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "IHOP",
+    "what": "soundtracks its stuffed French toast relaunch with Katseye's \"Pinky Up\" — the same track Hershey's used two weeks earlier"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Guardant Health",
+    "what": "casts Grey's Anatomy's Patrick Dempsey to front \"The Reckoning,\" a colorectal-cancer-screening campaign built around a wall of victims' names"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Accredited Debt Relief",
+    "what": "taps former NFL coach Bill Cowher as its debt-relief pitchman, timed to its first-ever media AOR appointment"
+   },
+   {
+    "date": "2026-09-16",
+    "brand": "Coach",
+    "what": "casts Elle Fanning as a bus driver ferrying musician PinkPantheress for its \"Live Your Story\" Tabby campaign"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Sharpie",
+    "what": "launches year three of its NFL \"Rookie of the Year\" program around draft pick Jeremiyah Love's off-field comic-book hobby"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Zoom",
+    "what": "writes SNL's Colin Jost into the same campaign universe as Bowen Yang and Kate McKinnon, stacking a third comedian onto one franchise"
+   },
+   {
+    "date": "2026-09-18",
+    "brand": "Converse",
+    "what": "puts new global ambassador Karina of aespa at the center of a Chuck 70 X spot that backfires into an apology, exposing the read-risk of the celebrity bet"
+   },
+   {
+    "date": "2026-09-21",
+    "brand": "Subway",
+    "what": "casts Will Arnett as the literal \"subconscious\" fronting its new agency-and-CMO reset, \"Feed Your SUBconscious\""
+   },
+   {
+    "date": "2026-09-21",
+    "brand": "Just Salad",
+    "what": "makes NBA Finals MVP Jalen Brunson an equity partner rather than a paid face, its second-ever athlete deal"
+   },
+   {
+    "date": "2026-09-22",
+    "brand": "Gap",
+    "what": "stands up an in-house \"Fashiontainment\" studio and signs a multiyear deal with boy band Just Your Type instead of casting one face for one spot"
+   },
+   {
+    "date": "2026-09-22",
+    "brand": "Beats",
+    "what": "multiplies existing ambassador Kendall Jenner into an entire ensemble cast to sell its customizable Beats 360"
+   },
+   {
+    "date": "2026-09-24",
+    "brand": "Wayfair",
+    "what": "casts NFL quarterback Matthew Stafford and his whole family to front its new \"Wayfair Delivers\" brand platform"
+   },
+   {
+    "date": "2026-09-24",
+    "brand": "E.l.f. Cosmetics",
+    "what": "names Latin Grammy winner Joaquina brand ambassador timed to her track landing on e.l.f.'s own in-house album"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Brooklinen",
+    "what": "assembles a four-person in-house ensemble — comedian Robby Hoffman, SNL's Ben Marshall, musician-actor Alana Haim, Knicks forward Mikal Bridges — for its first-ever celebrity-led campaign"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Dunkin'",
+    "what": "sends Rachel Dratch's \"Pumpkin Spice,\" a fictional lost Spice Girl, to the VMAs, extending its September nostalgia bit into a second act"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Chase",
+    "what": "casts Drew Barrymore and Kevin Hart in a \"Scream Halloween\" parody tied to the film's 30th anniversary"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Stiller's Soda",
+    "what": "puts Ben Stiller in a full cat costume to front its new spot"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Campari",
+    "what": "recruits Alan Cumming — his second brand deal in three weeks — for a cocktail-craft content series"
+   }
+  ],
+  "reading": "The split holds, and it sharpened this week: the celebrity tally added five new names in a single roundup (Barrymore, Hart, Stiller, and a repeat trip for Cumming), while Jeep chose its own 85-year archive over any famous face for the highest-stakes rebrand on its calendar. Cumming working two ad budgets inside one month is the tell — the borrowed-fame market is getting crowded enough that talent is now double-booking across advertisers. Prediction: watch for a second heritage brand to make the same \"owned history over rented fame\" bet before Q4 upfronts lock in, with spokesperson double-bookings becoming the trade-press punchline for why."
+ },
+ "substack_prompt": "Jeep just bet its biggest rebrand in years on 85 years of owned history instead of a single famous face — the same week Chase, Stiller's Soda and Campari all reached for celebrities, with Campari's Alan Cumming pulling double duty on his second brand deal in three weeks. Angle: use the Symptom Diagnosis structure to argue that spokesperson overlap — one face working multiple, sometimes competing, ad budgets in the same month — is the tell that the celebrity-centerpiece era is peaking on cost and dilution, right as heritage brands quietly opt out into their own archives instead. It's timely because Cumming's double-booking is the first hard evidence the borrowed-fame market is getting crowded enough that talent is now overlapping across advertisers.",
+ "footer": {
+  "time_et": "07:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:15 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (2 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (3 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "17 items (Ad Age & The Drum blocked 403; 1 used)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-28-edition-057.html"
+}

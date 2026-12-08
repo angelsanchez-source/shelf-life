@@ -1,0 +1,182 @@
+{
+ "date": "2026-08-13",
+ "edition": 11,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Microdrama debut",
+    "hot": true
+   },
+   {
+    "label": "Format shift",
+    "hot": false
+   },
+   {
+    "label": "Luxury × entertainment",
+    "hot": false
+   }
+  ],
+  "headline": "Marc Jacobs fires the campaign photographer, hires a soap-opera writer instead",
+  "summary": "Marc Jacobs just dropped \"The Swap,\" the second installment of its \"Question Marc\" series — a detective-style microdrama starring Rowan Blanchard and Jemima Kirke as two actresses who accidentally swap Scene Bags after a runway show, then spend two days chasing each other across New York to get them back. Playwright Jeremy O. Harris narrates; the chase ends at Bookmarc, the brand's own bookstore. The whole fall 2026 collection is woven into the plot as bite-sized, phone-native episodes instead of being shot as product photography. CMO Kristin Patrick says the goal is to \"flip the script on just traditional campaigns\" and build \"a new creative system... designed to operate like modern content and storytelling.\"",
+  "why_it_matters": "Marc Jacobs joins Maybelline and Crocs in ditching the traditional campaign format entirely for cinematic, serialized microdrama — and it's not alone this morning: DNA Vibe built a whole spot around a deliberately unscripted athlete reaction, and Cava is outgrowing competitors on a marketing budget a third the size of Chipotle's by leaning on organic content over paid polish. Three categories, one instinct — the produced \"campaign\" is starting to look like the thing brands are running from, not toward.",
+  "take_starter": "If the microdrama is becoming the new 30-second spot, is \"the campaign\" still the right unit of brand storytelling — or are luxury houses quietly turning into content studios with a product line on the side?",
+  "url": "",
+  "brands": [
+   "Marc Jacobs",
+   "Bookmarc"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Gronk can't sit through the science lecture, and that's the whole ad",
+   "summary": "DNA Vibe's unscripted four-minute video lets Gronkowski fidget, shoot hoops and juggle limes through the CEO's technical pitch before landing on \"Guys, it just works\" — real user over polished spokesperson.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/convergent-tv/watch-gronk-go-off-script-in-new-campaign-for-dna-vibe/",
+   "brands": [
+    "DNA Vibe"
+   ]
+  },
+  {
+   "headline": "Dove turns underarm confidence into a US Open house party",
+   "summary": "\"Don't Sweat It. Make A Racket.\" brings Dove back as the tournament's underarm sponsor with a comedian-hosted fan series, women-owned-bar takeovers during the finals, and an on-site sampling lounge.",
+   "chip": {
+    "label": "Sponsorship return",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/doves-marketing-mixes-sports-and-style-for-us-open-sponsorship-return/827652/",
+   "brands": [
+    "Dove",
+    "US Open"
+   ]
+  },
+  {
+   "headline": "Urban Outfitters finally makes a TV commercial, sets it on a real campus",
+   "summary": "\"All Together Now,\" the retailer's first-ever CTV spot, was shot at Rutgers with 76 students, two college dance teams and the Grambling State marching band — streaming on Netflix, Hulu, YouTube and TikTok for back-to-school.",
+   "chip": {
+    "label": "CTV debut",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/urban-outfitters-embraces-campus-life-in-first-ctv-commercial/827619/",
+   "brands": [
+    "Urban Outfitters",
+    "Netflix",
+    "Hulu",
+    "YouTube",
+    "TikTok"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "A struggling publisher renames itself into an AI company overnight",
+   "summary": "The Arena Group (Parade, Men's Journal, The Street) rebranded to Paradium.AI after revenue halved and traffic fell 27% — investors weren't fooled, and shares slid back toward 52-week lows within a day.",
+   "chip": {
+    "label": "Rebrand-as-rescue",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/arena-group-paradium-ai-rebrand/",
+   "brands": [
+    "The Arena Group",
+    "Paradium.AI"
+   ]
+  },
+  {
+   "headline": "Cava spends a third of what Chipotle does on marketing and still wins the quarter",
+   "summary": "9% same-restaurant sales growth and 5.3% traffic growth on a budget just over 1% of revenue, powered by creator partnerships, an Airbnb-backed supper series, and a loyalty program with a members-only \"Oasis\" tier.",
+   "chip": {
+    "label": "Budget efficiency",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-cava-outperforms-in-fast-casual-despite-frugal-marketing-budget/827625/",
+   "brands": [
+    "Cava",
+    "Chipotle",
+    "Airbnb"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   }
+  ],
+  "reading": "a third lane just opened up. Yesterday it was stunt-casting versus credibility-boosted pairs; today DNA Vibe skips both and sells Gronk's boredom as the pitch — the celebrity isn't performing expertise or shock, just being visibly, believably unimpressed until he isn't. Prediction: expect a DTC wellness or supplement brand to copy the \"unscripted reaction\" format within the week — it's cheaper to shoot than a stunt and reads more credible than a testimonial."
+ },
+ "substack_prompt": "\"The Anti-Campaign.\" Three brands in three totally different categories all flinched away from looking like an ad this week: Marc Jacobs swapped campaign photography for a serialized microdrama, DNA Vibe built its spot around Gronk's genuine boredom instead of a script, and Cava is out-growing Chipotle on a third of the marketing budget by trusting organic content over paid polish. Use the Trend Triangulation structure to name the pattern, walk through all three as exhibits, then push further — if \"looking produced\" is now the liability, what's the ceiling on this? Can a brand actually build equity on content that's designed to not look like brand content?",
+ "footer": {
+  "time_et": "06:17",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:17 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "0 used — Brand New (4 posts, too niche), Marketing Brew (5 stories, none fit), Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-13-edition-011.html"
+}

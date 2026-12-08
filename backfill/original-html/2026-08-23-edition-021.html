@@ -1,0 +1,449 @@
+<title>Shelf Life — Morning Brand Briefing</title>
+<style>
+  :root {
+    --paper: #FBF9F4;
+    --card: #FFFFFF;
+    --ink-strong: #0E0D0A;
+    --ink: #23211C;
+    --ink-soft: #6B675C;
+    --line: #E4E0D4;
+    --tag-red: #C93A2B;
+    --tag-red-ink: #FFFFFF;
+    --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7;
+    --note: #FFF6D8;
+    --note-edge: #E8D89A;
+    --chip-bg: #F1EEE4;
+  }
+
+  html { background: var(--paper); }
+  body {
+    font-family: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    margin: 0;
+    padding: 0 20px 64px;
+  }
+  .sheet { max-width: 680px; margin: 0 auto; }
+
+  header { padding: 40px 0 20px; border-bottom: 3px solid var(--ink); }
+  .demo-band {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--tag-red);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: "Futura", "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    line-height: 1;
+    color: var(--ink-strong);
+  }
+  h1 .accent { color: var(--tag-red); }
+  .tagline { font-size: 15px; color: var(--ink-soft); font-style: italic; margin: 0; }
+  .dateline {
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  .shelf-tag {
+    display: inline-flex; align-items: stretch;
+    margin: 44px 0 16px;
+    border: 1.5px solid var(--ink);
+    background: var(--card);
+  }
+  .shelf-tag .price {
+    background: var(--tag-red); color: var(--tag-red-ink);
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; padding: 6px 10px;
+    letter-spacing: 0.06em;
+  }
+  .shelf-tag .name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    display: flex; align-items: center; padding: 6px 12px;
+    color: var(--ink-strong);
+  }
+  .shelf-tag .barcode {
+    width: 34px; margin: 5px 8px 5px 0;
+    background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px);
+  }
+
+  .big {
+    background: var(--card); border: 1.5px solid var(--ink);
+    padding: 26px 28px 24px;
+    box-shadow: 5px 5px 0 var(--line);
+  }
+  .big h2 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 26px; line-height: 1.15;
+    margin: 10px 0 12px; text-wrap: balance;
+    color: var(--ink-strong);
+  }
+  .big p { margin: 0 0 12px; font-size: 15.5px; }
+  .kicker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--chip-bg); color: var(--ink-soft);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip.hot { background: var(--tag-red); color: var(--tag-red-ink); }
+  .chip.leaf { background: var(--leaf-soft); color: var(--leaf); }
+  .why {
+    border-left: 3px solid var(--tag-red);
+    padding: 2px 0 2px 14px; margin: 16px 0 0;
+    font-size: 14.5px;
+  }
+  .why b { color: var(--tag-red); font-family: "Futura", sans-serif; letter-spacing: 0.08em; font-size: 12px; text-transform: uppercase; }
+
+  .hit { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .hit:last-of-type { border-bottom: none; }
+  .hit h3 { font-size: 16.5px; margin: 0 0 5px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hit p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-soft); }
+  .hit .src {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--leaf); text-decoration: none;
+  }
+  .hit .src:hover, .hit .src:focus-visible { text-decoration: underline; }
+
+  .pattern {
+    background: var(--leaf-soft); border: 1.5px solid var(--leaf);
+    padding: 20px 24px;
+  }
+  .pattern h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 14px;
+    color: var(--leaf); margin: 0 0 8px;
+  }
+  .pattern p { margin: 0 0 10px; font-size: 14.5px; }
+  .tally {
+    font-family: "SF Mono", Menlo, monospace; font-size: 12.5px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .tally li { padding: 3px 0; }
+  .tally .d { color: var(--ink-soft); }
+
+  .note-card {
+    background: var(--note); border: 1px solid var(--note-edge);
+    padding: 20px 24px; transform: rotate(-0.4deg);
+  }
+  .note-card h3 {
+    font-family: "Futura", sans-serif; text-transform: uppercase;
+    letter-spacing: 0.1em; font-size: 13px; margin: 0 0 8px;
+    color: var(--ink-strong);
+  }
+  .note-card p { margin: 0; font-size: 15px; font-style: italic; }
+
+  .structure {
+    margin-top: 14px;
+    background: var(--card); border: 1.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--line);
+    padding: 20px 24px;
+  }
+  .structure-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 4px;
+  }
+  .structure-head h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; margin: 0;
+    color: var(--ink-strong);
+  }
+  .deal-btn {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--tag-red); color: var(--tag-red-ink);
+    border: 1.5px solid var(--ink);
+    padding: 7px 14px; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .deal-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--line); }
+  .deal-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--line); }
+  .deal-btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .structure-name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 21px; margin: 12px 0 2px; color: var(--ink-strong);
+  }
+  .structure-fit { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0 0 12px; }
+  .beats { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
+  .beats li {
+    counter-increment: beat;
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 7px 0; border-top: 1px dashed var(--line);
+    font-size: 14.5px;
+  }
+  .beats li::before {
+    content: counter(beat, decimal-leading-zero);
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; color: var(--tag-red); flex: 0 0 auto;
+  }
+  .beats b { color: var(--ink-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .structure.dealing .deal-body { animation: deal 0.28s ease; }
+    @keyframes deal {
+      from { opacity: 0; transform: translateY(6px) rotate(-0.5deg); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  footer {
+    margin-top: 52px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11.5px; color: var(--ink-soft);
+    border-top: 2px dashed var(--line);
+    padding-top: 18px;
+  }
+  footer .row { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  footer .total { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; color: var(--ink); }
+  a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { .note-card { transform: none; } }
+</style>
+
+<div class="sheet">
+  <header>
+    <div class="demo-band">▸ Compiled from live trade feeds · refreshed every morning</div>
+    <h1>Shelf<span class="accent">/</span>Life</h1>
+    <p class="tagline">Your morning walk down the aisle — brand moves, the day they happen.</p>
+    <div class="dateline">
+      <span>SUN · AUG 23 · 2026</span>
+      <span>EDITION Nº 021</span>
+      <span>READ TIME ≈ 4 MIN</span>
+    </div>
+  </header>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№1</span><span class="name">The Big One</span><span class="barcode"></span></div>
+
+  <article class="big">
+    <div class="kicker-row">
+      <span class="chip hot">Gaming activation</span>
+      <span class="chip">Category convergence</span>
+      <span class="chip">Luxury x Gen Z</span>
+    </div>
+    <h2>Jo Malone just dropped a $100 fragrance into a Fortnite battle royale — and it's the most normal thing a luxury brand has done all year</h2>
+    <p>Jo Malone London's first-ever gaming activation isn't a branded island stunt — it's a limited-time minigame built inside Fortnite's Minigame Box PvP hub with creators Birdo and Dagwummy, designed around the British coastline mood of its new Sea Salt & Bergamot cologne. Players could drop into the experience through Aug. 24 via island code 8532-9413-6963, backed by creator livestreams and social content across TikTok, Instagram and Fortnite itself. The stated goal, per the brand: reach "consumers who may not encounter the brand on more traditional social media platforms" — which is 2026 for "we need Gen Z and we know they're not at the department store counter."</p>
+    <div class="why">
+      <b>Why it matters</b> — Luxury beauty has spent years treating gaming as beneath the category — too downmarket, too gamer-coded, too far from the marble countertop. Jo Malone just quietly ended that hesitation. When a 30-year-old British heritage perfumer goes looking for its next customer inside a battle royale island code instead of a glossy magazine spread, that's not a stunt, it's a concession: the department-store discovery model is broken for anyone under 25, and gaming is the new sampling counter.
+    </div>
+    <div class="why" style="border-left-color: var(--leaf); margin-top:10px;">
+      <b style="color:var(--leaf)">Your take starter</b> — If Fortnite is now safe ground for a heritage fragrance house, which luxury category holds out longest against gaming — and what do they lose by waiting versus what Jo Malone just risked by going first?
+    </div>
+  </article>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№2</span><span class="name">Fresh on the Shelf</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Nuuly ditches the omnichannel playbook for a 12-part dating microdrama</h3>
+    <p>"Heart on My Sleeve" follows actor Wally Baram through failed dates in rented outfits, dropping in three-episode batches on TikTok, Reels and Shorts through Aug. 25 — because, per Nuuly's creative director, "advertising now makes it really congested."</p>
+    <span class="chip hot">Content-not-ads play</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/why-nuuly-is-betting-on-a-microdrama-for-its-social-first-fall-campaign/828301/">marketingdive.com ↗</a>
+  </div>
+
+  <div class="hit">
+    <h3>Newman's Own bets millennials will buy nostalgia with a purpose chaser</h3>
+    <p>New CMO Mark Anthony Edmonson refreshes packaging around "Great Ingredients. Greater Purpose," leaning on $600M+ in charitable giving since 1982 to turn childhood-pantry familiarity into a values pitch for shoppers who never met Paul Newman.</p>
+    <span class="chip hot">Nostalgia play</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/newmans-own-bets-on-its-purpose-driven-heritage-to-engage-millennials/828148/">marketingdive.com ↗</a>
+  </div>
+
+  <div class="hit">
+    <h3>K18 rolls a 150-pound hairball through Manhattan to sell an anti-hair-loss serum</h3>
+    <p>161 billion strands of real salon hair — the math of what NYC could theoretically save with FutureIQ serum — got pushed by hand from Midtown to a Sephora pop-up, because the CMO wanted a "wait, is this actually real?" moment in an age of AI-skeptical consumers.</p>
+    <span class="chip">Trust-building stunt</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/k18-tumblehair-hairball-activation-ooh-strategy">marketingbrew.com ↗</a>
+  </div>
+
+  <div class="hit">
+    <h3>Apple lets a MacBook narrate its own TikTok series</h3>
+    <p>The point-of-view series hands storytelling duty to the product itself rather than a celebrity or a customer, part of Adweek's latest "Ads of the Week" haul alongside Dunkin', Coca-Cola and Disney.</p>
+    <span class="chip">New brand character</span> &nbsp;<a class="src" href="https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-dunkin-to-verizon/">adweek.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№3</span><span class="name">At the Register</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Walmart Connect grows 43% as retail media keeps eating the ad budget</h3>
+    <p>Walmart's global ad revenue rose 38% year over year in Q2, with retail-media arm Walmart Connect up 43% excluding Vizio — another quarter of the ad dollars migrating from agencies straight to the shelf.</p>
+    <span class="chip">Retail media surge</span> &nbsp;<a class="src" href="https://www.adweek.com/commerce/retail-roundup-8-commerce-moves-from-target-citi-klarna-and-more/">adweek.com ↗</a>
+  </div>
+
+  <div class="hit">
+    <h3>Omnicom quietly outsources the team that built its flagship AI platform</h3>
+    <p>At least 468 engineers and product staff behind Omni — the AI system Omnicom showcased as central to its future at CES in January — get transferred to contractor Endava, plus 50 additional layoffs in the Omni Platforms division.</p>
+    <span class="chip">AI walkback</span> &nbsp;<a class="src" href="https://www.adweek.com/agencies/exclusive-omnicom-offloads-hundreds-of-staffers-who-built-its-ai-platform-to-third-party-contractor/">adweek.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№4</span><span class="name">Pattern Watch</span><span class="barcode"></span></div>
+
+  <div class="pattern">
+    <h3>Running tally: the celebrity centerpiece</h3>
+    <p>Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.</p>
+    <ul class="tally">
+      <li>AUG 07 — DoorDash · casts creator Tana Mongeau as the face of its CringeMart hidden-camera series</li>
+      <li>AUG 07 — ESPN · hands its NFL season kickoff campaign to comedian Stavvy Halkias</li>
+      <li>AUG 07 — Kalshi · casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad</li>
+      <li>AUG 07 — Old Navy · fronts its fall denim push with Cardi B</li>
+      <li>AUG 10 — Bazooka · pits "Mormon Wives" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands</li>
+      <li>AUG 11 — CeraVe · pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera</li>
+      <li>AUG 11 — Hasbro · sends Mummy Pig back onto Kylie Kelce's podcast for a second run</li>
+      <li>AUG 12 — DNA Vibe · lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines</li>
+      <li>AUG 13 — Foot Locker · fronts its newest spot with Method Man</li>
+      <li>AUG 13 — J.P. Morgan Wealth Management · casts NFL quarterback Jayden Daniels to sell financial advice</li>
+      <li>AUG 13 — Google Pixel · taps Stephen Curry for its latest push</li>
+      <li>AUG 14 — Marc Jacobs · casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script</li>
+      <li>AUG 14 — Shinola · hands actor Nicholas Braun the director's chair as well as the lead role in "Set the Pace"</li>
+      <li>AUG 18 — Liquid Death x Garage Beer · recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt</li>
+      <li>AUG 19 — Chipotle · taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha</li>
+      <li>AUG 20 — IM8 · signs Lily Collins as ambassador <span class="d">and</span> equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table</li>
+    </ul>
+    <p style="margin-top:10px"><b>Reading:</b> Second quiet day in a row for the celebrity tally — but not for brand storytelling generally. Nuuly's microdrama today follows Gap's content-studio hire from Thursday: two data points for a rival pattern where brands build the show themselves instead of renting a famous face to stand in front of the camera. If a third brand launches an owned-content series this week, that becomes tomorrow's tally, not this one.</p>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№5</span><span class="name">Write This Down</span><span class="barcode"></span></div>
+
+  <div class="note-card">
+    <h3>Today's Substack prompt</h3>
+    <p>"Brands Are Becoming Studios, Not Advertisers." Three unrelated brands, same week, same underlying move: Jo Malone built a playable minigame instead of buying media, Nuuly built a 12-episode drama instead of a hero spot, and Apple let a MacBook narrate its own TikTok series instead of casting a spokesperson. None of these are "ads" in the traditional sense — they're owned entertainment products with a brand attached. Use The Trend Triangulation structure: name the pattern in your first two lines, run Exhibit A/B/C on each brand, then argue why now (ad fatigue plus platform algorithms rewarding native-feeling content over polished spots) and who's next to make the leap. Timely because Nuuly's own creative director just said the quiet part out loud — "advertising now makes it really congested" — which is as close to an industry confession as you'll get this year.</p>
+  </div>
+
+  <section class="structure" id="structure">
+    <div class="structure-head">
+      <h3>Article structure — a shape for today's prompt</h3>
+      <button class="deal-btn" id="dealBtn" type="button">↻ Deal me another</button>
+    </div>
+    <div class="deal-body" id="dealBody" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>SOURCES SCANNED THIS MORNING</span><span>10:10 UTC</span></div>
+    <div class="row"><span>MARKETING DIVE (RSS)</span><span>10 items — 3 used</span></div>
+    <div class="row"><span>ADWEEK (RSS)</span><span>10 items — 3 used</span></div>
+    <div class="row"><span>BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)</span><span>1 used — Brand New scanned (6 items, none brand-strategy scale); Marketing Brew scanned (K18 used); Ad Age &amp; The Drum blocked (403)</span></div>
+    <div class="row total"><span>STORIES THAT MADE THE CUT</span><span>7</span></div>
+    <div class="row"><span>*** THANK YOU · SEE YOU TOMORROW ***</span><span></span></div>
+  </footer>
+</div>
+
+<script>
+  const STRUCTURES = [
+    {
+      name: "The Trend Triangulation",
+      fit: "Best when you have 3+ examples of the same play — like today.",
+      beats: [
+        ["Name the pattern", "give the trend a sticky label in the first two sentences (“the heritage defense”)."],
+        ["Exhibit A, B, C", "one tight paragraph per campaign — what they did, not everything about them."],
+        ["Why now", "the market condition all three brands are reacting to. This is the actual insight."],
+        ["Who's next", "predict the next brand or category to run the play. Be specific; you can score yourself later."],
+        ["Your verdict", "does the play work, and for whom does it backfire?"]
+      ]
+    },
+    {
+      name: "The Brief Reconstruction",
+      fit: "Best for a single standout campaign you can reverse-engineer.",
+      beats: [
+        ["The work", "describe the campaign in two sentences, like you'd pitch it to a friend."],
+        ["Reconstruct the brief", "write the one-page brief that must have produced this — objective, insight, audience, single-minded proposition."],
+        ["The tell", "one detail in the execution that reveals the strategy (casting, tagline verb, channel choice)."],
+        ["What you'd have pushed back on", "your practitioner's edge — the risk the team accepted."],
+        ["Steal this", "one transferable move a reader could use Monday morning."]
+      ]
+    },
+    {
+      name: "The Contrarian Flip",
+      fit: "Best when trade press is unanimously praising something.",
+      beats: [
+        ["The consensus", "steelman the praise — why everyone loves it."],
+        ["The crack", "the assumption the consensus rests on, stated plainly."],
+        ["The evidence", "one historical campaign where this same play aged badly."],
+        ["The condition", "under what circumstances the critics (you) turn out wrong — intellectual honesty is the moat."],
+        ["The reframe", "what you'd measure in 6 months to settle it."]
+      ]
+    },
+    {
+      name: "The Head-to-Head",
+      fit: "Best when two brands run the same play with different execution.",
+      beats: [
+        ["The matchup", "two campaigns, same strategy, framed as a bout."],
+        ["Round 1: insight", "whose consumer truth is sharper?"],
+        ["Round 2: craft", "whose execution actually delivers the insight?"],
+        ["Round 3: fit", "which brand had the right to run this play — and which is borrowing clothes?"],
+        ["Scorecard", "call a winner and say what the loser should have done instead."]
+      ]
+    },
+    {
+      name: "The Time Capsule",
+      fit: "Best for heritage brands making a move that echoes their past.",
+      beats: [
+        ["The move", "today's campaign in one paragraph."],
+        ["Rewind", "the brand's 2–3 defining positioning eras, fast — a timeline, not a history lesson."],
+        ["Continuity or break", "is the new work a return to form or a reinvention? Take a side."],
+        ["The audience shift", "who they were talking to then vs. now (often: the same people, older)."],
+        ["What it signals", "what this tells you about where the category thinks it's headed."]
+      ]
+    },
+    {
+      name: "The Practitioner's Eye",
+      fit: "Best for flexing insider credibility on any single campaign.",
+      beats: [
+        ["What civilians see", "the campaign as a normal person experiences it."],
+        ["What you see", "3 things only someone who's sat in the brand-team chair would notice."],
+        ["The invisible decision", "the hardest internal call this work implies (budget shift, agency change, killed alternative)."],
+        ["The metric that matters", "what the team is actually being graded on — rarely what the press release says."],
+        ["The lesson", "one principle, stated like you'd tell a junior brand manager."]
+      ]
+    },
+    {
+      name: "The Symptom Diagnosis",
+      fit: "Best when a campaign feels like evidence of something bigger.",
+      beats: [
+        ["The symptom", "the campaign, presented as a data point rather than the story."],
+        ["The disease", "the underlying market pressure producing it (ingredient anxiety, retail media squeeze, AI search)."],
+        ["Second opinions", "two other symptoms of the same disease from different categories."],
+        ["Prognosis", "how this pressure reshapes briefs over the next year."],
+        ["Prescription", "what you'd do if you ran a brand exposed to it."]
+      ]
+    },
+    {
+      name: "The Receipt Check",
+      fit: "Best for revisiting a campaign 3–6 months later — nobody does this.",
+      beats: [
+        ["The promise", "what the brand and its agency claimed at launch (quote the press release)."],
+        ["The receipts", "what actually happened — search interest, shelf presence, follow-up work, silence."],
+        ["Kept or broken", "your honest scoring of promise vs. outcome."],
+        ["Why the gap", "the structural reason launches over-promise (award season, CMO tenure, agency PR)."],
+        ["The watchlist", "today's fresh launch you're filing away to receipt-check next quarter."]
+      ]
+    }
+  ];
+
+  const dealBody = document.getElementById("dealBody");
+  const dealBtn = document.getElementById("dealBtn");
+  const section = document.getElementById("structure");
+  let current = -1;
+
+  function deal() {
+    let next;
+    do { next = Math.floor(Math.random() * STRUCTURES.length); } while (next === current && STRUCTURES.length > 1);
+    current = next;
+    const s = STRUCTURES[current];
+    dealBody.innerHTML =
+      '<p class="structure-name">' + s.name + '</p>' +
+      '<p class="structure-fit">' + s.fit + '</p>' +
+      '<ol class="beats">' +
+      s.beats.map(function (b) { return '<li><span><b>' + b[0] + '</b> — ' + b[1] + '</span></li>'; }).join('') +
+      '</ol>';
+    section.classList.remove("dealing");
+    void section.offsetWidth;
+    section.classList.add("dealing");
+  }
+
+  dealBtn.addEventListener("click", deal);
+  deal();
+</script>

@@ -1,0 +1,666 @@
+{
+ "date": "2026-11-17",
+ "edition": 105,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Culture-Jacking",
+    "hot": true
+   },
+   {
+    "label": "Anti-Elite Satire",
+    "hot": false
+   },
+   {
+    "label": "Stunt Giveaway",
+    "hot": false
+   }
+  ],
+  "headline": "Columbia Sportswear Builds an Actual Doomsday Bunker to Troll Tech Billionaires",
+  "summary": "Columbia's new \"Don't Panic Room\" push skips the celebrity altogether and goes straight after the billionaires instead. The 90-year-old outdoor brand is giving away a real decked-out bunker — a modified shipping container plus a $35,000 installation stipend — to whichever survivalist submits the best outdoor-skills video. The rollout film, from adam&eve\\TBWA, puts CEO Tim Boyle inside his own bunker surrounded by \"survival essentials\" (a robotic dog, canned coats), and the print ads running in The New York Times and The Washington Post land the punch directly: \"Sam, Jeff, and Peter may have their bunkers. Maybe it's time someone useful got one.\" Billboards and wild postings went up around the Bay Area, placed — per Columbia marketing chief Matt Sutton — to hit the general tech audience, not the billionaires by name.",
+  "why_it_matters": "Pair this with yesterday's \"no AI used\" stop-motion flex from Levi's and Sonsie, and a counter-trend is forming on the cheaper side of holiday marketing: instead of renting a famous face (this newsletter has tracked north of 70 of those bookings since August), brands are building one unmistakable prop or claim and letting earned media do the casting. Sutton is explicit that \"maximum exposure,\" not billionaire outreach, is the real goal — this is a PR stunt wearing a product-giveaway costume. As agency margins get squeezed (see Dentsu's Q3 miss below), expect more brands to trade a spokesperson fee for a physical object the press can't resist photographing.",
+  "take_starter": "Columbia built its whole fall moment on satirizing tech billionaires instead of hiring one — is \"anti-celebrity\" stunt marketing actually sharper and cheaper than the casting treadmill, or is mocking elites just this cycle's version of borrowed cultural relevance?",
+  "url": "",
+  "brands": [
+   "Columbia Sportswear",
+   "adam&eve\\TBWA",
+   "The New York Times",
+   "The Washington Post"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Arnold Schwarzenegger Delivers His Own Christmas Movie Through Amazon's Ad",
+   "summary": "\"Santa Schwarzenegger\" extends Amazon's \"Joy Delivered\" platform by sending the actor through New York in a Prime-delivered Santa suit — a live-action trailer for his Dec. 2 Prime Video movie \"The Man with the Bag,\" and Amazon's second crossover this year between its retail ads and its own streaming catalog.",
+   "chip": {
+    "label": "Celebrity Centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/amazon-puts-arnold-schwarzenegger-in-santa-suit-to-extend-holiday-push/874675/",
+   "brands": [
+    "Amazon",
+    "Prime Video"
+   ]
+  },
+  {
+   "headline": "CeraVe Becomes the Official Moisturizer of a Fictional Desert Planet",
+   "summary": "The L'Oréal brand's first-ever film tie-in rewrites \"Dune: Part Three\" lore around its own moisturizer, complete with a faux behind-the-scenes \"Sandworm Wrangler\" video — part of a \"medutainment\" strategy credited with growing CeraVe into a $2B business, aimed squarely at reaching more men.",
+   "chip": {
+    "label": "Medutainment",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-ceraves-dune-deal-takes-the-brands-social-first-playbook-global/874654/",
+   "brands": [
+    "CeraVe",
+    "L'Oréal",
+    "Dune"
+   ]
+  },
+  {
+   "headline": "Meow Mix Gives Keyboard Cat and Huh Cat Their Origin Stories",
+   "summary": "\"Behind the Memeow\" turns three of the internet's most-recognized cat memes — Table Cat, Keyboard Cat, Huh Cat — into mini mockumentaries, running through February across social, TikTok and retail media.",
+   "chip": {
+    "label": "Meme Nostalgia",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/meow-mix-reimagines-iconic-cat-memes-for-multichannel-campaign/874724/",
+   "brands": [
+    "Meow Mix"
+   ]
+  },
+  {
+   "headline": "Sprite Signs On as the Globetrotters' New Rivalry Tour Headliner",
+   "summary": "Coca-Cola's nearly 75-year relationship with the Harlem Globetrotters gets a refresh, with Sprite as global presenting partner of the 2026 Rivalry Tour and Starter outfitting two brand-new rival teams, the Sweet Lous and the Curlys.",
+   "chip": {
+    "label": "Sponsorship Refresh",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/harlem-globetrotters-team-with-sprite-in-rivalry-tour-sponsorship/",
+   "brands": [
+    "Sprite",
+    "Coca-Cola",
+    "Harlem Globetrotters",
+    "Starter"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Dentsu Misses Its Own Numbers, Bets the Recovery on AI",
+   "summary": "Organic revenue fell 3.7% in Q3 and full-year guidance dropped to negative 1%, but CEO Takeshi Sano is pitching an AI transformation push — on top of 3,400 job cuts already made — as the way back to \"competitive edge.\"",
+   "chip": {
+    "label": "Agency Earnings",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/dentsu-looks-to-ai-to-restore-its-competitive-edge-as-it-underperforms-in-q3/",
+   "brands": [
+    "Dentsu"
+   ]
+  },
+  {
+   "headline": "A Redacted Court Filing Shows Nielsen's Backroom Fight to Keep Networks",
+   "summary": "Emails surfaced in TVision's antitrust counterclaim show Nielsen's CEO and chairman personally working network contract renewals and worrying about the NFL's own measurement ambitions, with a pending ruling that could reshape how TV measurement gets sold.",
+   "chip": {
+    "label": "Measurement Wars",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/court-filing-pulls-back-curtain-on-nielsens-fight-to-keep-networks-in-the-fold/",
+   "brands": [
+    "Nielsen",
+    "TVision",
+    "NFL"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in that week's ad roundup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Zoom",
+    "what": "casts Kate McKinnon as a scheming \"evil CEO\" in the sequel to its Bowen Yang-led global brand reset"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Samsung",
+    "what": "recruits Couples Therapy's Dr. Orna Guralnik plus three celebrity duos, including Clay Matthews and Nick Foles, to sell phone-switching as a breakup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "IHOP",
+    "what": "soundtracks its stuffed French toast relaunch with Katseye's \"Pinky Up\" — the same track Hershey's used two weeks earlier"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Guardant Health",
+    "what": "casts Grey's Anatomy's Patrick Dempsey to front \"The Reckoning,\" a colorectal-cancer-screening campaign built around a wall of victims' names"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Accredited Debt Relief",
+    "what": "taps former NFL coach Bill Cowher as its debt-relief pitchman, timed to its first-ever media AOR appointment"
+   },
+   {
+    "date": "2026-09-16",
+    "brand": "Coach",
+    "what": "casts Elle Fanning as a bus driver ferrying musician PinkPantheress for its \"Live Your Story\" Tabby campaign"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Sharpie",
+    "what": "launches year three of its NFL \"Rookie of the Year\" program around draft pick Jeremiyah Love's off-field comic-book hobby"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Zoom",
+    "what": "writes SNL's Colin Jost into the same campaign universe as Bowen Yang and Kate McKinnon, stacking a third comedian onto one franchise"
+   },
+   {
+    "date": "2026-09-18",
+    "brand": "Converse",
+    "what": "puts new global ambassador Karina of aespa at the center of a Chuck 70 X spot that backfires into an apology, exposing the read-risk of the celebrity bet"
+   },
+   {
+    "date": "2026-09-21",
+    "brand": "Subway",
+    "what": "casts Will Arnett as the literal \"subconscious\" fronting its new agency-and-CMO reset, \"Feed Your SUBconscious\""
+   },
+   {
+    "date": "2026-09-21",
+    "brand": "Just Salad",
+    "what": "makes NBA Finals MVP Jalen Brunson an equity partner rather than a paid face, its second-ever athlete deal"
+   },
+   {
+    "date": "2026-09-22",
+    "brand": "Gap",
+    "what": "stands up an in-house \"Fashiontainment\" studio and signs a multiyear deal with boy band Just Your Type instead of casting one face for one spot"
+   },
+   {
+    "date": "2026-09-22",
+    "brand": "Beats",
+    "what": "multiplies existing ambassador Kendall Jenner into an entire ensemble cast to sell its customizable Beats 360"
+   },
+   {
+    "date": "2026-09-24",
+    "brand": "Wayfair",
+    "what": "casts NFL quarterback Matthew Stafford and his whole family to front its new \"Wayfair Delivers\" brand platform"
+   },
+   {
+    "date": "2026-09-24",
+    "brand": "E.l.f. Cosmetics",
+    "what": "names Latin Grammy winner Joaquina brand ambassador timed to her track landing on e.l.f.'s own in-house album"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Brooklinen",
+    "what": "assembles a four-person in-house ensemble — comedian Robby Hoffman, SNL's Ben Marshall, musician-actor Alana Haim, Knicks forward Mikal Bridges — for its first-ever celebrity-led campaign"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Dunkin'",
+    "what": "sends Rachel Dratch's \"Pumpkin Spice,\" a fictional lost Spice Girl, to the VMAs, extending its September nostalgia bit into a second act"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Chase",
+    "what": "casts Drew Barrymore and Kevin Hart in a \"Scream Halloween\" parody tied to the film's 30th anniversary"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Stiller's Soda",
+    "what": "puts Ben Stiller in a full cat costume to front its new spot"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Campari",
+    "what": "recruits Alan Cumming — his second brand deal in three weeks — for a cocktail-craft content series"
+   },
+   {
+    "date": "2026-09-29",
+    "brand": "Converse",
+    "what": "the Karina ad backlash escalates into real death threats against Rodney Rambo, a former CMO with zero involvement who'd left the company in January — amplified, per the report, by AI answer engines misattributing blame"
+   },
+   {
+    "date": "2026-10-01",
+    "brand": "On",
+    "what": "recasts Zendaya as an action hero to chase younger women"
+   },
+   {
+    "date": "2026-10-01",
+    "brand": "Ro",
+    "what": "personifies its Ro Sparks supplement line as Megan Fox"
+   },
+   {
+    "date": "2026-10-01",
+    "brand": "Reese's",
+    "what": "recruits Christina Ricci and Kathy Najimy for its first \"Halloween Council\" judging trick-or-treat streets"
+   },
+   {
+    "date": "2026-10-02",
+    "brand": "Asics",
+    "what": "narrates \"Human Nature,\" a mock nature documentary on sedentary life, with Sigourney Weaver"
+   },
+   {
+    "date": "2026-10-02",
+    "brand": "Amex",
+    "what": "skips the ad entirely and wires Harry Styles' fandom straight into a membership perk — presale tickets, exclusive merch and pop-ups tied to his \"Together, Together\" tour"
+   },
+   {
+    "date": "2026-10-03",
+    "brand": "Scouting America",
+    "what": "re-ups NBA guard Josh Hart's \"The Comeback\" recruitment spot across Instagram, TikTok, Disney+, ESPN+ and Prime Video, the nonprofit's third year running the athlete-ambassador play"
+   },
+   {
+    "date": "2026-10-06",
+    "brand": "Ford",
+    "what": "fronts its \"Real Parts. Real Pros. Real Easy\" service-center campaign with comedian Nate Bargatze, picked for being family-trusted and car-dumb like the customer"
+   },
+   {
+    "date": "2026-10-06",
+    "brand": "Chili's",
+    "what": "pairs pop star Lizzo with creator Keila Pacheco for a Triple Dipper mukbang that outperformed its studio-made spot and grew the item from 7% to 15% of sales"
+   },
+   {
+    "date": "2026-10-08",
+    "brand": "Adweek",
+    "what": "names the \"equity era\" outright — Sydney Sweeney's Novig stake draws 65M views and backlash, with Mbappé and Kendall Jenner cutting similar equity-for-endorsement deals"
+   },
+   {
+    "date": "2026-10-10",
+    "brand": "Polymarket",
+    "what": "builds a fictional corporate \"HQ\" to house twelve celebrity ambassadors at once, led by a reported $15M/year flat fee to LeBron James, the biggest single-campaign roster in the tally so far"
+   },
+   {
+    "date": "2026-10-10",
+    "brand": "Free People",
+    "what": "reframes the model itself — calling its Willow tie-up \"cultural co-authorship\" rather than a paid endorsement, ceding creative control instead of booking a face"
+   },
+   {
+    "date": "2026-10-12",
+    "brand": "Smirnoff",
+    "what": "surfaces at Advertising Week as having named Troye Sivan \"chief vibes officer\" for its Gen Z \"Go Off\" platform, pairing him with a downloadable pop-star out-of-office voicemail"
+   },
+   {
+    "date": "2026-10-13",
+    "brand": "Pringles",
+    "what": "casts TikTok creator (and real funeral director) Dan the Funeral Man to front its \"Once You Drop\" Halloween urn stunt"
+   },
+   {
+    "date": "2026-10-14",
+    "brand": "Reformation",
+    "what": "brings back Olivia Jade, the face of the 2019 Varsity Blues scandal, to front its \"Good Sport\" campaign — deliberate controversy as a post-IPO growth bet, not a redemption arc"
+   },
+   {
+    "date": "2026-10-15",
+    "brand": "Wendy's x Bravo",
+    "what": "sponsors Peacock's AI-hosted \"Your Bravoverse\" fan hub, fronted by a generative avatar trained on Andy Cohen's persona — the pattern's first fully synthetic centerpiece: license the likeness, skip the retainer"
+   },
+   {
+    "date": "2026-10-16",
+    "brand": "Polymarket",
+    "what": "follows up its 12-ambassador \"HQ\" stunt by hiring Oscar winner Kathryn Bigelow to direct its newest ad — the centerpiece moves from in front of the camera to the director's chair"
+   },
+   {
+    "date": "2026-10-19",
+    "brand": "Away",
+    "what": "recruits DJ John Summit as \"Chief Destruction Officer\" after he torches a rival Rimowa suitcase on camera — the pattern's first case of deputizing a competitor's viral meltdown into a titled role, no retainer required"
+   },
+   {
+    "date": "2026-10-19",
+    "brand": "Honey Baked Ham",
+    "what": "re-ups Hasbro's Kylie Kelce (Aug 11 entry) for its holiday ad — the tally's first repeat alum, two unrelated brand deals in two months"
+   },
+   {
+    "date": "2026-10-21",
+    "brand": "Target",
+    "what": "casts D'Arcy Carden and an ensemble of comedic actors as fictional faculty for its \"Academy of Giftology\" holiday platform, giving even store associates invented titles like Chief Giftologist and Head of Giftonomics"
+   },
+   {
+    "date": "2026-10-21",
+    "brand": "Absolut",
+    "what": "signs Charli XCX to a two-year \"chaotic\" partnership — a tenancy, not a one-off spot, its biggest pop-culture bet in years"
+   },
+   {
+    "date": "2026-10-21",
+    "brand": "Snap",
+    "what": "names Robert Downey Jr. \"chief customer experience officer\" for its Specs AR glasses — the third invented C-suite title in this tally in nine days, after Smirnoff's chief vibes officer and Away's chief destruction officer"
+   },
+   {
+    "date": "2026-10-21",
+    "brand": "Kohl's",
+    "what": "re-ups \"Kohl's Mom\" Ellie Kemper for its \"The North Kohl's\" holiday campaign — a continuity hire, not a new signing, while the retailer works through leadership turnover"
+   },
+   {
+    "date": "2026-10-22",
+    "brand": "Banana Republic",
+    "what": "casts comedian Jack Innanen to play every staffer in \"The Agency,\" its first owned scripted series for TikTok, pulling 10M+ views on episode one alone"
+   },
+   {
+    "date": "2026-10-23",
+    "brand": "Away",
+    "what": "turns its John Summit \"Chief Destruction Officer\" hire into an actual campaign, putting its aluminum luggage through F1-grade stress tests against rival Rimowa — the stunt hire becomes the ad itself"
+   },
+   {
+    "date": "2026-10-23",
+    "brand": "Kalshi",
+    "what": "recruits NBA forward Dillon Brooks to block real-life rival LeBron James on-court, its second celebrity play since Timothée Chalamet in August"
+   },
+   {
+    "date": "2026-10-23",
+    "brand": "E.l.f.",
+    "what": "casts actors Priah Ferguson, Keyla Monterroso Mejia and Bebe Wood as a sisters-with-powers trio to front \"e.l.f.ing Magical Sisters,\" wrapping Y2K witch nostalgia around the celebrity-persona play"
+   },
+   {
+    "date": "2026-10-23",
+    "brand": "Walmart x Sam's Club",
+    "what": "casts Walton Goggins and Jason Sudeikis to front the retailers' unification campaign, ensemble casting standing in for a product story"
+   },
+   {
+    "date": "2026-10-26",
+    "brand": "Walmart",
+    "what": "reprises Walton Goggins — three days after the Sam's Club unification spot — as the literal Ebenezer Scrooge in \"A Who Knew Carol,\" its Muppets-licensed holiday platform, making him the face of two different Walmart Inc. business units in the same week"
+   },
+   {
+    "date": "2026-10-26",
+    "brand": "Sephora",
+    "what": "fronts \"We All Sephora\" with Seth Rogen playing a hapless gift-shopper instead of a beauty expert — unexpected-fit casting now covers category de-intimidation, not just scale"
+   },
+   {
+    "date": "2026-10-27",
+    "brand": "Patrón",
+    "what": "headlines \"La Última Risa,\" a Día de Muertos stand-up night, with Sofía Niño de Rivera — borrowed comedic persona doing remembrance work instead of a product pitch"
+   },
+   {
+    "date": "2026-10-30",
+    "brand": "PlayStation",
+    "what": "hands its newest global ad to Blackpink's Lisa, the roster's latest K-pop-fandom booking after Hershey's and IHOP's Katseye runs"
+   },
+   {
+    "date": "2026-10-31",
+    "brand": "Ulta Beauty",
+    "what": "swaps last year's three pure-celebrity cameos (Paris Hilton, Khloé Kardashian, Kylie Jenner) for two founder-operators — Rare Beauty's Selena Gomez and fragrance-brand founder Tate McRae — turning its holiday spot into a sell-sheet for product it actually stocks"
+   },
+   {
+    "date": "2026-11-02",
+    "brand": "Kay",
+    "what": "reunites SNL's Colin Jost for a holiday \"gift-seeking odyssey\" via The Martin Agency — his second brand deal in under two months, after Zoom's Sept 17 booking"
+   },
+   {
+    "date": "2026-11-02",
+    "brand": "Express",
+    "what": "expands its spring Hamlin-family hit from Delilah Belle Hamlin and Mick Maio to include parents Harry Hamlin and Lisa Rinna, chasing multigenerational reach for the holidays"
+   },
+   {
+    "date": "2026-11-03",
+    "brand": "John Lewis",
+    "what": "casts Dame Kristin Scott Thomas as \"Gloria,\" reinventing its own 20-year-old anonymous-storytelling Christmas franchise around a movie star for the first time"
+   },
+   {
+    "date": "2026-11-03",
+    "brand": "SharkNinja",
+    "what": "recruits David Beckham plus Tom Brady, Kevin Hart and Aryna Sabalenka for its first-ever global, house-sitting-themed holiday ad spanning the whole brand instead of one product"
+   },
+   {
+    "date": "2026-11-04",
+    "brand": "Dunkin'",
+    "what": "casts Channing Tatum as Gambit for its first-ever Marvel partnership — finally giving him the X-Men role a shelved Fox movie spent a decade failing to deliver, with a donut chain finishing the unfinished Hollywood business"
+   },
+   {
+    "date": "2026-11-05",
+    "brand": "Old Navy",
+    "what": "re-teams with Paris Hilton and recruits Charli D'Amelio, Alan Cumming and Meg Stalter for its \"Jingle Jet\" holiday ensemble — the same week sister brand Gap posts the stronger comp with zero star power at all"
+   },
+   {
+    "date": "2026-11-06",
+    "brand": "Firefox",
+    "what": "reunites 2000s meme royalty — Numa Numa Guy, Bad Luck Brian, Overly Attached Girlfriend, Annoying Orange, Liam Kyle Sullivan's \"Kelly\" — for its \"Come Back to Firefox\" relaunch, trading athlete and A-lister fees for nostalgia equity instead"
+   },
+   {
+    "date": "2026-11-09",
+    "brand": "Pepsi",
+    "what": "casts NFL legend Jerome Bettis in \"Flag on Flavor,\" a tailgating video spanning 15 NFL team partnerships, while its real swing for buzz — the Santa-as-Coke's-polar-bear jab — skips celebrity entirely"
+   },
+   {
+    "date": "2026-11-11",
+    "brand": "Maybelline",
+    "what": "reworks its 35-year \"Maybe it's Maybelline\" tagline into a possibility platform, fronted by existing global ambassador Miley Cyrus — who recorded a jingle for it last year — continuity casting, not a new signing"
+   },
+   {
+    "date": "2026-11-11",
+    "brand": "Johnnie Walker",
+    "what": "continues its multi-spot Sabrina Carpenter partnership with a Damien Chazelle-directed holiday ad — the pattern's second continuity booking of the same day"
+   },
+   {
+    "date": "2026-11-12",
+    "brand": "Talkspace",
+    "what": "reunites longtime ambassador Michael Phelps for its \"Rewriting the Rules\" Men's Mental Health Awareness Month push — a third straight continuity booking, not a new signing"
+   },
+   {
+    "date": "2026-11-15",
+    "brand": "Welch's",
+    "what": "casts 2000s Disney/teen-TV alumni Christy Carlson Romano, Sabrina Bryan and Heather Morris to front its \"Before the Toast\" holiday microdrama — recognizable-but-faded fame standing in for A-list wattage"
+   },
+   {
+    "date": "2026-11-17",
+    "brand": "Amazon",
+    "what": "reprises Arnold Schwarzenegger as a Prime-suited Santa in \"Santa Schwarzenegger,\" its second own-IP ad crossover of the year after May's Liquid I.V./Off Campus spot, cross-promoting the Dec. 2 Prime Video movie \"The Man with the Bag\""
+   }
+  ],
+  "reading": "One new entry today — Amazon reprising Schwarzenegger as Santa to cross-promote its own streaming slate, the same flywheel move it ran with Liquid I.V. in May. But the sharper signal sits in today's Big One: Columbia Sportswear just built its biggest fall moment without casting anyone, trading a spokesperson fee for a real bunker and a press-baiting billboard. Stack that against yesterday's \"no AI used\" flex and a budget-conscious counter-trend is forming alongside the celebrity tally, not replacing it. Prediction: expect more giveaway-as-PR stunts — a tangible prize the press can't resist, not a sweepstakes gift card — as the next cost play into 2027 budget season."
+ },
+ "substack_prompt": "Write \"Two Theories of Attention\" as a Head-to-Head. The matchup: Columbia Sportswear's \"Don't Panic Room\" bunker giveaway versus Amazon's \"Santa Schwarzenegger\" spot, both landing the same week with opposite budget philosophies. Round 1 (insight): Columbia bets that mocking Silicon Valley's own billionaires is sharper cultural commentary than renting a famous face; Amazon bets its owned streaming catalog is itself the celebrity. Round 2 (craft): a $35K bunker and two print ads versus a cinema-grade spot built on a real Prime Video release. Round 3 (fit): which brand had the right to run this play — the 90-year-old \"democratized outdoor\" brand taking a shot at elites, or the company that owns the thing it's advertising? Timely because both dropped in the same 24-hour window, making the contrast impossible to miss, and because it extends this fall's real story: the celebrity-centerpiece playbook now has a cheaper, satire-shaped rival.",
+ "footer": {
+  "time_et": "06:05",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:05 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (3 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (3 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "~7 items (Ad Age + The Drum blocked 403; 1 used)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-11-17-edition-105.html"
+}

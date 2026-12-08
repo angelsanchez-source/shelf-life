@@ -1,0 +1,236 @@
+{
+ "date": "2026-08-19",
+ "edition": 17,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   {
+    "label": "Branded entertainment",
+    "hot": false
+   },
+   {
+    "label": "Luxury halo",
+    "hot": false
+   }
+  ],
+  "headline": "Genesis commissions a 17-minute Marilyn Monroe movie for her 100th birthday — and barely puts a car in it",
+  "summary": "Genesis Motor America built \"Flesh Impact,\" a 17-minute short film marking what would've been Marilyn Monroe's 100th birthday, directed by Maggie Gyllenhaal with Dakota Johnson playing Monroe at the height of her fame and Ellen Burstyn as an unseen, aged version of the icon. It premieres at the Venice Film Festival in September, ahead of any public release, timed to a new Genesis SUV with an unconventional entry/exit design — though CMO Amy Marentic insists that's not really the point: \"I certainly didn't want the world to think we were using Marilyn to sell a vehicle.\"",
+  "why_it_matters": "This is the most extreme version yet of a trend that's been building all week: brands shrinking their own presence inside their own campaigns, from JCPenney's real-shopper mockumentary to Nuuly's supporting-character microdrama. Genesis has taken it furthest — a festival-premiere prestige film with A-list talent, built around a beloved icon's actual birthday, where the product is nearly an afterthought. It only works because Genesis is a luxury brand with the patience and budget to treat marketing like arts patronage, but it sets a bar every heritage or aspirational brand chasing \"cultural relevance\" will now be measured against.",
+  "take_starter": "When a CMO says \"I didn't want the world to think we were using Marilyn to sell a vehicle,\" is that brand discipline — or the exact kind of denial that lets a company justify seven figures on something it can't directly attribute?",
+  "url": "",
+  "brands": [
+   "Genesis",
+   "JCPenney",
+   "Nuuly"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Under Armour lets The Rock walk — Project Rock's nine-year run ends with a memo about ROI, not romance",
+   "summary": "The apparel brand is winding down its Project Rock line with Dwayne Johnson this October, its second marquee athlete exit this year after Steph Curry, as CEO Kevin Plank reframes marketing spend around effectiveness — the vacated ambassador slots go to K-pop group BoyNextDoor and actor François Arnaud.",
+   "chip": {
+    "label": "Ambassador exit",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/under-armour-dwayne-the-rock-johnson-end-partnership/828111/",
+   "brands": [
+    "Under Armour"
+   ]
+  },
+  {
+   "headline": "Liquid Death sends Jason Kelce around collecting pee for AI data centers",
+   "summary": "The canned-water brand and Spain's Garage Beer built a 90-second music video around the NFL star filling a jar with urine, pitching a \"Coolant Collector\" that redirects bodily fluids toward AI's water-hungry data centers.",
+   "chip": {
+    "label": "Stunt hire",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/liquid-death-and-garage-beer-take-on-ai-data-centers-with-pee/827879/",
+   "brands": [
+    "Liquid Death",
+    "Garage Beer"
+   ]
+  },
+  {
+   "headline": "BetterHelp's entire growth strategy is now just leaving really good comments",
+   "summary": "The therapy platform posts 200–350 unpaid comments a month on viral TikTok and Instagram posts, and says it's taken daily new-follower growth from about 4 to roughly 450 — no media spend, just showing up where the cultural conversation already is.",
+   "chip": {
+    "label": "Earned-only play",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/betterhelp-comments-section-social-strategy-repeatable-scalable",
+   "brands": [
+    "BetterHelp"
+   ]
+  },
+  {
+   "headline": "Back-to-school marketing drops the aspirational pitch for a price-locked one",
+   "summary": "JCPenney, American Eagle, Target and Kohl's are launching earlier and swapping single celebrity faces for thousands of micro-influencers, chasing the 31% of parents now shopping like professional bargain hunters.",
+   "chip": {
+    "label": "Value pivot",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/brands-shake-up-back-to-school-marketing-to-reach-hyper-value-seekers/827821/",
+   "brands": [
+    "JCPenney",
+    "American Eagle",
+    "Target",
+    "Kohl's"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Publicis closes its $2.2B LiveRamp buy — shareholders said yes to the deal, no to the $82.6M executive send-off",
+   "summary": "92% of shares approved the acquisition, but voted down a proposed $82.6M golden-parachute package for execs; Omnicom is already routing client work away from the platform over neutrality concerns.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/liveramp-shareholders-approve-22b-publicis-deal-but-reject-execs-826m-payday/",
+   "brands": [
+    "Publicis",
+    "LiveRamp",
+    "Omnicom"
+   ]
+  },
+  {
+   "headline": "A data-analytics company just did a jersey drop: SAS turns Liverpool FC into its B2B billboard",
+   "summary": "Enterprise software firm SAS signed on as Liverpool's official data-analytics partner and threw a Brooklyn fan activation around the club's 2027 away-kit reveal — B2B borrowing the consumer sponsorship playbook wholesale.",
+   "chip": {
+    "label": "B2B glow-up",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/data-giant-sass-deal-with-liverpool-fc-signals-a-broader-b2b-shift/",
+   "brands": [
+    "SAS",
+    "Liverpool FC"
+   ]
+  },
+  {
+   "headline": "The ANA tells marketers: stop grading your own retail media homework",
+   "summary": "The trade group is warning brands against over-relying on walled-garden retail media measurement for truth — a shot at a channel that keeps eating a bigger share of budgets with less independent scrutiny.",
+   "chip": {
+    "label": "Retail media",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/ana-cautions-marketers-against-overreliance-on-retail-media-data/828109/",
+   "brands": [
+    "ANA"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   }
+  ],
+  "reading": "So much for \"cooled\" — Liquid Death revives the tally after a four-day gap, just via a stunt instead of a straight ambassador deal. But the same 24 hours brought the counter-signal: Under Armour walked away from The Rock, one of the format's original stars, citing ROI math instead of chemistry. Read together, the tally isn't ending, it's splitting into two lanes — brands still buying star power, and brands doing very public math on whether it's still worth it. Watch which lane fills up faster."
+ },
+ "substack_prompt": "\"The Nostalgia Premiere.\" Genesis just proved a luxury brand can commission a 17-minute Marilyn Monroe tribute film with an A-list director and premiere it at Venice — without putting a car in a single frame that matters. Use The Brief Reconstruction structure: reverse-engineer the one-page brief that got a CMO to sign off on \"Flesh Impact,\" then take a side on Amy Marentic's claim that this isn't about selling Marilyn. Timely because it's the most extreme version yet of brands minimizing themselves inside their own campaigns — worth pairing with this week's JCPenney and Nuuly examples for a three-part trend piece.",
+ "footer": {
+  "time_et": "07:40",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:40 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 4 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "2 used — Brand New & Marketing Brew scanned; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-19-edition-017.html"
+}

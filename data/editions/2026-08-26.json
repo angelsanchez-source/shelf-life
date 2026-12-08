@@ -1,0 +1,234 @@
+{
+ "date": "2026-08-26",
+ "edition": 24,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Positioning shift",
+    "hot": true
+   },
+   {
+    "label": "Corporate playbook",
+    "hot": false
+   },
+   {
+    "label": "Category defense",
+    "hot": false
+   }
+  ],
+  "headline": "Athleta's new CMO just told the brand to stop playing it safe — and the \"bolder, more provocative\" script sounds a lot like a Gap Inc. corporate memo",
+  "summary": "Athleta debuts \"My World. My Rules.\" today, a fall campaign built around three women in male-coded fields — an archer, a stunt performer, a motorsport racer — shot on location in Iceland. CMO Erika Everett, ten months into the job, calls it \"the clearest and sharpest point of view that we've really had,\" and is explicit that the brand is moving away from safe, transactional messaging toward something \"a little bit more bold... a little bit more provocative,\" with an expanded social-first push and a sponsorship of Olivia Rodrigo's Daisy Chain Fields Festival.",
+  "why_it_matters": "This is the third Gap Inc. brand move in a month running the exact same play parent company has been running since it hit 10 straight quarters of comp growth: trade safe positioning for provocative cultural relevance. Old Navy fronted denim with Cardi B this month, Gap hired its second content exec in six months for a \"Fashiontainment\" studio — and now Athleta, under a Nike-veteran leadership team, gets the same brief. It's starting to look less like independent brand strategy and more like a corporate mandate trickling down the portfolio.",
+  "take_starter": "Athleta tried \"empowerment\" before, in 2024's \"Find Your Movement,\" and it didn't move the growth needle. What's actually different this time besides the word \"provocative\" — and if it's mostly tone, how would you know in six months whether it worked?",
+  "url": "",
+  "brands": [
+   "Athleta",
+   "Gap",
+   "Old Navy",
+   "Nike"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Stella Artois casts Theo James and David Beckham as its first Netflix product placement",
+   "summary": "\"The Gentlemen's Serve,\" a 90-second film where James outmaneuvers Beckham in a pub auction with a perfectly poured Stella, is the debut campaign under AB InBev's new multi-year Netflix partnership, timed to \"The Gentlemen\" season 2 premiere Sept 3.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/theo-james-and-david-beckham-bring-stella-artois-into-the-gentlemen-universe/",
+   "brands": [
+    "Stella Artois",
+    "Netflix",
+    "AB InBev"
+   ]
+  },
+  {
+   "headline": "ESPN drafts fantasy football at 35,000 feet, live, over United's Starlink Wi-Fi",
+   "summary": "Host Tyler Fulghum made real-time picks mid-flight during the ESPN Fantasy Football Marathon — a stunt built to flex both ESPN's 14-million-strong fantasy audience and United's in-flight connectivity ahead of kickoff.",
+   "chip": {
+    "label": "Sky-high stunt",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/how-espn-and-united-made-fantasy-stunt-reality/",
+   "brands": [
+    "ESPN",
+    "United",
+    "Starlink"
+   ]
+  },
+  {
+   "headline": "Four brands, two weeks, four apologies — and nobody's sure any of them landed",
+   "summary": "Neutrogena, Target, Good Good Golf and Callaway all issued public mea culpas in a single fortnight — from tone-deaf timing to a pulled Halloween costume to a video trivializing violence against women — reviving the \"did sophisticated companies really not catch this?\" question.",
+   "chip": {
+    "label": "Crisis reckoning",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/2-weeks-4-brand-apologies-will-any-of-them-make-a-difference/",
+   "brands": [
+    "Neutrogena",
+    "Target",
+    "Good Good Golf",
+    "Callaway"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Front Office Sports launches its first app — and it's already profitable",
+   "summary": "The Sept. 1 app debut brings five content tabs plus exclusive ad inventory like a \"Pole Position\" takeover unit; CEO Adam White says the company is on track to clear $20M in revenue this year.",
+   "chip": {
+    "label": "Distribution play",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/front-office-sports-mobile-app/",
+   "brands": [
+    "Front Office Sports"
+   ]
+  },
+  {
+   "headline": "Ad-supported streaming quietly overtakes half of all TV viewership",
+   "summary": "Nielsen's Q2 2026 Gauge puts ad-supported streaming at 48.2% of viewership (up 1.6%), while broadcast slid to 26.6% even with the NBA Finals and World Cup on air — the budget math keeps tilting one direction.",
+   "chip": {
+    "label": "Media money shift",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/ad-supported-streaming-keeps-growing-while-broadcast-falls/",
+   "brands": [
+    "Nielsen",
+    "NBA"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   }
+  ],
+  "reading": "Two entries in two days after a week of quiet — but notice the shape has changed. Stella's celebrity pairing is riding inside a studio content deal, not a standalone spot, which is the same \"own the platform, rent the face\" hybrid Fanta ran Monday. The pure celebrity-spot play isn't dead, but it's increasingly arriving bundled with a content or IP partnership rather than alone."
+ },
+ "substack_prompt": "\"Athleta's New CMO Didn't Write That Brief — Gap Inc. Did.\" Use The Symptom Diagnosis structure: treat Athleta's \"bolder, more provocative\" repositioning not as one brand's independent creative choice but as a symptom of a portfolio-wide mandate — the same cultural-relevance-over-safety logic behind Old Navy's Cardi B casting and Gap's new Fashiontainment studio hire, all inside the 10-quarters-of-comp-growth window Gap Inc. keeps citing. Second opinion: is P&G's own portfolio ever run this way, with one playbook quietly applied brand-by-brand? Timely because Athleta's campaign literally goes live today, giving you a real-time case to diagnose instead of a retrospective one.",
+ "footer": {
+  "time_et": "10:19",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "10:19 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 1 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 5 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "0 used — Instagram wordmark story still paywalled; Brand New's other logos (Calendly, Proximal) too B2B for the beat; Jack in the Box collectibles a repeat; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-26-edition-024.html"
+}

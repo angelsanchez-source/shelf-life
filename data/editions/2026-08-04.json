@@ -1,0 +1,201 @@
+{
+ "date": "2026-08-04",
+ "edition": 2,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   {
+    "label": "Celebrity casting",
+    "hot": false
+   },
+   {
+    "label": "CPG · Retail · QSR",
+    "hot": false
+   }
+  ],
+  "headline": "Every brand just hired your 2004 crush",
+  "summary": "In the span of a few weeks, Chad Michael Murray has fronted an 85-second Bubly fantasy spot and a Snackish ad leaning on his A Cinderella Story fame; Devon Sawa is the new face of Vera Bradley; Panera brought in Gilmore Girls alums Jared Padalecki and Matt Czuchry; and Jarlsberg and Starbucks both tapped Adrian Grenier's Devil Wears Prada residue. Five brands, five categories — beverage, snacks, handbags, cheese, coffee — running the identical casting insight at the identical moment.",
+  "why_it_matters": "this isn't a standalone stunt, it's the same nostalgia defense the industry has been running all week (Pedigree, Express, Goldfish — see Pattern Watch) wearing a different costume. Instead of reviving a brand's own heritage, marketers are renting yours: the actors who defined your middle school crush era, now selling you cheese. Industry logic is explicit — \"everything is so complicated and scary right now,\" so nostalgia offers \"what felt simple\" with zero political undertone, aimed at millennials with real purchasing power and a Gen Z audience developing \"borrowed nostalgia\" for eras they never lived.",
+  "take_starter": "When five unrelated categories converge on the same emotional insight in the same month, is that sharp audience research, or is the whole industry just scared to try anything original?",
+  "url": "",
+  "brands": [
+   "Bubly",
+   "Snackish",
+   "Vera Bradley",
+   "Panera",
+   "Jarlsberg",
+   "Starbucks"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Gap sends Hailey Bieber back to 1996",
+   "summary": "Low-rise jeans, one campaign, zero subtlety — the borrowed-nostalgia machine keeps running.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/adweek-brand-advantage-nostalgia-marketing-needs-a-gen-alpha-strategy/",
+   "brands": [
+    "Gap"
+   ]
+  },
+  {
+   "headline": "Pizza Hut reopens the 2000s value menu",
+   "summary": "$3 personal pan pizzas return as a throwback line — nostalgia now doubles as an inflation hedge.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/adweek-brand-advantage-nostalgia-marketing-needs-a-gen-alpha-strategy/",
+   "brands": [
+    "Pizza Hut"
+   ]
+  },
+  {
+   "headline": "Bath & Body Works brings back Lizzie McGuire",
+   "summary": "Hilary Duff fronts the new Fruit Fusion range — the third heartthrob-adjacent casting call this week.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/adweek-brand-advantage-nostalgia-marketing-needs-a-gen-alpha-strategy/",
+   "brands": [
+    "Bath & Body Works"
+   ]
+  },
+  {
+   "headline": "Applebee's CEO admits he was wrong about Survivor",
+   "summary": "He called the island-catering tie-in \"the dumbest thing\" he'd heard; it's now one of Applebee's longest-running integrations, with 42M+ social reach off Liz Wilcox's viral meltdown.",
+   "chip": {
+    "label": "Stunt payoff",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/john-peyton-applebees-survivor",
+   "brands": [
+    "Applebee's",
+    "Survivor"
+   ]
+  },
+  {
+   "headline": "Meditopia rebrands around \"Self Centered\"",
+   "summary": "The mental-health app's new identity, from Artı Stüdyo, reframes self-focus as the whole pitch, not a guilty afterthought.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_meditopia_by_arti_studyo.php",
+   "brands": [
+    "Meditopia",
+    "Artı Stüdyo"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Paramount execs say they'll win the WBD merger trial",
+   "summary": "Leadership goes public with its confidence as the courtroom fight over the Warner Bros. Discovery deal plays out.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/paramount-execs-reveal-why-they-believe-theyll-win-wbd-merger-trial/",
+   "brands": [
+    "Paramount",
+    "Warner Bros. Discovery"
+   ]
+  },
+  {
+   "headline": "Teads sues Google over ad practices it says never really retired",
+   "summary": "A direct legal challenge to Google's claimed ad-tech cleanup — accusing it of relabeling, not retiring.",
+   "chip": {
+    "label": "Legal",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/teads-sues-google-claiming-some-disputed-ad-practices-were-never-really-retired/",
+   "brands": [
+    "Teads",
+    "Google"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the nostalgia index",
+  "tracks": "Campaigns spotted leaning on brand heritage, childhood memory, or borrowed-era casting, last 120 days:",
+  "tally": [
+   {
+    "date": "2026-04-24",
+    "brand": "Pedigree",
+    "what": "\"Good Then, Better Now\" (childhood dogs)"
+   },
+   {
+    "date": "2026-08-03",
+    "brand": "Express",
+    "what": "Y2K heyday revival with Tinashe"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Goldfish",
+    "what": "heritage assets + better-for-you reframe"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Gap",
+    "what": "Hailey Bieber, 1996 low-rise jeans"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Pizza Hut",
+    "what": "throwback value menu, $3 personal pan pizzas"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Bath & Body Works",
+    "what": "Hilary Duff / Lizzie McGuire, Fruit Fusion"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Bubly, Vera Bradley, Panera, Jarlsberg, Starbucks",
+    "what": "early-2000s heartthrob casting wave (5 brands, 1 week)"
+   }
+  ],
+  "reading": "nostalgia stopped being a campaign choice and became the default brief — 8 brands in 10 days, spanning CPG, retail, dining, and beverage. Adweek is already publishing \"how to do nostalgia for Gen Alpha\" think-pieces, which means the format is maturing fast; expect a contrarian backlash piece within the month, and watch for the first brand to visibly overplay it."
+ },
+ "substack_prompt": "\"The Nostalgia Ceiling\" — eight brands ran the identical play in ten days, from Pedigree to PepsiCo's Bubly, and Adweek is already calling for a \"Gen Alpha strategy\" to keep the well from running dry. Use the Contrarian Flip structure: steelman why the play is working so well right now, then name the condition under which it curdles — and call the first brand that's going to overplay it.",
+ "footer": {
+  "time_et": "19:08",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "19:08 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW (page scan)",
+    "value": "14 items — Ad Age, The Drum blocked"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-04-edition-002.html"
+}

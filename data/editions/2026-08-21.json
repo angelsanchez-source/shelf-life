@@ -1,0 +1,231 @@
+{
+ "date": "2026-08-21",
+ "edition": 19,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   {
+    "label": "Equity deal",
+    "hot": false
+   },
+   {
+    "label": "Wellness",
+    "hot": false
+   }
+  ],
+  "headline": "IM8 just turned Lily Collins into a shareholder — and quietly rewrote what a \"celebrity deal\" even is",
+  "summary": "IM8, the daily-supplement brand co-founded by David Beckham and Danny Yeung, signed actor Lily Collins not as a paid face but as an equity holder in parent company Prenetics — the same structure it's already used with podcaster Jay Shetty, tennis No. 1 Aryna Sabalenka and F1 driver Ollie Bearman. Instead of a check for a 12-month license on her image, Collins gets a stake in the outcome.",
+  "why_it_matters": "Yesterday's tally logged fifteen straight brands hiring a famous face to front a campaign — a fee-for-service transaction, however big the number. IM8's move is a different species: it turns the celebrity-centerpiece playbook into a cap-table decision. If this spreads past challenger-wellness brands, \"which celebrity did you sign\" stops being the interesting question — \"how much of the company did you give up\" becomes the one procurement and legal fight over, long before creative ever sees a brief.",
+  "take_starter": "Would you rather your brand's most visible advocate be paid to perform loyalty, or actually own a piece of the result — and what happens to the work itself once the incentive shifts from \"make me look good\" to \"make the equity worth something\"?",
+  "url": "",
+  "brands": [
+   "IM8",
+   "Prenetics"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "K18 rolled a 150-lb ball of 161 billion human hairs through Manhattan to sell a hair-loss serum",
+   "summary": "The Unilever Prestige brand built a literal \"Tumblehair\" out of real salon floor-sweepings, sized to dramatize its claim of saving 19,000 hairs per person across NYC's population, and pushed it from Midtown to a Sephora activation for roughly $150K in earned media.",
+   "chip": {
+    "label": "Guerrilla stunt",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/k18-tumblehair-hairball-activation-ooh-strategy",
+   "brands": [
+    "K18",
+    "Unilever",
+    "Sephora"
+   ]
+  },
+  {
+   "headline": "Nuuly ditches the ad and drops a 12-part dating microdrama instead",
+   "summary": "\"Heart on My Sleeve\" follows one guy's string of bad dates in rented outfits, dropping three episodes at a time on TikTok, Reels and Shorts through Aug. 25 — because, per Nuuly's creative director, nobody wants to be sold to anymore.",
+   "chip": {
+    "label": "Content-not-ads play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/why-nuuly-is-betting-on-a-microdrama-for-its-social-first-fall-campaign/828301/",
+   "brands": [
+    "Nuuly"
+   ]
+  },
+  {
+   "headline": "Jo Malone London built a Fortnite level to sell a $190 cologne",
+   "summary": "The Estée Lauder-owned prestige fragrance skipped building its own island and rented space inside an existing 3.6M-favorite PvP map to stage a British-coastline world for Sea Salt & Bergamot — proof gaming is table stakes now even for luxury beauty.",
+   "chip": {
+    "label": "Gaming crossover",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/estee-lauders-jo-malone-turns-to-fortnite-for-first-gaming-activation/828061/",
+   "brands": [
+    "Jo Malone London",
+    "Estée Lauder",
+    "Fortnite"
+   ]
+  },
+  {
+   "headline": "Newman's Own leans harder into Paul Newman's ghost to win over millennials",
+   "summary": "Nearly two decades after its founder's death, the brand's new CMO is doubling down on \"good ingredients, profits to charity\" heritage storytelling to court a generation that never once saw Newman on a movie screen.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/newmans-own-bets-on-its-purpose-driven-heritage-to-engage-millennials/828148/",
+   "brands": [
+    "Newman's Own"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Walmart's ad business is doing the heavy lifting on its guidance raise",
+   "summary": "The retailer boosted full-year guidance on booming ecommerce, high profit growth and a $2.9B tariff-refund tailwind — but it's the 38% jump in advertising revenue that's actually carrying the story.",
+   "chip": {
+    "label": "Retail media",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/walmart-boosts-full-year-guidance-following-38-ads-growth/",
+   "brands": [
+    "Walmart"
+   ]
+  },
+  {
+   "headline": "Citi just bought its way into retail media",
+   "summary": "The bank agreed to acquire Kard, a commerce-media and rewards platform, folding ad dollars directly into its consumer-cards business — more evidence that \"retail media network\" is becoming a line item for anyone with a checkout, not just retailers.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-8-commerce-moves-from-target-citi-klarna-and-more/",
+   "brands": [
+    "Citi",
+    "Kard"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   }
+  ],
+  "reading": "The tally just got its first shareholder. Fifteen brands paid for a face; IM8 is the first to hand one a piece of the company instead — turning celebrity casting into cap-table construction. Watch for a rival DTC wellness or supplement brand to counter with an equity offer of its own within the quarter; that's the moment \"get famous people equity\" becomes procurement and legal's headache instead of creative's."
+ },
+ "substack_prompt": "\"Equity vs. the Hairball: Two Ways to Buy Attention This Week.\" IM8 gave its celebrity face actual equity instead of a check; K18 skipped the celebrity entirely and pushed a 150-pound ball of human hair through Manhattan. Use The Head-to-Head structure — put the equity deal against the hairball and score which one actually earns trust versus which one just earns impressions. Timely because both moves land the same week the celebrity-centerpiece tally hit fifteen entries: it suggests brands increasingly suspect attention alone doesn't convert anymore, and you'd be naming why two completely different budgets reached that same conclusion before anyone else does.",
+ "footer": {
+  "time_et": "06:14",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:14 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "1 used — Brand New & Marketing Brew scanned; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-21-edition-019.html"
+}

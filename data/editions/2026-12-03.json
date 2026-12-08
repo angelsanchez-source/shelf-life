@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-03",
+ "edition": 121,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Portfolio Play",
+    "hot": false
+   },
+   {
+    "label": "Measurement Shift",
+    "hot": false
+   },
+   {
+    "label": "Event Marketing",
+    "hot": false
+   }
+  ],
+  "headline": "Disney Stopped Selling Super Bowl Ad Slots and Started Selling the Whole Company",
+  "summary": "Under Josh D'Amaro's \"One Disney\" plan, Super Bowl 61 isn't a 30-second inventory sale — it's the first live test of tearing down the walls between ABC, ESPN, Disney+, Hulu, Lucasfilm and the Parks division. Disney is pairing its first-party streaming data with Nielsen's panel measurement, a first for any Super Bowl broadcaster; building an alternate SoFi Stadium feed styled as a Star Wars arena for younger viewers; and opening \"ESPN Beach,\" a free Santa Monica fan experience stitching together 15 Disney properties with sponsors Ford, Novartis and Hyundai woven in. ESPN chairman Jimmy Pitaro isn't being coy about the ambition: \"we're definitely looking at this as a template\" — one he says gets reused for the NBA Finals next. Eighteen brands, including Quince and Google's Waymo, bought their first-ever Super Bowl spot on the strength of it.",
+  "why_it_matters": "Every portfolio company eventually hits the same question: does protecting each brand's distinct identity still beat proving the whole house is worth more together? Disney just answered it in public, at the most expensive media buy in the calendar, with a measurement stack built to prove the synergy rather than just assert it. That's a brief P&G's own brand managers will recognize — the pressure to show a shared platform, not just a shared logo.",
+  "take_starter": "If \"the template\" works and rolls straight into the NBA Finals, does \"protect each brand's distinct identity\" quietly become the exception rather than the rule for every multi-brand house — including yours?",
+  "url": "",
+  "brands": [
+   "Disney",
+   "ESPN",
+   "Nielsen",
+   "Super Bowl"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Spotify Made Celebrities Confess Their Own Bad Taste for Its First-Ever Global Wrapped Ad",
+   "summary": "Karol G, Don Toliver, Trueno and FC Barcelona players front Spotify's first worldwide Wrapped brand film, each one squirming through their own real listening data — the celebrity isn't selling the product, they ARE the awkward reveal.",
+   "chip": {
+    "label": "Celebrity Centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/celebs-face-the-music-on-their-listening-habits-in-spotifys-first-global-wrapped-ad/",
+   "brands": [
+    "Spotify",
+    "FC Barcelona"
+   ]
+  },
+  {
+   "headline": "Don Julio Recruited Lil Jon and Big Sean to Solve Holiday Gift Envy With DoorDash",
+   "summary": "A 15-second spot has the two rappers arriving at a party empty-handed, then ordering 1942 tequila through DoorDash mid-party — Big Sean's bottle, naturally, shows up in an oversized bag.",
+   "chip": {
+    "label": "Convenience Cameo",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/don-julio-doordash-tap-lil-jon-and-big-sean-to-assist-last-minute-gift-giv/876115/",
+   "brands": [
+    "Don Julio",
+    "DoorDash"
+   ]
+  },
+  {
+   "headline": "Apple's New Accessibility Ad Finds the Relatable Chaos Inside Disability",
+   "summary": "\"All Day Long\" follows parents with disabilities through ordinary parenting mayhem — tantrums, teen attitude — using Voice Control and Live Recognition as the quiet workaround, not the headline.",
+   "chip": {
+    "label": "Inclusive Storytelling",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/apples-latest-accessibility-ad-finds-common-ground-in-parenthood/",
+   "brands": [
+    "Apple"
+   ]
+  },
+  {
+   "headline": "Buffalo Trace Becomes the First Bourbon to Buy a National Super Bowl Spot",
+   "summary": "Sazerac's bourbon runs 15 seconds in Q3 of Super Bowl 61, backed by a sweepstakes sending a winner to Montana and Wyoming — a splashy bet against a whiskey category whose sales are down nearly 5%.",
+   "chip": {
+    "label": "Category First",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/buffalo-trace-will-be-the-first-bourbon-brand-to-advertise-nationally-in-the-super-bowl/",
+   "brands": [
+    "Buffalo Trace",
+    "Sazerac",
+    "Super Bowl"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Ally Hit Its Equal-Pay Sports Pledge a Year Early — and Brand Value Jumped 40%",
+   "summary": "Ally pledged in 2022 to spend equally on men's and women's sports media; it got there in April 2026, backed by a Team Ally roster (Breanna Stewart, Napheesa Collier, Paige Bueckers) — the CMO ties it to a two-year, 40% brand-valuation lift.",
+   "chip": {
+    "label": "Portfolio ROI",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/allys-cmo-on-womens-sports-and-marketing-that-moves-at-the-speed-of-bots/875638/",
+   "brands": [
+    "Ally Bank"
+   ]
+  },
+  {
+   "headline": "219.7 Million Shoppers Showed Up for Cyber Week — Even While Worried About Rent",
+   "summary": "NRF's Cyber Week count lands even as Pew finds 74% of Americans fretting over gas and energy costs; Best Buy Ads expects 10% retail-media growth this year while headlines flag customer acquisition getting pricier across the board.",
+   "chip": {
+    "label": "Retail Media",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/adweek-commerce-advantage-holiday-shopping-starts-strong-even-if-shoppers-are-cash-strapped/",
+   "brands": [
+    "NRF",
+    "Pew Research Center",
+    "Best Buy"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-11-26",
+    "brand": "Aflac",
+    "what": "reunites with Ben Affleck and his Artists Equity for \"High Stakes,\" casting the real Affleck to \"translate\" the Aflac Duck"
+   },
+   {
+    "date": "2026-11-27",
+    "brand": "DEC 1 — (none)",
+    "what": "zero new celebrity-centerpiece bookings for six straight days, the freeze running clean through Cyber Monday and into December"
+   },
+   {
+    "date": "2026-12-02",
+    "brand": "Spotify",
+    "what": "first-ever global Wrapped ad puts Karol G, Don Toliver, Trueno and FC Barcelona front and center confessing their own listening data — missed in yesterday's scan, this is the freeze's real break"
+   },
+   {
+    "date": "2026-12-02",
+    "brand": "Don Julio",
+    "what": "the diluted version of the same instinct: Lil Jon and Big Sean as talent cameo in a DoorDash gifting bit, not a persona-built campaign"
+   }
+  ],
+  "reading": "The freeze didn't crack, it burst — two bookings landed the same day it broke, which backs yesterday's pricing-bottleneck theory: once one deal clears, the rest of the queue clears with it. Spotify's is the purer version of the format — the celebrities don't front the product, they ARE the content, exposed by their own data. Don Julio's is the weaker cousin: talent as garnish, not structure. Prediction: the next booking tries to out-confess Spotify rather than just out-cast it — \"the celebrity exposed by their own data\" is the new bar, not just \"the celebrity in the ad.\""
+ },
+ "substack_prompt": "Write \"The Synergy Tax\": Disney just told Super Bowl 61 advertisers that the real product isn't a 30-second spot, it's access to 15 properties and a Nielsen-grade measurement stack no single Disney brand could build alone — the same week Ally quietly confirmed it hit a four-year equal-spend pledge in women's sports a year early and watched brand valuation jump 40%. Both are portfolio companies cashing in on patience: Disney's bet took a company reorg, Ally's took four budget cycles. For a brand manager inside a multi-brand house, the real question isn't whether synergy pays off — it's how many budget cycles your CFO funds the bet before the valuation lift shows up on a chart. Timely because Super Bowl 61 pricing conversations are happening in boardrooms right now, and most internal synergy cases are still \"trust the vibes,\" not Disney's or Ally's receipts.",
+ "footer": {
+  "time_et": "05:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "05:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (3 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (4 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "4 sources (0 used; Brand New: 4 new logos found, none consumer-facing enough; Marketing Brew: nothing new in window; Ad Age + The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-12-03-edition-121.html"
+}

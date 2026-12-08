@@ -1,0 +1,161 @@
+{
+ "date": "2026-08-05",
+ "edition": 3,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Digital detox positioning",
+    "hot": true
+   },
+   {
+    "label": "Global campaign",
+    "hot": false
+   },
+   {
+    "label": "Beverage",
+    "hot": false
+   }
+  ],
+  "headline": "Coke's new pitch: put the phone down, the internet can wait",
+  "summary": "Coca-Cola just launched \"The World Will Wait,\" a global campaign (skipping the U.S.) built entirely around getting Gen Z and millennials to log off for meal time. Two brand films, out-of-home lines like \"no one ever said 'this meal could have been an email,'\" an \"AFK\" influencer push, and digital rewards for meal-focused content — all from Grey via WPP Open X. The insight, per Coke's Arnab Roy: consumers \"truly desire genuine connection but often feel overwhelmed by the urgent pressures of daily life.\"",
+  "why_it_matters": "this is a beverage giant selling absence, not presence — asking you to put down the device that half its media budget is fighting to keep you on. It's the anti-attention-economy pitch dressed up as a dinner-table ad, and it lands right as \"digital wellness\" language is creeping from wellness brands into mainstream CPG. When Coke borrows a positioning that used to belong to meditation apps and phone-lock startups, that's a signal the trend has gone mass.",
+  "take_starter": "Can a brand that lives inside every vending machine, app, and QSR menu credibly sell you \"log off,\" or is this just borrowed virtue with a Coke can in frame?",
+  "url": "",
+  "brands": [
+   "Coca-Cola",
+   "Grey",
+   "WPP"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Stanley hires a wisecracking toolbox to save its tool business",
+   "summary": "Meet Stan: a sentient, sarcastic toolbox fronting \"All Build. No Bull,\" Stanley Black & Decker's answer to a construction slowdown and to getting confused with the tumbler brand.",
+   "chip": {
+    "label": "New brand character",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/stanley-introduces-wisecracking-toolbox-character-amid-construction-slowdow/826897/",
+   "brands": [
+    "Stanley",
+    "Stanley Black & Decker"
+   ]
+  },
+  {
+   "headline": "Domino's redesigns the app, pays you $5 to notice",
+   "summary": "A \"bolder, brighter, more modern\" digital relaunch backed by a no-feedback-required $5 coupon for anyone who orders through it in August.",
+   "chip": {
+    "label": "CX relaunch",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/dominos-pays-diners-to-beta-test-its-relaunched-website-app/826846/",
+   "brands": [
+    "Domino's"
+   ]
+  },
+  {
+   "headline": "Cann bets THC drinks beat a hangover, pivots out of dispensaries",
+   "summary": "CEO Jake Bullock is moving the low-dose (2mg) THC beverage brand into alcohol distribution channels, betting on taste and micro-dosing over potency.",
+   "chip": {
+    "label": "Channel pivot",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/canns-jake-bullock-on-reimagining-social-drinking-with-thc/",
+   "brands": [
+    "Cann"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Walmart buys its way into streaming ads for $1.4B",
+   "summary": "Vibe.co's adtech, built for small and midsize brands, gives Walmart a non-endemic on-ramp into ad-supported streaming — a direct shot at Amazon's retail media lead.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/walmart-acquire-vibe-co-ad-supported-streaming-compete-amazon/",
+   "brands": [
+    "Walmart",
+    "Vibe.co",
+    "Amazon"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the nostalgia index",
+  "tracks": "Campaigns spotted leaning on brand heritage, childhood memory, or borrowed-era casting, last 120 days:",
+  "tally": [
+   {
+    "date": "2026-04-24",
+    "brand": "Pedigree",
+    "what": "\"Good Then, Better Now\" (childhood dogs)"
+   },
+   {
+    "date": "2026-08-03",
+    "brand": "Express",
+    "what": "Y2K heyday revival with Tinashe"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Goldfish",
+    "what": "heritage assets + better-for-you reframe"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Gap",
+    "what": "Hailey Bieber, 1996 low-rise jeans"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Pizza Hut",
+    "what": "throwback value menu, $3 personal pan pizzas"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Bath & Body Works",
+    "what": "Hilary Duff / Lizzie McGuire, Fruit Fusion"
+   },
+   {
+    "date": "2026-08-04",
+    "brand": "Bubly, Vera Bradley, Panera, Jarlsberg, Starbucks",
+    "what": "early-2000s heartthrob casting wave (5 brands, 1 week)"
+   }
+  ],
+  "reading": "nostalgia took the morning off — nothing new hit the tally today, and today's biggest stories (Coke, Stanley) both leaned forward instead of backward. That's worth watching: eight brands in ten days doesn't need reinforcement to stay the story, but a day with zero new entries is the first gap since the run started. Next test is whether that's a pause or the ceiling."
+ },
+ "substack_prompt": "\"The Brand That Sells You Absence\" — Coke just built a global campaign telling you to put your phone down, using the same influencer and OOH machinery it usually uses to keep you scrolling. Use the Practitioner's Eye structure: what a civilian sees (a sweet dinner-table ad) versus what a brand manager sees (a category giant renting language from digital-wellness startups) — and name the metric Coke is actually being graded on here, because it isn't screen time.",
+ "footer": {
+  "time_et": "06:04",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:04 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW (page scan)",
+    "value": "9 items — Ad Age, The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "5"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 5
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-05-edition-003.html"
+}

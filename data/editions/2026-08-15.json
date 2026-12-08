@@ -1,0 +1,213 @@
+{
+ "date": "2026-08-15",
+ "edition": 13,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "New brand character",
+    "hot": true
+   },
+   {
+    "label": "Owned IP",
+    "hot": false
+   },
+   {
+    "label": "Footwear",
+    "hot": false
+   }
+  ],
+  "headline": "Meet Niles, the mascot Crocs built instead of renting a celebrity for",
+  "summary": "Crocs unveiled Niles — a six-foot, bipedal, clog-wearing crocodile who doesn't speak — via a social microseries shot at company HQ: he hatches from an egg, wanders the halls, meets real employees. He's got his own Instagram (@nilesthecroc) and is now the anchor for content, activations and whatever comes next. CMO Carly Gomez called him \"a long-term investment in scalable intellectual property that can grow alongside our brand and community\" — pointedly not a spokesperson, but a character pulled straight out of the brand's own 24-year-old grinning-croc logo and pulled-on clog silhouette. The timing isn't subtle: this is the same quarter Crocs cracked $1 billion in quarterly revenue for the first time, riding a wave of TikTok Shop momentum.",
+  "why_it_matters": "Our Pattern Watch tally has logged eleven brands in eight days renting a famous face, and today adds two more (see below). Niles is the counter-move: instead of paying for 90 days of borrowed fame, Crocs is compounding equity it owns forever, no contract renewal required. Mascots don't have publicist crises, they don't age out of a demo, and — see Wendy's, Duolingo, the Michelin Man — they can outlast every celebrity a brand ever hires.",
+  "take_starter": "If the whole category has decided a famous face is the fastest route to relevance, is Niles smart contrarianism, or a reminder that you need a $1B quarter and 24 years of logo equity before \"build, don't rent\" is actually an option?",
+  "url": "",
+  "brands": [
+   "Crocs"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Shinola hands its watch campaign to Succession's Cousin Greg — as director, not just talent",
+   "summary": "For \"Set the Pace,\" Shinola's first full-funnel brand campaign, Nicholas Braun shaped the script, casting and visuals from pre-production and then directed the spot himself — a 60-second restaurant scene that plays like a breakup monologue before revealing he's talking to his Runwell watch.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/campaign-trail-shinola-succession-star-set-the-pace-in-anxious-ad/827645/",
+   "brands": [
+    "Shinola"
+   ]
+  },
+  {
+   "headline": "Marc Jacobs lets a playwright write the ad, not the marketing team",
+   "summary": "Rowan Blanchard and Jemima Kirke front Marc Jacobs' newest spot, built from a script credited to a playwright rather than a copywriter — another fashion brand betting theater credibility beats a media plan.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-gap-to-marc-jacobs/",
+   "brands": [
+    "Marc Jacobs"
+   ]
+  },
+  {
+   "headline": "Patta goes \"Snout and About\" with a black-and-yellow identity refresh",
+   "summary": "Design studio LOTIPA gave Patta a new wordmark-led identity, playing the brand's animal-nose pun straight through the visual system — a clean reset rather than a full repositioning.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_patta_by_lotipa.php",
+   "brands": [
+    "Patta",
+    "LOTIPA"
+   ]
+  },
+  {
+   "headline": "Gap skips the mega-celebrity, casts two Gen Z creators instead",
+   "summary": "Malcolm Todd and Inde Navarrette front Gap's newest back-to-school spot — TikTok-native faces instead of marquee star power, a bet that micro-fame reads as more credible to the audience it's chasing.",
+   "chip": {
+    "label": "Influencer play",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-gap-to-marc-jacobs/",
+   "brands": [
+    "Gap"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Nielsen buys DoubleVerify for $2.15B — and it's not really about AI",
+   "summary": "Nielsen is acquiring ad-verification player DoubleVerify at $13.60/share, closing expected Q1 2027. The real prize is DoubleVerify's verification signal and platform integrations — the infrastructure layer that decides what AI buying models even get to measure.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/dealroom/nielsens-doubleverify-deal-isnt-about-ai-adoption-its-about-controlling-what-the-models-measure/",
+   "brands": [
+    "Nielsen",
+    "DoubleVerify"
+   ]
+  },
+  {
+   "headline": "Bobbie poaches Liquid I.V.'s CMO — and gives her a bigger title",
+   "summary": "Stacey Andrade-Wells leaves the CMO seat at Liquid I.V. to become Bobbie's Chief Growth Officer, tasked with pushing the infant-formula challenger into an omni-channel business.",
+   "chip": {
+    "label": "Talent move",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/13-marketer-moves-to-know-about-in-august-bobbie-papa-johns-twitch-and-more/",
+   "brands": [
+    "Bobbie",
+    "Liquid I.V."
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   }
+  ],
+  "reading": "thirteen brands in nine days, and the pattern is escalating past \"cast a famous face\" into \"let the famous face run the shoot\" — Braun didn't star in Shinola's ad, he directed it. That's a meaningfully bigger bet than a cameo. Prediction: expect more brands to hand actors and creators real authorship credit (director, writer, co-creative-director) rather than just a SAG contract — it reads as more \"real\" than a scripted endorsement, and it's cheaper than building owned IP like Crocs just did."
+ },
+ "substack_prompt": "\"Build vs. Rent.\" Same week Crocs debuted an owned mascot off the back of a $1B quarter, Shinola handed its lead campaign to an actor who also directed it, and Marc Jacobs let a playwright write its ad — brand number thirteen on our celebrity-centerpiece tally in nine days. Use the Head-to-Head structure: put Niles up against the tally as two competing theories of how brand equity compounds when attention keeps fragmenting — the fame you own forever, or the fame you rent (and increasingly, hand creative control to) for a single campaign cycle. Timely because Crocs just proved the \"build\" side can carry a real revenue milestone, not just a cute Instagram account.",
+ "footer": {
+  "time_et": "07:12",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:12 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 4 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "1 used — Brand New (Patta); Marketing Brew scanned, no new items beyond today's covered stories; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-15-edition-013.html"
+}

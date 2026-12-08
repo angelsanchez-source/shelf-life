@@ -1,0 +1,242 @@
+{
+ "date": "2026-08-27",
+ "edition": 25,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Positioning shift",
+    "hot": true
+   },
+   {
+    "label": "Prestige beauty",
+    "hot": false
+   },
+   {
+    "label": "Group-chat era",
+    "hot": false
+   }
+  ],
+  "headline": "Estée Lauder just admitted the counter is dead — and handed the mic to Bowen Yang",
+  "summary": "\"Guilty as Skin,\" launching today for Advanced Night Repair, drops the department-store-expert posture entirely and plants the brand inside the group chat instead — the place Estée Lauder says beauty decisions actually get made now. Comedian Bowen Yang and SNL alum Ana Gasteyer headline the work as a recurring comic duo, not one-off spokespeople, backed by a stat the brand keeps repeating: 85% of people consult a group chat before a big decision, 77% before an everyday one. The pitch is explicit — \"beauty doesn't live solely at the counter\" anymore.",
+  "why_it_matters": "This is a heritage prestige brand trading expert-led authority for peer-proof, and it's doing it the same way the celebrity-centerpiece pattern has been quietly mutating all week: not a bare spot, but a recurring duo built into an ongoing content series, echoing Stella Artois's Netflix tie-in and Fanta's Haunted Universe. The standalone celebrity ad is disappearing; what's replacing it is \"franchise plus face,\" and prestige beauty just proved the format travels beyond CPG and streaming platforms.",
+  "take_starter": "Estée Lauder is citing a GIPHY/Censuswide survey to justify ditching counter authority — but Advanced Night Repair still sells largely off dermatologist-style claims. Is \"group chat\" actually a new distribution logic, or just a comedy wrapper on the same serum pitch?",
+  "url": "",
+  "brands": [
+   "Estée Lauder",
+   "Stella Artois",
+   "Netflix",
+   "Fanta"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Uber bets back-to-school season on the manifestation girlies",
+   "summary": "\"Manifest Your Best Year Ever,\" from Mother New York, puts teens in deep manifestation flow states and backs it with a week of free rides and meals via Uber's teen accounts (ages 13-17, parental supervision required).",
+   "chip": {
+    "label": "Gen Z spiritualism",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ubers-back-to-school-campaign-wants-to-turn-gen-z-manifestations-into-reality/",
+   "brands": [
+    "Uber",
+    "Mother New York"
+   ]
+  },
+  {
+   "headline": "göt2b grabs the mic on Dancing With the Stars' new spinoff before anyone else could",
+   "summary": "The hair-care brand moved fast to become presenting sponsor of \"DWTS: The Next Pro,\" landing product placement in five of eight episodes plus custom content with pro dancer Daniella Karagach — a bet placed before the show's buzz had even built.",
+   "chip": {
+    "label": "First-mover sponsorship",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/got2b-dancing-with-the-stars-the-next-pro-sponsorship-strategy",
+   "brands": [
+    "göt2b",
+    "Dancing With the Stars"
+   ]
+  },
+  {
+   "headline": "State Farm piles Mahomes, Skattebo and Andy Reid onto Jake's shoulders",
+   "summary": "New NFL-season spots stack four football names — Patrick Mahomes, Cam Skattebo, Andy Reid, Fernando Mendoza — onto the existing Jake-from-State-Farm platform to dramatize \"personalization,\" arguing having insurance isn't the same as having State Farm.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/state-farm-football-campaign-taps-skattebo-mahomes/",
+   "brands": [
+    "State Farm"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Amazon turns back-to-school into a retail-media block party",
+   "summary": "\"First Day Ready\" bundles shoppable Amazon storefronts for Gatorade, SharkNinja and Michael Kors with Prime Video and Fire TV ads, capped by a livestreamed concert at the University of Wisconsin on Sept. 5 — retail media doing double duty as entertainment.",
+   "chip": {
+    "label": "Retail media play",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/amazon-marketing-takeover-back-to-school-gatorade-sharkninja-michael-kors/",
+   "brands": [
+    "Amazon",
+    "Gatorade",
+    "SharkNinja",
+    "Michael Kors"
+   ]
+  },
+  {
+   "headline": "Coke doubles down on college football after its best quarter in 17 years",
+   "summary": "\"Fan Work Is Thirsty Work\" expands with a 74-stop campus tour, Coke's first-ever Yahoo Fantasy Football tie-in, and team-customized packaging across 25 college and pro squads — riding the momentum of a 5% World Cup-driven volume pop.",
+   "chip": {
+    "label": "Fandom investment",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/coke-tackles-college-football-season-with-creator-content-fantasy-sports/828780/",
+   "brands": [
+    "Coca-Cola",
+    "Yahoo"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   }
+  ],
+  "reading": "Two more in one day, and both confirm yesterday's shift rather than break it. Estée Lauder built its duo into an ongoing content series instead of a one-off ad; State Farm stacked four football names onto an existing mascot IP rather than starting from scratch. The bare, standalone celebrity spot is functionally extinct — what's left is franchise-plus-face, and the tally keeps climbing regardless of category, from beer to beauty to insurance."
+ },
+ "substack_prompt": "\"Beauty's Counter Is Dead. Long Live the Group Chat.\" Use The Symptom Diagnosis structure: treat Estée Lauder's \"Guilty as Skin\" pivot not as one brand's clever creative idea but as a symptom of a wider retreat from top-down \"expert authority\" marketing toward peer-driven proof — the same instinct behind göt2b's fast-mover DWTS sponsorship (borrow an audience's trust instead of building it from scratch) and State Farm folding four NFL names into an existing mascot rather than minting a new spot. Second opinion: does P&G's own beauty and personal-care portfolio still lean on counter-and-dermatologist authority, and where would a \"group chat\" pivot actually work versus backfire? Timely because \"Guilty as Skin\" launches today, giving you a live case instead of a retrospective one.",
+ "footer": {
+  "time_et": "10:20",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "10:20 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 1 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 4 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "8 items — 1 used; Brand New's Kinisla/Train Factory/Calendly/Proximal too B2B, Instagram wordmark 3 days stale; Premier League soccer piece 7 days old; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-27-edition-025.html"
+}

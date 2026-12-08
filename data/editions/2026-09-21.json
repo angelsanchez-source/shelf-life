@@ -1,0 +1,382 @@
+{
+ "date": "2026-09-21",
+ "edition": 50,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Category Shift",
+    "hot": true
+   },
+   {
+    "label": "Retail Pivot",
+    "hot": false
+   },
+   {
+    "label": "Commerce Media",
+    "hot": false
+   }
+  ],
+  "headline": "DTC brands are quietly admitting the \"direct\" part was never the point",
+  "summary": "A wave of direct-to-consumer brands is rebuilding its entire growth playbook around brick-and-mortar retailers instead of independent online audiences. Hallpass, the low-sugar candy brand backed by Medici Brands, launched nationwide at Walmart. Curie rebranded its personal-care line specifically for Walmart shoppers. Little Spoon is expanding from 22 to 50 products in Target by year-end. The old sequence — build a niche digital audience first, earn a retail deal second — has flipped: retail partnership is now the primary growth lever, not the reward for already winning online.",
+  "why_it_matters": "This is the DTC founding myth running in reverse. The whole pitch used to be \"cut out the middleman\"; now the middleman owns the shelf, the loyalty data and, increasingly, the media. Today's other two stories are the same pressure wearing different clothes: Target just hired a 16-year Hilton marketing veteran to own \"guest experience,\" and Kroger's ad business keeps growing while Google pushes new AI shopping tools into the transaction itself. Commerce and brand marketing are merging into one job.",
+  "take_starter": "If the smartest DTC brands are now redesigning packaging and product lines to fit Walmart's and Target's shelf rules, what happens to brand distinctiveness once the retailer's spec sheet — not the brand's own DNA — starts steering the creative brief?",
+  "url": "",
+  "brands": [
+   "Hallpass",
+   "Curie",
+   "Little Spoon",
+   "Walmart",
+   "Target"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Bruce Mau gives an 87-year-old ballet company an identity that finally moves",
+   "summary": "The Royal Winnipeg Ballet's new system from Bruce Mau Design pairs a condensed, kinetic sans serif with a bold blue palette and motion-driven OOH — an identity built to feel like dance instead of just describing it.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_the_royal_winnipeg_ballet_by_bruce_mau_design.php",
+   "brands": [
+    "Royal Winnipeg Ballet",
+    "Bruce Mau Design"
+   ]
+  },
+  {
+   "headline": "Instacart recruits Shrek and Scooby-Doo to make grocery AI feel like a rerun",
+   "summary": "New assistant Clementine AI pulls meal ideas from nostalgic movie and TV scenes brought to life on-screen — a bid to make an AI shopping tool feel familiar instead of futuristic.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/instacart-enlists-icons-like-shrek-scooby-doo-to-market-ai-assistant/830757/",
+   "brands": [
+    "Instacart",
+    "Shrek",
+    "Scooby-Doo"
+   ]
+  },
+  {
+   "headline": "Bacardi buys its way into pop culture by resurrecting an MTV award category",
+   "summary": "The rum brand sponsors the VMAs' revived Best Dance category, backing it with a 75-second Brooklyn-shot spot mixed by Latin Grammy-nominated producer Caleb Calloway — a sponsorship dressed up as a cultural favor.",
+   "chip": {
+    "label": "Culture buy",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/vmas-brings-back-the-best-dance-category-and-you-can-thank-bacardi/",
+   "brands": [
+    "Bacardi",
+    "MTV"
+   ]
+  },
+  {
+   "headline": "Sharpie turns an NFL rookie's comic-book hobby into its third annual pen campaign",
+   "summary": "\"Rookie of the Year\" pairs the brand with draft pick Jeremiyah Love's off-field passion for sports-anime comics rather than his stat line — year two drove a 428% jump in clicks and doubled reach.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/sharpie-nfl-marketing-strategy",
+   "brands": [
+    "Sharpie",
+    "NFL"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Target poaches Hilton's marketing chief to run guest experience",
+   "summary": "After 16 years leading marketing across Hilton's 28 brands, Mark Weinstein becomes Target's CMO and guest experience officer, reporting directly to CEO Michael Fiddelke — hospitality logic imported straight into retail.",
+   "chip": {
+    "label": "C-suite move",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/mark-weinstein-joins-target-cmo-guest-experience-officer/",
+   "brands": [
+    "Target",
+    "Hilton"
+   ]
+  },
+  {
+   "headline": "Kroger's ad business keeps growing as Google and Sam's Club push commerce deeper into the transaction",
+   "summary": "Adweek's retail roundup: Kroger grows ad revenue, Google rolls out new AI shopping tools for Merchant Center, and Sam's Club builds tools to predict what shoppers buy next — commerce media keeps encroaching on the actual purchase.",
+   "chip": {
+    "label": "Retail media",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-googles-new-ai-tools-and-kroger-grows-ad-revenue/",
+   "brands": [
+    "Kroger",
+    "Google",
+    "Sam's Club"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in that week's ad roundup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Zoom",
+    "what": "casts Kate McKinnon as a scheming \"evil CEO\" in the sequel to its Bowen Yang-led global brand reset"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Samsung",
+    "what": "recruits Couples Therapy's Dr. Orna Guralnik plus three celebrity duos, including Clay Matthews and Nick Foles, to sell phone-switching as a breakup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "IHOP",
+    "what": "soundtracks its stuffed French toast relaunch with Katseye's \"Pinky Up\" — the same track Hershey's used two weeks earlier"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Guardant Health",
+    "what": "casts Grey's Anatomy's Patrick Dempsey to front \"The Reckoning,\" a colorectal-cancer-screening campaign built around a wall of victims' names"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Accredited Debt Relief",
+    "what": "taps former NFL coach Bill Cowher as its debt-relief pitchman, timed to its first-ever media AOR appointment"
+   },
+   {
+    "date": "2026-09-16",
+    "brand": "Coach",
+    "what": "casts Elle Fanning as a bus driver ferrying musician PinkPantheress for its \"Live Your Story\" Tabby campaign"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Sharpie",
+    "what": "launches year three of its NFL \"Rookie of the Year\" program around draft pick Jeremiyah Love's off-field comic-book hobby"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Zoom",
+    "what": "writes SNL's Colin Jost into the same campaign universe as Bowen Yang and Kate McKinnon, stacking a third comedian onto one franchise"
+   },
+   {
+    "date": "2026-09-18",
+    "brand": "Converse",
+    "what": "puts new global ambassador Karina of aespa at the center of a Chuck 70 X spot that backfires into an apology, exposing the read-risk of the celebrity bet"
+   }
+  ],
+  "reading": "Still no genuinely new entry for Sep 19–21 — a third straight quiet stretch since Converse's apology — but going back through the week turned up one we'd missed: Sharpie's Jeremiyah Love partnership, proof brands were leaning hard on athlete personas right up until the Converse stumble. Prediction: expect the tally to resume within days as Brandweek and NFL season both run at full tilt — watch for the next entry to lean unscripted and verité (a Gronk-style real reaction) rather than fully scripted, as brands quietly hedge against another Converse-style read-risk."
+ },
+ "substack_prompt": "Three unrelated-looking stories today are actually one story: DTC brands rebuilding entire product lines for Walmart and Target shelves (Hallpass, Curie, Little Spoon), Target hiring a 16-year hospitality CMO to own \"guest experience,\" and Kroger's ad business growing right alongside Google's new AI shopping tools. Angle: write about commerce and brand marketing fusing into a single discipline — the checkout is becoming the new brand touchpoint, and the marketer's job is starting to look like the retailer's job. Give P&G brand managers a gut-check: which of your last three briefs treated \"the shelf\" as a data platform instead of just a distribution channel? It's timely because all three signals broke within the same news cycle and none of the trades have connected them yet.",
+ "footer": {
+  "time_et": "06:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (1 used)"
+   },
+   {
+    "label": "ADWEEK (RSS + site)",
+    "value": "12 items (4 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "6 items (Ad Age & The Drum blocked 403; 2 used)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-21-edition-050.html"
+}

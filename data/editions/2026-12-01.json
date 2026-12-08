@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-01",
+ "edition": 119,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "IP Collab",
+    "hot": true
+   },
+   {
+    "label": "KFC",
+    "hot": false
+   },
+   {
+    "label": "Comeback Arc",
+    "hot": false
+   }
+  ],
+  "headline": "KFC Put the Colonel on a Sandworm and Called Spice Its Melange",
+  "summary": "KFC became *Dune: Part Three*'s first-ever U.S. QSR partner, rolling out a 12th secret-recipe spice (cinnamon, chilis, \"earthy, savory notes\") ahead of the film's Dec. 18 release, backed by a 30-second spot sending the Colonel to Arrakis in a stillsuit with glowing-blue spice-addict eyes. The campaign goes deep: a giant animatronic Shai-Hulud sandworm outside an L.A. restaurant through today, a Crysknife-shaped spork, a mechanical \"Spice Thumper\" collectible, Fremen Blue Lemonade in a limited cup — plus a side tie-up with CeraVe as the \"Official Moisturizer of Arrakis.\" CMO Melissa Cash's pitch: \"There's an obsession with Spice at the heart of Dune... that shared obsession is what makes this feel like so much more than a film partnership.\"",
+  "why_it_matters": "This is KFC's comeback arc graduating from internal reinvention (last June's global menu-and-design overhaul, a new chief brand officer in Amy Ellis Durini) to external, borrowed-culture spectacle — same instinct as Jell-O's Sphere stunt yesterday, different lever. Where legacy food brands keep widening their own use-case, a legacy QSR brand is renting someone else's mythology to reactivate its own mystique. Both are symptoms of the same disease: stalled heritage brands need a jolt bigger than a new menu item, and neither reformulation nor a press release gets headlines anymore — spectacle does.",
+  "take_starter": "KFC just proved a 44-year-old franchise collab can do what a celebrity booking used to do, for what's probably a fraction of the fee — so is \"rent a universe, not a face\" the new budget line for comeback marketing, and which other recipe-mystique brand (Coke's formula? Chick-fil-A's sauce?) runs this exact play next?",
+  "url": "",
+  "brands": [
+   "KFC",
+   "Dune",
+   "CeraVe"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "A Venture Firm Just Built a Website for Robots, Not Humans",
+   "summary": "Lightspeed Venture Partners unveiled a \"retrofuturist\" rebrand — 1960s space-race optimism meets dot-matrix computing, a new tagline (\"Early believers in what's next\"), an AI-generated launch film — and swapped its site for one that shows humans a retro TV while feeding AI crawlers structured data on its portfolio, timed to its stake in Anthropic's IPO.",
+   "chip": {
+    "label": "Brand-for-Bots",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/lightspeed-ventures-retrofuturist-rebrand/",
+   "brands": [
+    "Lightspeed Venture Partners",
+    "Anthropic"
+   ]
+  },
+  {
+   "headline": "Insomnia Cookies Rebrands Around \"The Warm Side of the Moon\"",
+   "summary": "&Walsh gave the late-night cookie-delivery chain a new logo and identity leaning into a moon motif and a purple palette — leaning hard into the one thing a 2am cookie run has that no competitor can touch: the hour.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_insomnia_cookies_by_walsh.php",
+   "brands": [
+    "Insomnia Cookies",
+    "&Walsh"
+   ]
+  },
+  {
+   "headline": "Chime Fired Its Agencies and Says It's Spending a Seventh of What It Used To",
+   "summary": "CGMO Vineet Mehra moved brand and performance work in-house, pitting in-house creatives against outside shops on the same briefs — Chime claims agency fees dropped to roughly 1/7th of prior spend, with one hard line: no synthetic humans in ads, ever.",
+   "chip": {
+    "label": "Agency Divorce",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/why-chime-took-its-marketing-in-house-and-what-it-has-learned-so-far/874935/",
+   "brands": [
+    "Chime"
+   ]
+  },
+  {
+   "headline": "Danone's New CMO Is Done Briefing Agencies on \"Brand Messaging\"",
+   "summary": "Patricia Oliva's first move is a \"recommendation-led\" model built on \"brand trees\" and creator mapping by topic (digestive health vs. protein vs. plant-based) — because over half of shoppers now say LLMs influence what they eat.",
+   "chip": {
+    "label": "Recommendation Engine",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/875618/",
+   "brands": [
+    "Danone"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Nielsen Closes $2.15B DoubleVerify Buy, Early",
+   "summary": "Financed in part by a $1.4B note offering at 10.5% interest, the deal bolts digital ad verification onto Nielsen's TV-measurement core — the third major measurement player (after Nielsen itself, now IAS) to land under private ownership.",
+   "chip": {
+    "label": "Measurement Consolidation",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/nielsen-closes-doubleverify-deal-adding-digital-measurement-to-its-tv-centric-mix/",
+   "brands": [
+    "Nielsen",
+    "DoubleVerify",
+    "IAS"
+   ]
+  },
+  {
+   "headline": "Macy's Won Black Friday Despite Deflating Its Own Parade",
+   "summary": "70%-off doorbusters packed Macy's and Bloomingdale's while off-price chains like T.J. Maxx sat quiet; social commerce drove 7% of online orders (+80% YoY) and AI-chatbot-referred traffic jumped 110%, per Salesforce and Adobe.",
+   "chip": {
+    "label": "Retail Scorecard",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/winners-and-losers-black-friday-2026/875836/",
+   "brands": [
+    "Macy's",
+    "Bloomingdale's",
+    "T.J. Maxx",
+    "Salesforce",
+    "Adobe"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-11-26",
+    "brand": "Aflac",
+    "what": "reunites with Ben Affleck and his Artists Equity for \"High Stakes,\" casting the real Affleck to \"translate\" the Aflac Duck"
+   },
+   {
+    "date": "2026-11-27",
+    "brand": "30 — (none)",
+    "what": "zero new celebrity-centerpiece bookings for five straight days — the freeze ran clean through Cyber Monday itself"
+   },
+   {
+    "date": "2026-12-01",
+    "brand": "(none)",
+    "what": "freeze extends to a sixth day; the predicted Cyber Monday \"shop-with-me\" host booking never materialized either"
+   }
+  ],
+  "reading": "Call it: the freeze is the story now, not a pause before one. Six straight days with zero paid-celebrity castings, spanning Thanksgiving week and Cyber Monday, while brands reached for cheaper, higher-control alternatives instead — owned heritage (Hershey, Macy's), anti-AI craft (Coke, Chewy), and now KFC's move of the morning: renting a film franchise's mythology rather than a star's face, at what's almost certainly a fraction of celebrity-contract cost. Prediction: the next celebrity-centerpiece booking, when it lands, won't be a standalone star — it'll be a star cross-promoting inside someone else's IP (a KFC-Dune-style tie-in with a named actor attached), because that's now the cheaper, buzzier template this tally just watched two different brands prove works."
+ },
+ "substack_prompt": "Write \"Marketing for an Audience That Isn't Human\" off three stories landing in the same 24 hours: Lightspeed built a website whose real audience is AI crawlers, not founders; Danone's new CMO is architecting marketing around what LLMs tell shoppers to eat, not what ads tell them to feel; and yesterday's data showed AI-agent shopping traffic running 150x normal volume this Cyber Week. Argue that \"know your audience\" quietly gained a second meaning — the bot reading your site to answer someone else's question is now a stakeholder brand teams brief for, alongside the human. Timely because it's three unrelated categories (VC, CPG, retail) independently reaching the same conclusion in one week, which is exactly the triangulation moment worth calling early.",
+ "footer": {
+  "time_et": "06:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (4 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (2 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "4 sources (1 used; Brand New: 4 rebrands found, Insomnia Cookies used; Marketing Brew: nothing usable; Ad Age + The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-12-01-edition-119.html"
+}

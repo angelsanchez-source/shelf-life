@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-02",
+ "edition": 120,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Celebrity Centerpiece",
+    "hot": true
+   },
+   {
+    "label": "Comeback Arc",
+    "hot": false
+   },
+   {
+    "label": "CTV Play",
+    "hot": false
+   }
+  ],
+  "headline": "BowFlex Hired Ryan Reynolds to Admit He's Shilling for BowFlex — That's the Whole Ad",
+  "summary": "Two years after going bankrupt and getting sold off for parts ($37.5M, to the company that also now owns Schwinn), BowFlex's comeback spot is a 30-second fourth-wall break built with Ryan Reynolds' Maximum Effort: Reynolds' real-life trainer Don Saladino puts him through a BowFlex home-gym routine while Reynolds openly narrates the commercial he's in, ending on \"And the best part? You don't even need a personal trainer\" — to Saladino's visible horror. It launched just before Thanksgiving and is running through Q1 2027 on MNTN's connected-TV inventory, including live sports, extending BowFlex's existing \"Stronger Every Day\" platform.",
+  "why_it_matters": "This is Pattern Watch's \"celebrity centerpiece\" freeze with an asterisk: our tally has clocked zero new celebrity bookings since Thanksgiving week, and this spot doesn't break that streak — it predates it. What it shows instead is where the format went quiet: not canceled, just moved off the press release and onto CTV, running the whole time nobody announced anything. A distressed legacy brand (see also: Peloton's fourth CMO in five years) is using a star's self-aware humor to do what a reformulation or a new tagline can't — make a product people associate with 2021 feel in on the joke instead of behind the times.",
+  "take_starter": "If the cheapest way to use a $20M-a-movie star is to let him mock the ad format itself rather than sell the product straight, does \"the celebrity who knows it's an ad\" become its own exhausted trope by next Q1 — and which fitness brand is dumb enough to run the exact same bit?",
+  "url": "",
+  "brands": [
+   "BowFlex",
+   "Maximum Effort",
+   "MNTN",
+   "Schwinn",
+   "Peloton"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Skims Just Rehired the Woman Who Built Its Marketing Team — From J.Crew",
+   "summary": "Julia Collier, who spent nearly six years at Skims launching its marketing org (and its NBA/WNBA deals) before leaving to run J.Crew's turnaround, is back as Skims' first-ever CMO, reporting straight to CEO Jens Grede.",
+   "chip": {
+    "label": "Boomerang Hire",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
+   "brands": [
+    "Skims",
+    "J.Crew"
+   ]
+  },
+  {
+   "headline": "Gap and David's Bridal Decided Their Best Influencers Already Work There",
+   "summary": "Gap opened its creator program to corporate, warehouse and store staff (50,000+ posts, 300M+ reach so far), while David's Bridal's \"Style Squad\" pays retail associates commission to make the same shoppable content outside influencers used to own.",
+   "chip": {
+    "label": "Employee Creator Play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/876025/",
+   "brands": [
+    "Gap",
+    "David's Bridal"
+   ]
+  },
+  {
+   "headline": "Burger King's U.S. Boss Drove a Tahoe Across America Just to Eat With Strangers",
+   "summary": "Tom Curtis road-tripped from Georgia to Arizona sitting down with diners who had no idea who he was, then kept handing out his own phone number for complaints — feedback that directly produced the Whopper Guarantee and ReBuildMyBK.com.",
+   "chip": {
+    "label": "CEO Listening Tour",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/burger-king-boss-tom-curtis-hit-the-road-to-eat-with-customers-heres-what-they-told-him/",
+   "brands": [
+    "Burger King"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Buffett's Dead. His Favorite Trade Was Betting on Brands He Actually Used.",
+   "summary": "Warren Buffett died December 1 at 96; trade press is already revisiting his 1997 Dairy Queen buy ($585M, grown to a $5B business), justified in his own shareholder letter as \"we have put our money where our mouth is\" — Munger and Buffett were both regulars at the counter first.",
+   "chip": {
+    "label": "In Memoriam",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/the-late-warren-buffett-bought-a-slew-of-famous-brandsbut-not-without-trying-them-first/",
+   "brands": [
+    "Dairy Queen"
+   ]
+  },
+  {
+   "headline": "Every $1M in Programmatic Spend Still Loses $569K Before It Reaches a Real Human",
+   "summary": "The ANA's Q3 transparency benchmark found only 43.1% of programmatic dollars qualify as \"TrueAdSpend\" — down from a record 45.1% in Q2 — with CTV's nonmeasurable inventory jumping from 16.9% to 24% in a single quarter.",
+   "chip": {
+    "label": "Media Waste",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
+   "brands": [
+    "ANA"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-11-26",
+    "brand": "Aflac",
+    "what": "reunites with Ben Affleck and his Artists Equity for \"High Stakes,\" casting the real Affleck to \"translate\" the Aflac Duck"
+   },
+   {
+    "date": "2026-11-27",
+    "brand": "30 — (none)",
+    "what": "zero new celebrity-centerpiece bookings for five straight days — the freeze ran clean through Cyber Monday itself"
+   },
+   {
+    "date": "2026-12-01",
+    "brand": "(none)",
+    "what": "freeze extends to a sixth day; the predicted Cyber Monday \"shop-with-me\" host booking never materialized either"
+   },
+   {
+    "date": "2026-12-02",
+    "brand": "(none)",
+    "what": "freeze hits a seventh day; BowFlex's Ryan Reynolds spot, surfacing today, turns out to predate the freeze entirely — a commitment made before Thanksgiving, just quietly airing on CTV ever since"
+   }
+  ],
+  "reading": "A same-day Adweek piece on talent-buying economics (via Mayflower Entertainment's Ryan Schinman) names the actual mechanism behind the freeze: a hit show, viral moment, or award win sends brands chasing the same \"usual suspects,\" which inflates prices across the whole market until deals stop clearing. That's a cost story, not a creative one — and it means the freeze breaks the moment a star's price resets, not when a brand suddenly gets braver. Prediction holds from yesterday: watch for the next celebrity booking to ride inside someone else's IP (a KFC-Dune-style tie-in) rather than stand alone, because shared billing is how a brand gets star wattage without paying the \"usual suspects\" premium."
+ },
+ "substack_prompt": "Write \"The Unmediated Brand\": Burger King's U.S. president personally drove across the country to eat with strangers who had no idea who he was; Gap and David's Bridal both decided their own employees are more credible marketing voices than the influencers they've been paying; and the ANA just confirmed that over half of every programmatic ad dollar never reaches a real viewer anyway. Three brands, one unannounced conclusion: when both market research and paid media get more expensive and less trustworthy, the cheapest and most credible signal left is the person who already touches the product — a customer in a diner booth, an employee behind the counter. Timely because the waste number (ANA) and the workaround (Gap, BK) landed in trade press on the exact same day, which is the kind of coincidence worth naming before it becomes obvious.",
+ "footer": {
+  "time_et": "06:05",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:05 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (4 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (3 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "4 sources (0 used; Brand New: 4 rebrands found, none consumer-facing enough; Marketing Brew: nothing new in window; Ad Age + The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-12-02-edition-120.html"
+}

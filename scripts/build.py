@@ -34,6 +34,21 @@ ANCHOR_EDITION = 124
 MAX_CHIPS_BIG = 4
 MIN_CHIPS_BIG = 2
 
+# Editions imported from the old cloud task. They predate the fetch step, so
+# their URLs cannot be checked against work/items.json, their Big One has no
+# source link, and a few ran short. Nothing else is relaxed for them, and the
+# daily pipeline never takes this path.
+BACKFILL_SOURCE = "backfill-cloud-task"
+
+# The cloud task wrote longer closing lines than the mini does. These caps are
+# sanity bounds, not editorial rules, so they widen rather than truncate a
+# historical edition. Observed maxima in the imported set: 785 and 1251.
+BACKFILL_LIMITS = {"pattern.reading": 1500, "substack_prompt": 2000}
+
+
+def cap(field, default, backfill):
+    return BACKFILL_LIMITS.get(field, default) if backfill else default
+
 
 class BuildError(Exception):
     pass
@@ -170,11 +185,13 @@ def want_brands(obj, where):
     return out
 
 
-def want_url(obj, where, allowed, errors):
-    url = want_str(obj, "url", where, limit=800)
+def want_url(obj, where, allowed, errors, required=True):
+    url = want_str(obj, "url", where, limit=800, required=required)
+    if not url and not required:
+        return ""
     if not url.startswith(("http://", "https://")):
         raise BuildError("%s.url is not an http(s) URL: %r" % (where, url))
-    if normalize_url(url) not in allowed:
+    if allowed is not None and normalize_url(url) not in allowed:
         errors.append("%s.url was never fetched by step 1: %s" % (where, url))
     return url
 
@@ -191,10 +208,20 @@ def want_story(obj, where, allowed, errors):
     }
 
 
-def validate(raw, day, feed, allowed):
-    """Return a clean, normalized edition dict or raise BuildError."""
+def validate(raw, day, feed, allowed, backfill=False):
+    """Return a clean, normalized edition dict or raise BuildError.
+
+    backfill=True is only ever set by scripts/import_backfill.py. It passes
+    allowed=None, which skips the fetched-URL check, and widens the section
+    size bounds. Escaping and every other check are unchanged.
+    """
     if not isinstance(raw, dict):
         raise BuildError("edition JSON must be an object")
+    if backfill and raw.get("source") != BACKFILL_SOURCE:
+        raise BuildError("backfill mode needs source=%r" % BACKFILL_SOURCE)
+    if not backfill and raw.get("source") == BACKFILL_SOURCE:
+        raise BuildError("an edition marked %r cannot go through the daily path"
+                         % BACKFILL_SOURCE)
 
     declared = want_str(raw, "date", "edition", limit=10)
     if declared != day.isoformat():
@@ -218,7 +245,7 @@ def validate(raw, day, feed, allowed):
         "summary": want_str(big_raw, "summary", "big_one", limit=2000),
         "why_it_matters": want_str(big_raw, "why_it_matters", "big_one", limit=1200),
         "take_starter": want_str(big_raw, "take_starter", "big_one", limit=600),
-        "url": want_url(big_raw, "big_one", allowed, errors),
+        "url": want_url(big_raw, "big_one", allowed, errors, required=not backfill),
         "brands": want_brands(big_raw, "big_one"),
     }
 
@@ -232,8 +259,9 @@ def validate(raw, day, feed, allowed):
         return [want_story(r, "%s[%d]" % (key, i), allowed, errors)
                 for i, r in enumerate(rows)]
 
-    fresh = section("fresh", 3, 5)
-    register = section("register", 2, 3)
+    # The old cloud task sometimes ran short on a quiet day.
+    fresh = section("fresh", 1 if backfill else 3, 5)
+    register = section("register", 1 if backfill else 2, 3)
 
     pat_raw = raw.get("pattern")
     if not isinstance(pat_raw, dict):
@@ -258,10 +286,12 @@ def validate(raw, day, feed, allowed):
         "name": want_str(pat_raw, "name", "pattern", limit=120),
         "tracks": want_str(pat_raw, "tracks", "pattern", limit=600),
         "tally": tally,
-        "reading": want_str(pat_raw, "reading", "pattern", limit=600),
+        "reading": want_str(pat_raw, "reading", "pattern",
+                            limit=cap("pattern.reading", 600, backfill)),
     }
 
-    substack = want_str(raw, "substack_prompt", "edition", limit=1200)
+    substack = want_str(raw, "substack_prompt", "edition",
+                        limit=cap("substack_prompt", 1200, backfill))
 
     read_time = raw.get("read_time_min", 0)
     if not isinstance(read_time, int) or isinstance(read_time, bool) or not (1 <= read_time <= 30):
@@ -270,21 +300,57 @@ def validate(raw, day, feed, allowed):
     if errors:
         raise BuildError("story URLs not traceable to step 1:\n  - " + "\n  - ".join(errors))
 
-    # The script owns these, not the editorial step (brief section 6).
-    counts = feed.get("counts", {}) or {}
-    footer = {
-        "time_et": feed.get("time_et") or "",
-        "counts": {
-            "marketingdive": int(counts.get("marketingdive", 0)),
-            "adweek": int(counts.get("adweek", 0)),
-            "page_scans": int(counts.get("page_scans", 0)),
-        },
-        "made_cut": 1 + len(fresh) + len(register),
-    }
+    if backfill:
+        # The old footers were worded freely, so they are carried across as
+        # rows rather than forced into counts that cannot be reconstructed.
+        raw_footer = raw.get("footer") or {}
+        rows_raw = raw_footer.get("rows", [])
+        if not isinstance(rows_raw, list):
+            raise BuildError("footer.rows must be a list")
+        rows = []
+        for i, row in enumerate(rows_raw):
+            where = "footer.rows[%d]" % i
+            if not isinstance(row, dict):
+                raise BuildError("%s must be an object" % where)
+            rows.append({
+                "label": want_str(row, "label", where, required=False, limit=300),
+                "value": want_str(row, "value", where, required=False, limit=600),
+            })
+        footer = {
+            "time_et": want_str(raw_footer, "time_et", "footer",
+                                required=False, limit=10),
+            "rows": rows,
+            "made_cut": 1 + len(fresh) + len(register),
+        }
+    else:
+        # The script owns these, not the editorial step (brief section 6).
+        counts = feed.get("counts", {}) or {}
+        footer = {
+            "time_et": feed.get("time_et") or "",
+            "counts": {
+                "marketingdive": int(counts.get("marketingdive", 0)),
+                "adweek": int(counts.get("adweek", 0)),
+                "page_scans": int(counts.get("page_scans", 0)),
+            },
+            "made_cut": 1 + len(fresh) + len(register),
+        }
 
-    return {
+    # Numbering: the daily pipeline derives it from the date. Backfilled
+    # editions must keep the number the cloud task actually issued, because
+    # 2026-10-11 and 2026-10-12 produced no edition and consumed no number,
+    # which leaves every earlier edition offset from the date formula.
+    if backfill:
+        issued = raw.get("edition")
+        if not isinstance(issued, int) or isinstance(issued, bool) or issued < 1:
+            raise BuildError("backfill edition number must be a positive int, got %r"
+                             % (issued,))
+        number = issued
+    else:
+        number = edition_number(day)
+
+    out = {
         "date": day.isoformat(),
-        "edition": edition_number(day),
+        "edition": number,
         "read_time_min": read_time,
         "big_one": big,
         "fresh": fresh,
@@ -293,6 +359,12 @@ def validate(raw, day, feed, allowed):
         "substack_prompt": substack,
         "footer": footer,
     }
+    if backfill:
+        out["source"] = BACKFILL_SOURCE
+        original = raw.get("original_html")
+        if isinstance(original, str) and original.strip():
+            out["original_html"] = original.strip()
+    return out
 
 
 # --------------------------------------------------------------------------- #
@@ -336,6 +408,32 @@ def hit_html(story):
     )
 
 
+def footer_rows_html(ed):
+    """Daily editions render fixed count rows; backfilled ones their own text."""
+    footer = ed["footer"]
+    if ed.get("source") == BACKFILL_SOURCE:
+        rows = [(r["label"], r["value"]) for r in footer.get("rows", [])]
+        total_at = len(rows) - 2        # the old 'made the cut' line
+    else:
+        counts = footer["counts"]
+        rows = [
+            ("SOURCES SCANNED THIS MORNING", "%s ET" % (footer["time_et"] or "--:--")),
+            ("MARKETING DIVE (RSS)", "%d items" % counts["marketingdive"]),
+            ("ADWEEK (RSS)", "%d items" % counts["adweek"]),
+            ("BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+             str(counts["page_scans"]) if counts["page_scans"] else "—"),
+            ("STORIES THAT MADE THE CUT", str(footer["made_cut"])),
+            ("*** THANK YOU · SEE YOU TOMORROW ***", ""),
+        ]
+        total_at = 4
+    out = []
+    for i, (label, value) in enumerate(rows):
+        cls = "row total" if i == total_at else "row"
+        out.append('    <div class="%s"><span>%s</span><span>%s</span></div>'
+                   % (cls, e(label), e(value)))
+    return "\n".join(out)
+
+
 def nav_html(day, prev_day, next_day, base):
     """base is "" for pages at the repo root, "../" for pages in editions/."""
     def ed_href(d):
@@ -362,10 +460,16 @@ def render_edition(ed, template, prev_day, next_day, base):
             e(short_date(parse_day(row["date"]))), e(row["brand"]), e(row["what"])
         ) for row in ed["pattern"]["tally"]
     )
-    big_src = '<a class="src" style="%s" href="%s" rel="noopener nofollow">%s ↗</a>' % (
-        SRC_INLINE, e(big["url"]), e(source_label(big["url"]))
-    )
-    counts = ed["footer"]["counts"]
+    # Backfilled editions have no Big One URL: the old template carried no
+    # source link there. Render nothing rather than a dead anchor.
+    if big["url"]:
+        big_src = '<a class="src" style="%s" href="%s" rel="noopener nofollow">%s ↗</a>' % (
+            SRC_INLINE, e(big["url"]), e(source_label(big["url"]))
+        )
+    else:
+        big_src = ""
+    archive_label = ('\n      <span style="color:var(--tag-red)">FROM THE ARCHIVE</span>'
+                     if ed.get("source") == BACKFILL_SOURCE else "")
     tokens = {
         "{{DATELINE}}": e(dateline(day)),
         "{{EDITION}}": e(ed["edition"]),
@@ -376,7 +480,7 @@ def render_edition(ed, template, prev_day, next_day, base):
         "{{BIG_SUMMARY}}": e(big["summary"]),
         "{{BIG_WHY}}": e(big["why_it_matters"]),
         "{{BIG_TAKE}}": e(big["take_starter"]),
-        "{{BIG_SRC}}": big_src,
+        "{{BIG_SRC_BLOCK}}": ('    <p style="margin:18px 0 0">%s</p>\n' % big_src) if big_src else "",
         "{{FRESH}}": "\n".join(hit_html(s) for s in ed["fresh"]),
         "{{REGISTER}}": "\n".join(hit_html(s) for s in ed["register"]),
         "{{PATTERN_NAME}}": e(ed["pattern"]["name"]),
@@ -384,11 +488,8 @@ def render_edition(ed, template, prev_day, next_day, base):
         "{{PATTERN_TALLY}}": tally,
         "{{PATTERN_READING}}": e(ed["pattern"]["reading"]),
         "{{SUBSTACK_PROMPT}}": e(ed["substack_prompt"]),
-        "{{TIME_ET}}": e(ed["footer"]["time_et"] or "--:--"),
-        "{{N_MARKETINGDIVE}}": e(counts["marketingdive"]),
-        "{{N_ADWEEK}}": e(counts["adweek"]),
-        "{{N_PAGE_SCANS}}": e(counts["page_scans"]) if counts["page_scans"] else "—",
-        "{{MADE_CUT}}": e(ed["footer"]["made_cut"]),
+        "{{FOOTER_ROWS}}": footer_rows_html(ed),
+        "{{ARCHIVE_LABEL}}": archive_label,
     }
     out = template
     for key, value in tokens.items():
@@ -407,14 +508,16 @@ def render_archive(editions, template):
             '<span class="%s">%s</span>' % ("chip hot" if c["hot"] else "chip", e(c["label"]))
             for c in ed["big_one"]["chips"]
         )
+        archive_tag = ('<span style="color:var(--tag-red)">FROM THE ARCHIVE</span>'
+                       if ed.get("source") == BACKFILL_SOURCE else "")
         rows.append(
             '    <article class="row-ed">\n'
-            '      <div class="meta"><span>%s</span><span>Nº %s</span><span>READ ≈ %s MIN</span><span>%s STORIES</span></div>\n'
+            '      <div class="meta"><span>%s</span><span>Nº %s</span><span>READ ≈ %s MIN</span><span>%s STORIES</span>%s</div>\n'
             '      <h3><a href="editions/%s.html">%s</a></h3>\n'
             '      <div class="chips">%s</div>\n'
             '    </article>' % (
                 e(date_label(day)), e(ed["edition"]), e(ed["read_time_min"]),
-                e(ed["footer"]["made_cut"]), e(ed["date"]),
+                e(ed["footer"]["made_cut"]), archive_tag, e(ed["date"]),
                 e(ed["big_one"]["headline"]), chips,
             )
         )
@@ -482,12 +585,9 @@ def build_index(editions):
         for name, rows in sections:
             for story in rows:
                 chips = story.get("chips") or ([story["chip"]] if story.get("chip") else [])
-                haystack = " ".join([
-                    story["headline"], story["summary"],
-                    " ".join(story["brands"]),
-                    " ".join(c["label"] for c in chips),
-                    name, date_label(day),
-                ]).lower()
+                # No haystack here: archive.html builds it once at load from
+                # the fields below. Shipping it too was 36% of this file, and
+                # it all travels over the reader's cellular connection.
                 stories.append({
                     "date": ed["date"],
                     "date_label": date_label(day),
@@ -498,7 +598,6 @@ def build_index(editions):
                     "brands": story["brands"],
                     "chips": chips,
                     "url": story["url"],
-                    "haystack": haystack,
                 })
     # Derived purely from the stored editions, with no wall-clock timestamp, so
     # rebuilding an unchanged set of editions produces a byte-identical file and

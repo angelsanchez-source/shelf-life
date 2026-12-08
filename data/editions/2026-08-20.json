@@ -1,0 +1,229 @@
+{
+ "date": "2026-08-20",
+ "edition": 18,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Category shift",
+    "hot": true
+   },
+   {
+    "label": "Institutional rebrand",
+    "hot": false
+   },
+   {
+    "label": "Sports marketing",
+    "hot": false
+   }
+  ],
+  "headline": "Texas A&M just ran a national IndyCar campaign — because apparently universities are consumer brands now",
+  "summary": "Texas A&M sponsored IndyCar driver Felix Rosenqvist and launched an integrated national ad campaign timed to the inaugural IndyCar Freedom 250 Grand Prix in Washington, D.C., anchored by a two-minute film starring Grammy-winning alum Lyle Lovett. The university's CMO framed it as chasing \"blue ocean opportunities\" — big, emotionally loaded cultural moments where higher ed simply doesn't show up — to sell the school's engineering and STEM chops to people who'll never set foot on campus for a game.",
+  "why_it_matters": "This lands one day after SAS turned a Liverpool FC kit reveal into a Brooklyn activation for its data-analytics brand. Two categories that never used to buy attention like Nike or Doritos — enterprise software, higher ed — are now running full consumer sponsorship campaigns, alumni-fronted films and all. It's not a coincidence so much as a permission structure: once one \"boring\" category proves the playbook travels, the next one stops asking whether it's allowed to.",
+  "take_starter": "If a university is now buying \"cultural relevance\" the same way a sneaker brand does, what's actually left that separates an institution's marketing from a product's — and should there be anything?",
+  "url": "",
+  "brands": [
+   "Texas A&M",
+   "IndyCar",
+   "SAS",
+   "Liverpool FC"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Chipotle hands its kids' menu to a 16-year-old with 25 million followers",
+   "summary": "Salish Matter gets Chipotle's first-ever creator-custom Kid's Meal — quesadilla, rice, beans, guac, chocolate milk — with local LA menu boards to match, a straight play for Gen Alpha kids who discover food brands via TikTok, not TV.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/chipotle-broadens-gen-alpha-marketing-strategy-with-salish-matter-collab/828178/",
+   "brands": [
+    "Chipotle"
+   ]
+  },
+  {
+   "headline": "Lavazza's 12th US Open still needed a reinvention — so it built a coffee bar inside Court 8",
+   "summary": "The sponsor is pushing its single-serve Tablì system courtside and teaming with Eataly across NYC, with its marketing VP admitting flatly that sponsorship \"longevity can be dangerous if you are not able to really invent something new every year.\"",
+   "chip": {
+    "label": "Sponsorship refresh",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/lavazza-coffee-us-open",
+   "brands": [
+    "Lavazza",
+    "US Open",
+    "Eataly"
+   ]
+  },
+  {
+   "headline": "US Soccer is racing the clock on fans it only has for 90 days",
+   "summary": "After the USMNT's early tournament exit, the federation is replicating its US Soccer House activations and leaning on local clubs to convert international-tournament spectators into year-round domestic fans ahead of the 2027 Women's World Cup.",
+   "chip": {
+    "label": "Fan retention play",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/us-soccer-womens-world-cup",
+   "brands": [
+    "US Soccer"
+   ]
+  },
+  {
+   "headline": "Poppi's founder is turning her own following into her next startup's seed round",
+   "summary": "Having already built one prebiotic-soda exit, the founder is now using her personal platform directly for hiring and business development on her next venture — skipping the brand account entirely in favor of the founder-as-brand.",
+   "chip": {
+    "label": "Founder brand",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/poppi-founder-social-media-recruiting-strategy",
+   "brands": [
+    "Poppi"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Target's profits doubled, and its ad business is doing more of the lifting than its shelves",
+   "summary": "Q2 profit hit $1.87B as Roundel, Target's retail media network, grew 28.6% YoY to $279M and same-day delivery surged more than 25% — the clearest sign yet that retailers are leaning on ad dollars and logistics, not just merchandise, to hit the number.",
+   "chip": {
+    "label": "Retail media",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/targets-profits-double-as-roundel-same-day-delivery-power-a-growth-streak/",
+   "brands": [
+    "Target",
+    "Roundel"
+   ]
+  },
+  {
+   "headline": "Women's sports ad inventory is now so scarce that Amazon has to get creative to fill it",
+   "summary": "Prime Video's WNBA and NWSL rights are pulling 79% YoY growth in ad impressions and 20% higher engagement than traditional sports — demand has outrun supply badly enough that Amazon is improvising new ways to squeeze brands in.",
+   "chip": {
+    "label": "Media demand",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/amazon-gets-creative-amid-growing-womens-sports-demand/",
+   "brands": [
+    "Amazon",
+    "Prime Video",
+    "WNBA",
+    "NWSL"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   }
+  ],
+  "reading": "The tally just crossed into the kids' menu — the most values-sensitive real estate in food marketing — which means creator-fronted casting isn't a stunt category anymore, it's the default casting call, full stop. Watch for the first regulatory or parent-advocacy pushback on a creator-fronted kids' product; that's what turns this tally into a trend piece with teeth."
+ },
+ "substack_prompt": "\"The Institutions That Forgot Their Lane.\" Two days running, a category that's never needed to buy consumer attention has bought it anyway: SAS turned a Liverpool kit drop into a B2B activation, and now Texas A&M is running national IndyCar spots with Lyle Lovett to sell engineering degrees. Use The Symptom Diagnosis structure — treat both as symptoms of the same disease (attention scarcity pushing \"boring\" categories to imitate consumer brands) and name the next unlikely category to catch it. Timely because it's only two data points right now — call it before a third makes it obvious.",
+ "footer": {
+  "time_et": "06:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:15 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 1 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "3 used — Brand New & Marketing Brew scanned; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-20-edition-018.html"
+}

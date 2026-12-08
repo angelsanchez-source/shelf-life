@@ -1,0 +1,356 @@
+{
+ "date": "2026-09-16",
+ "edition": 45,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Anti-celebrity play",
+    "hot": true
+   },
+   {
+    "label": "Fashion Month counter-programming",
+    "hot": false
+   },
+   {
+    "label": "Real-people casting",
+    "hot": false
+   }
+  ],
+  "headline": "JCPenney's fashion month cover stars aren't models — they're teachers from San Marcos, Texas",
+  "summary": "JCPenney unveiled \"The Other September Issue\" this morning, the next chapter of its year-old \"Yes, JCPenney\" platform and its \"Everyone Deserves a Better Deal\" push. Instead of runway models, the campaign shoots real educators from San Marcos, Texas in the retailer's fall lineup — timed to land squarely inside the actual Fashion Month circuit hitting New York, London, Milan and Paris. Catalyst Brands chief customer and marketing officer Marisa Thalberg frames it as the platform's natural next step: a retailer built for \"everyone\" running its own glossy issue against the industry's aspirational one, starring the people who actually shop there.",
+  "why_it_matters": "Today's Pattern Watch tally picks up two more names — Patrick Dempsey fronting a colorectal-cancer campaign, Bill Cowher pitching debt relief — proof the celebrity-centerpiece trade keeps colonizing categories that used to lean on authority, not fame. JCPenney is running the exact inverse play. But it's not a new move either — Dove's \"Real Beauty,\" Aerie's un-retouched models got there first — which raises the real question underneath the good press: has \"cast real people, not stars\" become just as formulaic a casting decision as hiring the celebrity, only cheaper to produce.",
+  "take_starter": "If \"real people instead of a celebrity\" is now its own recognizable playbook, what's the tell that separates a genuine authenticity bet from a brand simply running the anti-celebrity move because everyone else is running the celebrity one — and which category is overdue to try it?",
+  "url": "",
+  "brands": [
+   "JCPenney",
+   "Catalyst Brands"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Bobbie hires the internet's most famous from-scratch mom to admit some things can't be homemade",
+   "summary": "The organic formula brand's satirical spot follows influencer Nara Smith spiraling through parenting forums before landing on the punchline that no formula — or parent — is \"perfect,\" a wink at her own scratch-cooking fame built to destigmatize formula feeding.",
+   "chip": {
+    "label": "Influencer subversion",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/bobbie-enlists-nara-smith-for-a-satirical-take-on-parenting-pressure/",
+   "brands": [
+    "Bobbie"
+   ]
+  },
+  {
+   "headline": "Jersey Mike's post-IPO game plan: Danny DeVito's arm, and 20x the digital spend",
+   "summary": "\"Game Day Mike's Way\" brings back DeVito and Eli Manning for round two of last year's NFL rivalry bit, but the real story is digital marketing spend jumping from under 1% to over 20% of the budget since the chain's July IPO.",
+   "chip": {
+    "label": "Post-IPO pivot",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/jersey-mikes-kicks-off-nfl-campaign-as-digital-marketing-spend-surges/830330/",
+   "brands": [
+    "Jersey Mike's",
+    "NFL"
+   ]
+  },
+  {
+   "headline": "Patrick Dempsey stares down a wall of names to sell a cancer blood test",
+   "summary": "\"The Reckoning\" puts the Grey's Anatomy star in front of a memorial for colorectal cancer victims, pushing Guardant's FDA-approved Shield blood test as 55,000 Americans are projected to die of the disease this year.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/patrick-dempsey-is-the-new-face-of-guardant-healths-the-reckoning-campaign/",
+   "brands": [
+    "Guardant"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Lowe's hands its CMO the keys to Lowes.com too",
+   "summary": "Jen Wilson's promotion to EVP folds digital commerce and Marketplace into a portfolio that already covered retail media, loyalty and personalization — a bet that unified ownership beats siloed channels now that 80% of home-improvement shopping starts online.",
+   "chip": {
+    "label": "CMO scope creep",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/why-lowes-cmo-jen-wilson-added-digital-commerce-to-her-portfolio/830308/",
+   "brands": [
+    "Lowe's"
+   ]
+  },
+  {
+   "headline": "Target ends its 18-month CMO vacancy by poaching Hilton's marketing chief",
+   "summary": "Mark Weinstein, who spent 16 years at Hilton running marketing across its 28 brands, becomes Target's first chief marketing and guest experience officer since early 2025, inheriting Roundel and Target+ alongside brand duties.",
+   "chip": {
+    "label": "CMO scope creep",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/target-hires-ex-hilton-cmo-as-chief-marketing-and-guest-experience-officer/830353/",
+   "brands": [
+    "Target",
+    "Hilton",
+    "Roundel"
+   ]
+  },
+  {
+   "headline": "A debt-relief company hires its first-ever media agency — and an NFL coach to sell the pitch",
+   "summary": "Accredited Debt Relief tapped Omnicom's TCA as AOR after a competitive review and enlisted former Steelers coach Bill Cowher as its spokesman, chasing consumers as U.S. household debt hits a record $18.8 trillion.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/agencies/accredited-debt-relief-appoints-tca-first-ever-media-aor-household-debt-record-high/",
+   "brands": [
+    "Accredited Debt Relief",
+    "Omnicom",
+    "TCA"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in this week's ad roundup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Zoom",
+    "what": "casts Kate McKinnon as a scheming \"evil CEO\" in the sequel to its Bowen Yang-led global brand reset"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Samsung",
+    "what": "recruits Couples Therapy's Dr. Orna Guralnik plus three celebrity duos, including Clay Matthews and Nick Foles, to sell phone-switching as a breakup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "IHOP",
+    "what": "soundtracks its stuffed French toast relaunch with Katseye's \"Pinky Up\" — the same track Hershey's used two weeks earlier"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Guardant Health",
+    "what": "casts Grey's Anatomy's Patrick Dempsey to front \"The Reckoning,\" a colorectal-cancer-screening campaign built around a wall of victims' names"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Accredited Debt Relief",
+    "what": "taps former NFL coach Bill Cowher as its debt-relief pitchman, timed to its first-ever media AOR appointment"
+   }
+  ],
+  "reading": "Two new categories joined the tally overnight — healthcare (Guardant/Dempsey) and consumer debt (Accredited/Cowher) — both trust-deficit categories renting a famous face to do the credibility work their own message can't. Meanwhile today's Big One ran the exact opposite play: JCPenney cast real teachers, no stars, no models. Worth tracking whether the anti-celebrity zag becomes its own copycat cycle the same way the celebrity casting did."
+ },
+ "substack_prompt": "The Anti-Celebrity Play, or Just Another Costume? Today's tally added two trust-deficit categories — cancer screening, debt relief — leaning on famous faces, while JCPenney ran the opposite move: real teachers, no models, no stars, timed square inside Fashion Month. Write about whether \"cast real people, not celebrities\" is now exactly as calculated a decision as hiring the celebrity in the first place, and whether the tell that separates authentic casting from a marketing costume is even legible to an audience anymore. Name the next category — skincare, insurance, wealth management — that's overdue to try the real-person zag now that celebrity fatigue in \"serious\" categories is showing up in the data you've been cataloging. Timely because JCPenney's campaign is hours old and directly counterprograms the celebrity-heavy week sitting right above it.",
+ "footer": {
+  "time_et": "06:18",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:18 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (4 within 36h)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (10 within 36h)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "6 items (Ad Age & The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-16-edition-045.html"
+}

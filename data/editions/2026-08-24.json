@@ -1,0 +1,223 @@
+{
+ "date": "2026-08-24",
+ "edition": 22,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Content-not-ads play",
+    "hot": true
+   },
+   {
+    "label": "Heritage rebuild",
+    "hot": false
+   },
+   {
+    "label": "Post-bankruptcy turnaround",
+    "hot": false
+   }
+  ],
+  "headline": "Ann Taylor spent six months building a Substack audience before it dared launch a real campaign — and it might be the smartest sequencing in retail right now",
+  "summary": "KnitWell-owned Ann Taylor, still rebuilding since parent Ascena's 2020 bankruptcy, just launched \"This Is Ann\" — its first major integrated campaign since 2017. Shot on the Upper West Side and in Central Park by photographer Dan Martensen, it follows a modern working woman moving from blazers to brunch without missing a beat. But the sequencing is the real story: since February, Ann Taylor has been quietly building The Desk, a Substack publication offering career and style advice, before spending a dollar on this campaign. A NYFW pop-up hits SoHo on September 8, and a brand-ambassador program built on \"authentic voices\" of loyalists follows in early 2027.",
+  "why_it_matters": "Heritage retailers rebuilding trust after restructuring can't just buy attention back with a media blitz — the audience has to opt in first. Ann Taylor treated its newsletter as a six-month trust-building phase before greenlighting paid media, which puts it in the same \"own the relationship before you rent the eyeballs\" camp as Gap's content-studio buildout and Nuuly's ad-fatigue microdrama this month. Three different categories, one converging playbook.",
+  "take_starter": "Ann Taylor essentially used a Substack as pre-campaign market research and trust repair. If you ran brand at a P&G-scale portfolio brand, would you delay a relaunch six months to build an owned newsletter audience first — or is that patience only affordable for a brand with nothing left to lose?",
+  "url": "",
+  "brands": [
+   "Ann Taylor",
+   "KnitWell",
+   "Substack",
+   "Gap",
+   "Nuuly"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Jack in the Box turns its 75th birthday into a Labubu knockoff — and dares you not to collect them",
+   "summary": "Glass mascot-shaped Sipper Cups, pins and Jibbis bag charms (modeled on Labubu) roll out as gifts-with-purchase and standalone buys, chasing \"kidult\" nostalgia and Gen Z's little-treat culture.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/jack-in-the-box-collectibles-brand-strategy",
+   "brands": [
+    "Jack in the Box",
+    "Labubu"
+   ]
+  },
+  {
+   "headline": "Gap hires away a Walmart marketing exec to run its content studio — because entertainment is the new distribution channel",
+   "summary": "Justin Breton joins to drive original content for Gap's \"Fashiontainment\" push, six months after the retailer named its first-ever chief entertainment officer — the clearest signal yet that Gap wants to be a media company as much as a clothing one.",
+   "chip": {
+    "label": "Content-not-ads play",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/5-marketer-moves-to-know-this-week-klarna-microsoft-and-gap/",
+   "brands": [
+    "Gap",
+    "Walmart"
+   ]
+  },
+  {
+   "headline": "Neutrogena breaks an eleven-year silence to apologize to Hayden Panettiere — after her death forced the reckoning",
+   "summary": "The brand says ending its decade-long partnership with Panettiere in 2015, after she went public about postpartum depression, \"isn't who we want to be\" — a rare on-record mea culpa for a crisis playbook that usually just goes quiet.",
+   "chip": {
+    "label": "Crisis comms",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/neutrogena-responds-to-hayden-panettiere-backlash-this-isnt-who-we-want-to-be/",
+   "brands": [
+    "Neutrogena"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Four CMO chairs turned over this week — and the churn says more about AI anxiety than any campaign will",
+   "summary": "Klarna's David Sandström exits after nearly a decade, Microsoft's AI CMO Andréa Mallard leaves just six months after arriving from Pinterest, while Vuori and Albertsons both poach seasoned retail marketing chiefs to steady the ship.",
+   "chip": {
+    "label": "Leadership churn",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/5-marketer-moves-to-know-this-week-klarna-microsoft-and-gap/",
+   "brands": [
+    "Klarna",
+    "Microsoft",
+    "Pinterest",
+    "Vuori",
+    "Albertsons"
+   ]
+  },
+  {
+   "headline": "Follower count just got demoted to the least important thing brands look for in a creator — but it still decides who gets paid",
+   "summary": "CreatorIQ's survey of 5,095 creators found brand fit now outranks content performance and reach, even though follower count still drives compensation — a gap more than half of big-following creators say they feel constantly.",
+   "chip": {
+    "label": "Creator economy",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/creator-fit-beats-follower-count-for-brands-heres-what-the-numbers-say/828421/",
+   "brands": [
+    "CreatorIQ"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   }
+  ],
+  "reading": "Fourth straight day with no new celebrity-centerpiece entry — trade press just went quiet over the weekend, the play itself hasn't died. Meanwhile the rival storyline keeps compounding: Gap just hired a second content exec in six months to build its \"Fashiontainment\" studio, right behind Nuuly's dating microdrama and Ann Taylor's newsletter-first turnaround. Three categories, same thesis — own the show instead of renting a famous face for it. One more studio move this week and Thursday's tally flips to that."
+ },
+ "substack_prompt": "\"The Newsletter Is the New Focus Group.\" Ann Taylor ran The Desk quietly for six months before spending a dollar on \"This Is Ann,\" its first big campaign since 2017 — the newsletter wasn't a marketing channel, it was the trust-building phase of the turnaround itself. Use The Brief Reconstruction structure: reconstruct the internal brief that got a KnitWell exec to greenlight a Substack before a campaign, name the tell (a career-and-style newsletter for a brand that hasn't run real ads in years), and argue whether \"earn the list, then buy the media\" is now the responsible sequencing for any turnaround brand — or a luxury only affordable when there's nothing left to lose. Timely because you're one of the few people covering this beat who's actually run the newsletter-first playbook yourself.",
+ "footer": {
+  "time_et": "10:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "10:15 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "1 used — Marketing Brew scanned (Jack in the Box used); Brand New unreachable (500); Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-24-edition-022.html"
+}

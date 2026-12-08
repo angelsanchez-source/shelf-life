@@ -4,3 +4,8 @@ work/
 __pycache__/
 .deploy_key
 .deploy_key.pub
+
+# Import source material for the one-time backfill. The editions themselves
+# live in data/editions/ and the original pages in backfill/original-html/.
+shelf-life-backfill/
+shelf-life-backfill.zip

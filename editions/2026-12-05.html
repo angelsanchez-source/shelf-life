@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shelf Life — Morning Brand Briefing</title>
+<style>
+  :root {
+    --paper: #FBF9F4;
+    --card: #FFFFFF;
+    --ink-strong: #0E0D0A;
+    --ink: #23211C;
+    --ink-soft: #6B675C;
+    --line: #E4E0D4;
+    --tag-red: #C93A2B;
+    --tag-red-ink: #FFFFFF;
+    --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7;
+    --note: #FFF6D8;
+    --note-edge: #E8D89A;
+    --chip-bg: #F1EEE4;
+  }
+
+  html { background: var(--paper); }
+  body {
+    font-family: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    margin: 0;
+    padding: 0 20px 64px;
+  }
+  .sheet { max-width: 680px; margin: 0 auto; }
+
+  header { padding: 40px 0 20px; border-bottom: 3px solid var(--ink); }
+  .demo-band {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--tag-red);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: "Futura", "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    line-height: 1;
+    color: var(--ink-strong);
+  }
+  h1 .accent { color: var(--tag-red); }
+  .tagline { font-size: 15px; color: var(--ink-soft); font-style: italic; margin: 0; }
+  .dateline {
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  .shelf-tag {
+    display: inline-flex; align-items: stretch;
+    margin: 44px 0 16px;
+    border: 1.5px solid var(--ink);
+    background: var(--card);
+  }
+  .shelf-tag .price {
+    background: var(--tag-red); color: var(--tag-red-ink);
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; padding: 6px 10px;
+    letter-spacing: 0.06em;
+  }
+  .shelf-tag .name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    display: flex; align-items: center; padding: 6px 12px;
+    color: var(--ink-strong);
+  }
+  .shelf-tag .barcode {
+    width: 34px; margin: 5px 8px 5px 0;
+    background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px);
+  }
+
+  .big {
+    background: var(--card); border: 1.5px solid var(--ink);
+    padding: 26px 28px 24px;
+    box-shadow: 5px 5px 0 var(--line);
+  }
+  .big h2 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 26px; line-height: 1.15;
+    margin: 10px 0 12px; text-wrap: balance;
+    color: var(--ink-strong);
+  }
+  .big p { margin: 0 0 12px; font-size: 15.5px; }
+  .kicker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--chip-bg); color: var(--ink-soft);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip.hot { background: var(--tag-red); color: var(--tag-red-ink); }
+  .chip.leaf { background: var(--leaf-soft); color: var(--leaf); }
+  .why {
+    border-left: 3px solid var(--tag-red);
+    padding: 2px 0 2px 14px; margin: 16px 0 0;
+    font-size: 14.5px;
+  }
+  .why b { color: var(--tag-red); font-family: "Futura", sans-serif; letter-spacing: 0.08em; font-size: 12px; text-transform: uppercase; }
+
+  .hit { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .hit:last-of-type { border-bottom: none; }
+  .hit h3 { font-size: 16.5px; margin: 0 0 5px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hit p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-soft); }
+  .hit .src {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--leaf); text-decoration: none;
+  }
+  .hit .src:hover, .hit .src:focus-visible { text-decoration: underline; }
+
+  .pattern {
+    background: var(--leaf-soft); border: 1.5px solid var(--leaf);
+    padding: 20px 24px;
+  }
+  .pattern h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 14px;
+    color: var(--leaf); margin: 0 0 8px;
+  }
+  .pattern p { margin: 0 0 10px; font-size: 14.5px; }
+  .tally {
+    font-family: "SF Mono", Menlo, monospace; font-size: 12.5px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .tally li { padding: 3px 0; }
+  .tally .d { color: var(--ink-soft); }
+
+  .note-card {
+    background: var(--note); border: 1px solid var(--note-edge);
+    padding: 20px 24px; transform: rotate(-0.4deg);
+  }
+  .note-card h3 {
+    font-family: "Futura", sans-serif; text-transform: uppercase;
+    letter-spacing: 0.1em; font-size: 13px; margin: 0 0 8px;
+    color: var(--ink-strong);
+  }
+  .note-card p { margin: 0; font-size: 15px; font-style: italic; }
+
+  .structure {
+    margin-top: 14px;
+    background: var(--card); border: 1.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--line);
+    padding: 20px 24px;
+  }
+  .structure-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 4px;
+  }
+  .structure-head h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; margin: 0;
+    color: var(--ink-strong);
+  }
+  .deal-btn {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--tag-red); color: var(--tag-red-ink);
+    border: 1.5px solid var(--ink);
+    padding: 7px 14px; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .deal-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--line); }
+  .deal-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--line); }
+  .deal-btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .structure-name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 21px; margin: 12px 0 2px; color: var(--ink-strong);
+  }
+  .structure-fit { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0 0 12px; }
+  .beats { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
+  .beats li {
+    counter-increment: beat;
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 7px 0; border-top: 1px dashed var(--line);
+    font-size: 14.5px;
+  }
+  .beats li::before {
+    content: counter(beat, decimal-leading-zero);
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; color: var(--tag-red); flex: 0 0 auto;
+  }
+  .beats b { color: var(--ink-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .structure.dealing .deal-body { animation: deal 0.28s ease; }
+    @keyframes deal {
+      from { opacity: 0; transform: translateY(6px) rotate(-0.5deg); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  footer {
+    margin-top: 52px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11.5px; color: var(--ink-soft);
+    border-top: 2px dashed var(--line);
+    padding-top: 18px;
+  }
+  footer .row { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  footer .total { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; color: var(--ink); }
+  a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { .note-card { transform: none; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="demo-band">▸ Compiled from live trade feeds · refreshed every morning</div>
+    <h1>Shelf<span class="accent">/</span>Life</h1>
+    <p class="tagline">Your morning walk down the aisle — brand moves, the day they happen.</p>
+    <div class="dateline">
+      <span>SATURDAY · DEC 5 · 2026</span>
+      <span>EDITION Nº 123</span>
+      <span>READ TIME ≈ 6 MIN</span>
+      <span style="color:var(--tag-red)">FROM THE ARCHIVE</span>
+    </div>
+    <nav class="dateline" style="margin-top:12px" aria-label="Editions"><a href="2026-12-04.html">← DEC 04</a>
+      <a href="../archive.html">Archive</a>
+      <a href="2026-12-06.html">DEC 06 →</a></nav>
+  </header>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№1</span><span class="name">The Big One</span><span class="barcode"></span></div>
+
+  <article class="big">
+    <div class="kicker-row">
+      <span class="chip hot">Category First</span>
+      <span class="chip">Institutional Borrow</span>
+      <span class="chip">Sports Marketing</span>
+    </div>
+    <h2>Ulta Didn&#x27;t Buy a Super Bowl Ad. It Bought the NFL&#x27;s Whole Fan Base.</h2>
+    <p>Ulta Beauty signed a multiyear deal to become the NFL&#x27;s first-ever official beauty retail partner — rights to the shield, all 32 team logos, licensed product lines, fan experiences and retail integrations, plus a debut activation at Super Bowl 61 in Los Angeles. The announcement landed the same day as Ulta&#x27;s Q3 earnings call, where CEO Kecia Steelman framed the tie-up as deepening engagement with football fans, and it builds directly on Ulta&#x27;s halftime-show styling work for SZA and Cardi B&#x27;s Bad Bunny cameo. Instead of renting 30 seconds of broadcast time, Ulta bought standing, year-round access to the league&#x27;s entire footprint — international games included.</p>
+    <div class="why">
+      <b>Why it matters</b> — Ulta joins a run of brands this week — Adobe signing its first-ever F1 deal, four very different retailers cutting collabs with the New York Public Library — all skipping the campaign brief in favor of attaching to an institution&#x27;s built-in trust and audience. It also tracks a real demographic shift: traditionally female-skewed brands are racing into the NFL as its own audience diversifies, and a beauty retailer owning shield rights before a legacy sports-apparel brand gets there says something about who&#x27;s moving fastest.
+    </div>
+    <div class="why" style="border-left-color: var(--leaf); margin-top:10px;">
+      <b style="color:var(--leaf)">Your take starter</b> — Is &quot;official beauty partner of the NFL&quot; a genuine category-first, or just the next league logo any big enough budget can rent?
+    </div>
+  </article>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№2</span><span class="name">Fresh on the Shelf</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>The New York Public Library Is Now a Brand Collab Machine</h3>
+    <p>Uniqlo, Puma, Madewell and Talea Beer Co. have all cut deals with the NYPL this season — library-card sign-up events, a Madewell tote and $100K donation, Puma track pants, even a canned Liberty Beer — chasing the trust a 130-year-old institution hands over for free.</p>
+    <span class="chip hot">Institutional Borrow</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/brands-partering-with-the-new-york-public-library" rel="noopener nofollow">marketingbrew.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Adobe Just Became an F1 Team&#x27;s AI Co-Pilot, Not Just Its Logo</h3>
+    <p>Adobe&#x27;s first-ever Formula 1 sponsorship, with BWT Alpine, swaps a car-decal buy for access to its CX Enterprise suite — turning a B2B software brand into the team&#x27;s fan-experience tech partner instead of just a name on the livery.</p>
+    <span class="chip hot">Institutional Borrow</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/adobes-f1-sports-sponsorship" rel="noopener nofollow">marketingbrew.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>A Hunger Games Prequel Is Selling Luxury Makeup Drops for a Story About Inequality</h3>
+    <p>Lionsgate&#x27;s push for &quot;Sunrise on the Reaping&quot; leans on a Stila makeup collection, a Musée Rodin costume gala during Paris Fashion Week and Capitol-style propaganda billboards — and critics say glamorizing a franchise built on anti-elite rage is the exact spectacle it&#x27;s supposed to satirize.</p>
+    <span class="chip">Tone Risk</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy" rel="noopener nofollow">marketingbrew.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Pentagram Gives a Greek Bank a New Face — Brand New Calls It a &quot;Coin Toss&quot;</h3>
+    <p>Alpha Bank unveiled a new logo and identity by Pentagram, landing in Brand New&#x27;s &quot;Reviewed&quot; column with a verdict title that&#x27;s doing a lot of work — the design crowd is still arguing over whether it lands.</p>
+    <span class="chip">Rebrand</span> &nbsp;<a class="src" href="https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_alpha_bank_by_pentagram.php" rel="noopener nofollow">underconsideration.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№3</span><span class="name">At the Register</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>ChatGPT&#x27;s Ad Business Tripled in Four Months — and OpenAI Still Missed Its Own Forecast</h3>
+    <p>OpenAI&#x27;s ad run rate hit $3B annualized (up from $1B four months ago), fueled by Cyber Monday retail spend and 100,000+ advertisers across 90 countries — but overall revenue sits nearly 20% below OpenAI&#x27;s own Q4 outlook.</p>
+    <span class="chip">Ad Dollar Shift</span> &nbsp;<a class="src" href="https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Ulta&#x27;s Comp Sales Are Up 5.8% — Right Before It Bet Big on the NFL</h3>
+    <p>Ulta&#x27;s Q3 earnings call showed 5.8% comparable-sales growth and a loyalty program that hit 47 million active members, up 3% — the financial backdrop that greenlit the new NFL shield-rights deal.</p>
+    <span class="chip">Earnings</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/" rel="noopener nofollow">marketingdive.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№4</span><span class="name">Pattern Watch</span><span class="barcode"></span></div>
+
+  <div class="pattern">
+    <h3>Running tally: the institutional borrow</h3>
+    <p>Tracking brands skipping their own campaign brief in favor of attaching to a trusted institution&#x27;s built-in audience and credibility — a league, a library, a landmark.</p>
+    <ul class="tally">
+      <li>DEC 03 — NYPL brands · <span class="d">Uniqlo, Puma, Madewell and Talea Beer Co. all strike library collabs for cred and library-card sign-ups</span></li>
+      <li>DEC 03 — Adobe · <span class="d">becomes BWT Alpine F1&#x27;s first-ever AI fan-experience partner instead of just buying a car decal</span></li>
+      <li>DEC 04 — Ulta · <span class="d">becomes the NFL&#x27;s first beauty retail partner, trading a 30-second ad for shield-and-32-team licensing rights</span></li>
+    </ul>
+    <p style="margin-top:10px"><b>Reading:</b> Three different categories — DTC retail, enterprise software, beauty — all skipped the campaign brief this week and bought into somebody else&#x27;s trust instead. Prediction: as production costs climb and attention fragments, expect more brands to treat &quot;official partner of ___&quot; status as the new hero spot, especially with any institution — a league, a museum, a legacy retailer — whose audience a brand can&#x27;t organically reach on its own.</p>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№5</span><span class="name">Write This Down</span><span class="barcode"></span></div>
+
+  <div class="note-card">
+    <h3>Today's Substack prompt</h3>
+    <p>Write &quot;The Institutional Borrow&quot;: this week alone, Ulta bought into the NFL, Adobe bought into F1, and four very different brands bought into the New York Public Library — all choosing to rent an institution&#x27;s trust and built-in audience instead of producing their own campaign. For a brand manager watching production budgets shrink and media costs climb, the real question isn&#x27;t &quot;what&#x27;s our next ad&quot; — it&#x27;s &quot;whose audience can we access by becoming an official partner instead.&quot; Timely because Q1 partnership pitches are already being drafted, and most will copy the dollar amount, not the actual shift in logic — buying access over buying attention.</p>
+  </div>
+
+  <section class="structure" id="structure">
+    <div class="structure-head">
+      <h3>Article structure — a shape for today's prompt</h3>
+      <button class="deal-btn" id="dealBtn" type="button">↻ Deal me another</button>
+    </div>
+    <div class="deal-body" id="dealBody" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>SOURCES SCANNED THIS MORNING</span><span>05:14 ET</span></div>
+    <div class="row"><span>MARKETING DIVE (RSS)</span><span>10 items (1 used)</span></div>
+    <div class="row"><span>ADWEEK (RSS)</span><span>10 items (1 used)</span></div>
+    <div class="row"><span>BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)</span><span>4 sources (4 used; Brand New: 6 rebrands found, 1 used; Marketing Brew: 5 stories found, 3 used; Ad Age + The Drum blocked 403)</span></div>
+    <div class="row total"><span>STORIES THAT MADE THE CUT</span><span>7</span></div>
+    <div class="row"><span>*** THANK YOU · SEE YOU TOMORROW ***</span><span></span></div>
+  </footer>
+</div>
+<script>
+  const STRUCTURES = [
+    {
+      name: "The Trend Triangulation",
+      fit: "Best when you have 3+ examples of the same play — like today.",
+      beats: [
+        ["Name the pattern", "give the trend a sticky label in the first two sentences (“the heritage defense”)."],
+        ["Exhibit A, B, C", "one tight paragraph per campaign — what they did, not everything about them."],
+        ["Why now", "the market condition all three brands are reacting to. This is the actual insight."],
+        ["Who's next", "predict the next brand or category to run the play. Be specific; you can score yourself later."],
+        ["Your verdict", "does the play work, and for whom does it backfire?"]
+      ]
+    },
+    {
+      name: "The Brief Reconstruction",
+      fit: "Best for a single standout campaign you can reverse-engineer.",
+      beats: [
+        ["The work", "describe the campaign in two sentences, like you'd pitch it to a friend."],
+        ["Reconstruct the brief", "write the one-page brief that must have produced this — objective, insight, audience, single-minded proposition."],
+        ["The tell", "one detail in the execution that reveals the strategy (casting, tagline verb, channel choice)."],
+        ["What you'd have pushed back on", "your practitioner's edge — the risk the team accepted."],
+        ["Steal this", "one transferable move a reader could use Monday morning."]
+      ]
+    },
+    {
+      name: "The Contrarian Flip",
+      fit: "Best when trade press is unanimously praising something.",
+      beats: [
+        ["The consensus", "steelman the praise — why everyone loves it."],
+        ["The crack", "the assumption the consensus rests on, stated plainly."],
+        ["The evidence", "one historical campaign where this same play aged badly."],
+        ["The condition", "under what circumstances the critics (you) turn out wrong — intellectual honesty is the moat."],
+        ["The reframe", "what you'd measure in 6 months to settle it."]
+      ]
+    },
+    {
+      name: "The Head-to-Head",
+      fit: "Best when two brands run the same play with different execution.",
+      beats: [
+        ["The matchup", "two campaigns, same strategy, framed as a bout."],
+        ["Round 1: insight", "whose consumer truth is sharper?"],
+        ["Round 2: craft", "whose execution actually delivers the insight?"],
+        ["Round 3: fit", "which brand had the right to run this play — and which is borrowing clothes?"],
+        ["Scorecard", "call a winner and say what the loser should have done instead."]
+      ]
+    },
+    {
+      name: "The Time Capsule",
+      fit: "Best for heritage brands making a move that echoes their past.",
+      beats: [
+        ["The move", "today's campaign in one paragraph."],
+        ["Rewind", "the brand's 2–3 defining positioning eras, fast — a timeline, not a history lesson."],
+        ["Continuity or break", "is the new work a return to form or a reinvention? Take a side."],
+        ["The audience shift", "who they were talking to then vs. now (often: the same people, older)."],
+        ["What it signals", "what this tells you about where the category thinks it's headed."]
+      ]
+    },
+    {
+      name: "The Practitioner's Eye",
+      fit: "Best for flexing insider credibility on any single campaign.",
+      beats: [
+        ["What civilians see", "the campaign as a normal person experiences it."],
+        ["What you see", "3 things only someone who's sat in the brand-team chair would notice."],
+        ["The invisible decision", "the hardest internal call this work implies (budget shift, agency change, killed alternative)."],
+        ["The metric that matters", "what the team is actually being graded on — rarely what the press release says."],
+        ["The lesson", "one principle, stated like you'd tell a junior brand manager."]
+      ]
+    },
+    {
+      name: "The Symptom Diagnosis",
+      fit: "Best when a campaign feels like evidence of something bigger.",
+      beats: [
+        ["The symptom", "the campaign, presented as a data point rather than the story."],
+        ["The disease", "the underlying market pressure producing it (ingredient anxiety, retail media squeeze, AI search)."],
+        ["Second opinions", "two other symptoms of the same disease from different categories."],
+        ["Prognosis", "how this pressure reshapes briefs over the next year."],
+        ["Prescription", "what you'd do if you ran a brand exposed to it."]
+      ]
+    },
+    {
+      name: "The Receipt Check",
+      fit: "Best for revisiting a campaign 3–6 months later — nobody does this.",
+      beats: [
+        ["The promise", "what the brand and its agency claimed at launch (quote the press release)."],
+        ["The receipts", "what actually happened — search interest, shelf presence, follow-up work, silence."],
+        ["Kept or broken", "your honest scoring of promise vs. outcome."],
+        ["Why the gap", "the structural reason launches over-promise (award season, CMO tenure, agency PR)."],
+        ["The watchlist", "today's fresh launch you're filing away to receipt-check next quarter."]
+      ]
+    }
+  ];
+
+  const dealBody = document.getElementById("dealBody");
+  const dealBtn = document.getElementById("dealBtn");
+  const section = document.getElementById("structure");
+  let current = -1;
+
+  function deal() {
+    let next;
+    do { next = Math.floor(Math.random() * STRUCTURES.length); } while (next === current && STRUCTURES.length > 1);
+    current = next;
+    const s = STRUCTURES[current];
+    dealBody.innerHTML =
+      '<p class="structure-name">' + s.name + '</p>' +
+      '<p class="structure-fit">' + s.fit + '</p>' +
+      '<ol class="beats">' +
+      s.beats.map(function (b) { return '<li><span><b>' + b[0] + '</b> — ' + b[1] + '</span></li>'; }).join('') +
+      '</ol>';
+    section.classList.remove("dealing");
+    void section.offsetWidth;
+    section.classList.add("dealing");
+  }
+
+  dealBtn.addEventListener("click", deal);
+  deal();
+</script>
+</body>
+</html>

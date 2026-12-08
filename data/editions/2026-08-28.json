@@ -1,0 +1,278 @@
+{
+ "date": "2026-08-28",
+ "edition": 26,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   {
+    "label": "Earnings tea leaves",
+    "hot": false
+   },
+   {
+    "label": "House of brands",
+    "hot": false
+   }
+  ],
+  "headline": "Gap proved culture beats the balance sheet — just not for its siblings",
+  "summary": "Gap Inc.'s Q2 numbers landed this week showing net sales down 2% to $3.7 billion, with store sales off 3% and ecommerce down 1%. Buried inside that soft topline: the Gap brand itself grew net sales 9% and comps 10%, credited squarely to culture-driven creative — most visibly \"the Hailey Jean,\" a pair of jeans Gap built and named after Hailey Bieber's own favorite vintage pair. Old Navy fell 4%. Athleta fell 12%. One sibling in the house of brands is having a moment; the other two are having a quarter.",
+  "why_it_matters": "This is the celebrity-centerpiece pattern showing its work in actual dollars for the first time all month. Every other entry in our tally has been a vibes call — \"this got attention.\" Gap just handed brand managers a real comp-sales number to point to, and it's not small. But it also complicates the pattern: the win isn't a spot, it's a product minted from a celebrity's personal taste, which is a different (and stickier) bet than casting a famous face in an ad.",
+  "take_starter": "If one culturally-fluent bet can lift a single brand 9% while its house-of-brands siblings sink, should multi-brand marketers be concentrating their best creative swing on one brand instead of spreading \"on-trend\" thinking evenly across the portfolio?",
+  "url": "",
+  "brands": [
+   "Gap",
+   "Old Navy",
+   "Athleta"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Starbucks lets Martha Stewart own the \"basic\" PSL joke instead of fighting it",
+   "summary": "New ads pair Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the Pumpkin Spice Latte's reputation — she just says being basic \"smells like my house in the fall,\" backed by a UGC-driven TV spot from Anomaly and social content from Conscious Minds; the PSL returned to stores Aug. 25 and the social cut had 10M+ Instagram views within two days.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/is-starbucks-pumpkin-spice-latte-basic-martha-stewart-answers-in-new-ad/828848/",
+   "brands": [
+    "Starbucks",
+    "Anomaly",
+    "Conscious Minds"
+   ]
+  },
+  {
+   "headline": "Astral Tequila skips the 30-second spot and buys into a microdrama instead",
+   "summary": "The brand built a \"Practical Magic 2\"-homage microdrama as native social content rather than a traditional ad, betting that a fictional mini-series wrapper gets more attention from feed-scrollers than a straight product spot ever would.",
+   "chip": {
+    "label": "Microdrama play",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/astral-tequila-practical-magic-2-microdrama-brand-intetgration",
+   "brands": [
+    "Astral Tequila"
+   ]
+  },
+  {
+   "headline": "Keith's Cacao rebrands around ceremony, not chocolate bars",
+   "summary": "New logo and packaging system from Kinoto Studio, under the line \"Put Your Ceremony Where Your Mouth Is\" — positioning the brand inside cacao-ceremony ritual culture rather than the confectionery aisle.",
+   "chip": {
+    "label": "New brand identity",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/",
+   "brands": [
+    "Keith's Cacao",
+    "Kinoto Studio"
+   ]
+  },
+  {
+   "headline": "Kellogg's puts Raisin Bran courtside at pro pickleball",
+   "summary": "The 90-year-old cereal brand signs on as a Major League Pickleball team sponsor, chasing the sport's fast-growing, surprisingly upscale fanbase rather than its usual breakfast-table crowd.",
+   "chip": {
+    "label": "Unlikely sponsorship",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/major-league-pickleball-team-sponsorships",
+   "brands": [
+    "Kellogg's",
+    "Raisin Bran",
+    "Major League Pickleball"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Home Depot finally hires someone to run its ad business",
+   "summary": "Christine Foster, formerly of Kroger Precision Marketing, joins Sept. 8 as GM/VP of Orange Apron Media — Home Depot's retail media arm — signaling the home-improvement giant is done treating retail media as an afterthought.",
+   "chip": {
+    "label": "Retail media buildout",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-home-depot-finally-hires-an-ads-leader-and-more-ads-are-coming-to-shopping-malls/",
+   "brands": [
+    "Home Depot",
+    "Orange Apron Media",
+    "Kroger Precision Marketing"
+   ]
+  },
+  {
+   "headline": "Simon Property Group turns America's malls into ad inventory",
+   "summary": "The country's largest mall operator is launching its own advertising business — physical retail borrowing the retail-media playbook Amazon and Walmart wrote first.",
+   "chip": {
+    "label": "New ad inventory",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-home-depot-finally-hires-an-ads-leader-and-more-ads-are-coming-to-shopping-malls/",
+   "brands": [
+    "Simon Property Group",
+    "Amazon",
+    "Walmart"
+   ]
+  },
+  {
+   "headline": "Kohl's merges marketing and digital under one new chief customer officer",
+   "summary": "Arianne Parisi, previously chief digital officer, is elevated to the newly created role and now owns loyalty, personalization and marketing together; CMO Christie Raymond exits in September as the retailer chases a full-lifecycle turnaround.",
+   "chip": {
+    "label": "Org restructuring",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/kohls-names-first-chief-customer-officer-elevates-cx/828922/",
+   "brands": [
+    "Kohl's"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   }
+  ],
+  "reading": "The tally just got its first hard number attached to it — Gap brand comps up 10% on a culture-driven bet while its house-of-brands siblings sank. That changes the argument from \"everyone's doing this\" to \"this is measurably working for at least one brand,\" which is a much harder claim for a skeptical CMO to wave off. Expect the next wave to lean less on a single celebrity spot and more on Gap's model: build a product or franchise around the face, not just a :30."
+ },
+ "substack_prompt": "\"The Hailey Bieber Halo Doesn't Cover the Whole House.\" Use The Receipt Check structure: the promise was that culture-driven, celebrity-fronted creative pays off — so check it against Gap Inc.'s actual Q2 receipts, where Gap brand comps rose 10% behind \"the Hailey Jean\" while sibling brands Old Navy (-4%) and Athleta (-12%) and the parent overall (-2%) went the other way. Second opinion: is this proof that a single-face bet can lift one brand in a house of brands without lifting the portfolio — and what should that tell multi-brand marketers about where to spend their best creative swing? Timely because the earnings call and the campaign story broke in the same week, so you've got real numbers instead of vibes.",
+ "footer": {
+  "time_et": "10:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "10:15 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "9 items — 3 used; Ad Age & The Drum blocked (403); Rampant Club/Kinisla/Train Factory too niche/B2B; Meta settlement and State Farm NFL already adtech/already covered, skipped"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-28-edition-026.html"
+}

@@ -1,0 +1,162 @@
+{
+ "date": "2026-08-08",
+ "edition": 6,
+ "read_time_min": 7,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   {
+    "label": "Post-M&A rebuild",
+    "hot": false
+   },
+   {
+    "label": "Brand platform",
+    "hot": false
+   }
+  ],
+  "headline": "Foot Locker doesn't want new customers — it wants its identity back",
+  "summary": "Foot Locker just launched \"It Always Will Be Foot Locker,\" a hero platform anchored by a two-minute film that splices archival sneaker-culture footage with new work, narrated by Method Man: \"No matter the color, trend, era, moment in culture, emotion or sport, it always was and always will be Foot Locker.\" It runs across broadcast, social, OOH and in-store, made by Someplace — a Santa Monica shop founded by three ex-Wieden+Kennedy alums — and extends into fall with \"Sole Stories,\" a 36-episode documentary series built with Kevin Hart's Hartbeat. The timing isn't random: this is the first major brand swing since Dick's Sporting Goods completed its acquisition, and CMO Brett O'Brien is explicit that it's not an awareness problem to solve, it's a meaning problem — \"it's not forgetting our past at all — it's embracing our past.\"",
+  "why_it_matters": "This is the same instinct we're seeing everywhere this week (see Pattern Watch): a brand under pressure — post-acquisition, post-slump — reaches for its own archive instead of a new claim. It's cheaper than invention and it's harder for a new corporate parent to mess with. Watch for other recently-acquired legacy retailers to run the identical play.",
+  "take_starter": "When a newly-acquired legacy brand's first big swing is \"remember us,\" is that authentic brand-building — or is nostalgia just the cheapest insurance policy against having a real new idea?",
+  "url": "",
+  "brands": [
+   "Foot Locker",
+   "Someplace",
+   "Hartbeat",
+   "Dick's Sporting Goods"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "ESPN hands its NFL hype reel to a Ravens-obsessed comedian",
+   "summary": "Stavros \"Stavvy\" Halkias fronts \"Football's On,\" a season-long push launching Hall of Fame weekend and running through February, built entirely around how much football ESPN actually airs.",
+   "chip": {
+    "label": "Comedian casting",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/espn-and-stavvy-want-you-to-know-footballs-on-in-new-campaign/",
+   "brands": [
+    "ESPN",
+    "NFL"
+   ]
+  },
+  {
+   "headline": "DoorDash builds an aisle out of stuff you don't want to buy in person",
+   "summary": "\"CringeMart\" bundles hemorrhoid cream, condoms and plungers into one discreet checkout, backed by a Tana Mongeau hidden-camera series and billboards clocking real-time condom purchase rates.",
+   "chip": {
+    "label": "Category stunt",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/doordash-cringemart-marketing-strategy",
+   "brands": [
+    "DoorDash"
+   ]
+  },
+  {
+   "headline": "Goldfish digs its old tagline back out of the pantry",
+   "summary": "Adweek's weekly ad roundup calls out Goldfish for reviving an \"iconic\" old line — the latest brand betting familiarity beats novelty this month.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-9-campaigns-that-caught-our-eye-from-heineken-to-goldfish/",
+   "brands": [
+    "Goldfish"
+   ]
+  },
+  {
+   "headline": "Wolff Olins slims Cvent down to a green unicase wordmark",
+   "summary": "The events-tech platform quietly picked up a new mark this week; the full rationale is stuck behind Brand New's paywall, but it's another B2B software brand cleaning house.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_for_cvent_by_wolff_olins.php",
+   "brands": [
+    "Wolff Olins",
+    "Cvent"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "The Trade Desk's growth engine sputters, Wall Street panics anyway",
+   "summary": "3% revenue growth — its slowest since 2020 — sent shares down 25% after-hours; CEO Jeff Green insists it's \"not a reflection\" of the long-term business.",
+   "chip": {
+    "label": "Earnings",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/programmatic/the-trade-desk-ceo-jeff-green-says-sluggish-3-revenue-growth-not-a-reflection-of-the-company/",
+   "brands": [
+    "The Trade Desk"
+   ]
+  },
+  {
+   "headline": "NYT, News Corp and People Inc. fight AI and cut deals with it, simultaneously",
+   "summary": "Q2 earnings show traffic sinking industry-wide on AI search; publishers respond with a \"woo and sue\" strategy — licensing where they can, litigating where they can't.",
+   "chip": {
+    "label": "Earnings",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/woo-sue-arpu-publisher-earnings-reveal-ai-strategies/",
+   "brands": [
+    "The New York Times",
+    "News Corp",
+    "People Inc."
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "New tally: the heritage rewind",
+  "tracks": "Brands raiding their own archive — or the culture's — instead of pitching what's new. Retiring yesterday's \"creator hand-off\" tally after two quiet mornings in a row; this one's louder.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "Foot Locker",
+    "what": "launches \"It Always Will Be Foot Locker,\" an archival-footage platform narrated by Method Man"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Goldfish",
+    "what": "revives an \"iconic\" old tagline, per Adweek's Ads of the Week"
+   }
+  ],
+  "reading": "pairs with the early-2000s heartthrob-casting wave already running across Bubly, Vera Bradley, Panera and Starbucks — three distinct nostalgia vectors (archival footage, revived taglines, Y2K celebrity casting) all live at once. When a newly-acquired legacy brand's first big swing is \"remember us,\" expect copycats digging through their own archives before Q4 budgets lock. Prediction: a legacy CPG brand runs a Y2K needle-drop campaign within two weeks."
+ },
+ "substack_prompt": "\"Four Brands, One Symptom.\" Foot Locker's whole new platform is built on \"we didn't forget you\" — and in the same 24 hours, three unrelated brands (Goldfish, ESPN, DoorDash) each reached for a version of the same comfort-over-novelty lever, just in wildly different forms. Use the Symptom Diagnosis structure: treat each campaign as a data point, not the story, and diagnose the actual disease — AI-search anxiety killing organic discovery, acquisition-era identity crises, or just that nostalgia is cheaper than a real new insight. It's timely because you have four fresh, unrelated examples from the same news cycle to triangulate from before it moves on.",
+ "footer": {
+  "time_et": "07:52",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:52 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "10 items — Ad Age, The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-08-edition-006.html"
+}

@@ -1,0 +1,191 @@
+{
+ "date": "2026-08-11",
+ "edition": 9,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Logo rework",
+    "hot": false
+   },
+   {
+    "label": "CPG repositioning",
+    "hot": false
+   },
+   {
+    "label": "Occasion expansion",
+    "hot": false
+   }
+  ],
+  "headline": "Jif takes a box cutter to its own logo to prove peanut butter isn't just for sandwiches",
+  "summary": "J.M. Smucker just did something legacy CPG brands almost never do: publicly sliced up an 85%-recognized logo. The new \"Every Jif'ing Thing\" platform (PSOne and BBH USA on creative, Zenith on media) breaks the Jif wordmark into action verbs — dip, sip, mix — plastered across a 60-second hero spot set to a remix of \"O Fortuna,\" showing the peanut butter in dips, smoothies, protein bowls and pasta instead of just a sandwich. The insight behind the stunt: despite near-universal logo recognition, Jif shows up in only 4% of total snacking occasions. A household name, walled off by one use case.",
+  "why_it_matters": "Legacy pantry brands are sitting on huge unaided awareness and shrinking relevance as snacking fragments into a hundred micro-occasions. Touching a logo that's supposedly \"forbidden\" to touch — per Jif's own creative lead — is a signal of how far CPG marketers will now go to unstick equity from a single use case. It's not the only occasion-break running this week, either: see Always Discreet below, doing the same move from the opposite direction.",
+  "take_starter": "\"Every Jif'ing Thing\" is betting that deconstructing an iconic mark reads as playful confidence, not equity erosion. Where's the actual line between \"logo as flexible system\" and \"logo you don't touch\" — and did Jif find it or cross it?",
+  "url": "",
+  "brands": [
+   "Jif",
+   "J.M. Smucker",
+   "PSOne",
+   "BBH USA",
+   "Zenith"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "P&G's Always Discreet turns NFL game day into a bladder-leak intervention",
+   "summary": "\"Protect the Moment,\" the brand's biggest push in 12 years, enlists real moms of NFL players to say out loud what 60% of women 45+ live with quietly — football is the most-watched sport among adult-incontinence buyers.",
+   "chip": {
+    "label": "Stigma-break campaign",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/always-discreet-enlists-nfl-moms-to-break-the-silence-on-bladder-leaks/",
+   "brands": [
+    "P&G",
+    "Always Discreet",
+    "NFL"
+   ]
+  },
+  {
+   "headline": "Polaroid's new pitch: touching grass is the flex now",
+   "summary": "Year two of \"Camera for an Analog Life\" trades tech-venue billboards for coastline ones — \"go jump in some water before the data centers drink it all up\" — reframing analog as resistance to AI-saturated feeds, not nostalgia.",
+   "chip": {
+    "label": "Analog backlash",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/inside-polaroids-pro-analog-marketing-strategy",
+   "brands": [
+    "Polaroid"
+   ]
+  },
+  {
+   "headline": "Hinge bets Gen Z will fall for an audiobook",
+   "summary": "The third run of \"No Ordinary Love\" adds a full audiobook of real couples' stories, voiced by writers like Hunter Harris, chasing Gen Z's rejection-anxiety with a slower format than the swipe.",
+   "chip": {
+    "label": "Format innovation",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/hinge-campaign-no-ordinary-love-audiobook-strategy",
+   "brands": [
+    "Hinge"
+   ]
+  },
+  {
+   "headline": "Bazooka drafts two \"Mormon Wives\" into a candy cage match",
+   "summary": "\"The Great Candy Battle: MomTok Edition\" pits Jessi Draper against Mayci Neeley, each fronting a rival Bazooka brand, across Times Square activations and a subway tour riding the show's 11.7M-video TikTok wave.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/bazooka-puts-reality-tv-rivalry-center-stage-in-social-forward-campaign/827369/",
+   "brands": [
+    "Bazooka",
+    "TikTok"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Nielsen's $2B DoubleVerify grab puts \"independent\" measurement to the test",
+   "summary": "Ad-industry experts are already asking who referees ad verification once the referee owns the scoreboard.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/nielsens-2b-doubleverify-deal-puts-ad-measurement-independence-to-the-test/",
+   "brands": [
+    "Nielsen",
+    "DoubleVerify"
+   ]
+  },
+  {
+   "headline": "Netflix just doubled down on its own upfront, again",
+   "summary": "Ad-sales commitments nearly doubled for a second straight year, with sports rights like the FIFA Women's World Cup pulling in demand.",
+   "chip": {
+    "label": "Upfront",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/netflix-nearly-doubles-ad-sales-commitments-again-while-closing-upfront/",
+   "brands": [
+    "Netflix",
+    "FIFA"
+   ]
+  },
+  {
+   "headline": "WPP's turnaround math: still shrinking, just slower",
+   "summary": "The holding co's streamlined strategy narrowed revenue declines and won new business — the clearest sign yet its cost-cutting story is starting to work.",
+   "chip": {
+    "label": "Holding co",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/wpps-streamlined-strategy-secures-new-business-as-revenue-declines-narrow/827443/",
+   "brands": [
+    "WPP"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   }
+  ],
+  "reading": "the format is mutating — from renting one famous face to staging a fight between two. Bazooka's head-to-head structure borrows reality TV's built-in drama instead of just its cast, which is a cheaper and stickier version of the same play. Prediction: expect a beauty or beverage brand to run a similar influencer-vs-influencer \"battle\" within the month."
+ },
+ "substack_prompt": "\"The Occasion Trap.\" Two brands you'd never pair ran the exact same play this week from opposite ends: Jif has 85% logo recognition but shows up in just 4% of snacking occasions, so it literally sliced up its own mark to sell new use cases. Always Discreet has plenty of reach with its core buyer, but the occasion — talking about bladder leaks on game day — has always been walled off by stigma, so it recruited real NFL moms to say it out loud. Use the Head-to-Head structure to put them side by side: which brand is solving the harder problem, teaching new usage or earning permission to be mentioned at all — and which approach holds up better once a competitor copies it?",
+ "footer": {
+  "time_et": "06:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "2 used from Marketing Brew; Brand New checked (4 posts, none brand-relevant); Ad Age, The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-11-edition-009.html"
+}

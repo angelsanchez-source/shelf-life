@@ -1,0 +1,240 @@
+{
+ "date": "2026-08-25",
+ "edition": 23,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Content-not-ads play",
+    "hot": true
+   },
+   {
+    "label": "Seasonal IP grab",
+    "hot": false
+   },
+   {
+    "label": "Franchise build",
+    "hot": false
+   }
+  ],
+  "headline": "Fanta just said its whole strategy out loud — \"Halloween should be to Fanta what Christmas is to Coke\" — and built a cinematic universe to make it stick",
+  "summary": "Coca-Cola-owned Fanta unveiled Fanta's Haunted Universe on August 24: four original characters, an ongoing storyline, and live-plus-digital experiences running through Halloween and beyond — the brand's biggest seasonal swing yet. Global VP of marketing Ibrahim Khan didn't bury the ambition: he wants Halloween permanently annexed as Fanta's holiday, \"a platform that entertains fans for many years to come,\" not a once-a-year promo calendar slot. It's the fourth brand-strategy move this month built the same way — own entertainment IP instead of renting a face for a quarter.",
+  "why_it_matters": "Fanta's move lands three days after Ann Taylor's newsletter-first turnaround and the same week Gap hired its second content exec in six months for its \"Fashiontainment\" studio, right behind Nuuly's dating microdrama play. Four categories — soda, retail, apparel rental, streaming-native fashion — all making the identical bet: a compounding content platform beats a media-buy sugar high. That's a real strategy shift, not a coincidence.",
+  "take_starter": "Khan basically handed you the brief: annex a calendar date the way Coke owns Christmas. If you ran a P&G brand, which underclaimed occasion would you spend three years building owned IP around — and is that patience only affordable for a brand with Coca-Cola's production infrastructure behind it?",
+  "url": "",
+  "brands": [
+   "Fanta",
+   "Coca-Cola",
+   "Ann Taylor",
+   "Gap",
+   "Nuuly"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Pizza Hut renames itself \"Hut\" for football season — and hands Josh Allen the golf cart",
+   "summary": "Through August 31, the chain drops \"pizza\" from its name as wordplay on the quarterback snap count, with Bills QB Josh Allen delivering value boxes on a branded golf cart alongside mascot Hutty.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/pizza-hut-ads-celebrate-quarterbacks-as-chain-drops-pizza-from-name/828530/",
+   "brands": [
+    "Pizza Hut"
+   ]
+  },
+  {
+   "headline": "Eli Lilly turns a Medicare coverage milestone into a tearjerker instead of a drug ad",
+   "summary": "\"A Life Covered,\" from Wieden+Kennedy Portland, traces a lifetime lived with obesity through old photos and keepsakes to tell seniors GLP-1s are now $50/month under Medicare — CMO Lina Polimeni calls it \"a consumer awareness effort,\" not a sales pitch.",
+   "chip": {
+    "label": "Category reframe",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/eli-lily-debuts-advertisement-selling-glp-1s-to-medicare-enrollees/",
+   "brands": [
+    "Eli Lilly",
+    "Wieden+Kennedy"
+   ]
+  },
+  {
+   "headline": "Gummy supplement brands stop selling the format and start selling the ritual",
+   "summary": "With the category racing toward a projected $40 billion, players like Physician's Choice are repositioning gummies \"more like skincare\" — a daily habit — because just being a gummy stopped being a differentiator.",
+   "chip": {
+    "label": "Positioning shift",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/gummy-brands-fight-it-out-for-their-place-on-the-shelf/",
+   "brands": [
+    "Physician's Choice"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Wendy's poaches McDonald's former CMO to fix its \"quality\" story",
+   "summary": "Tariq Hassan, who left McDonald's marketing chair last year, becomes Wendy's chief marketing and customer growth officer, tasked by CEO Bob Wright with getting the turnaround back to profitable growth.",
+   "chip": {
+    "label": "Leadership churn",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/wendys-hires-ex-mcdonalds-cmo-as-chief-marketing-customer-growth-officer/828580/",
+   "brands": [
+    "Wendy's",
+    "McDonald's"
+   ]
+  },
+  {
+   "headline": "Publicis, Travis Kelce and 3 Arts Sports build the agency-in-a-box for college NIL deals",
+   "summary": "New joint venture Tekta promises brands access to tens of thousands of Division I athletes and 50-70% faster time-to-market, aiming to bring order to a fragmented $4.5B NIL market.",
+   "chip": {
+    "label": "NIL infrastructure",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/publicis-tackles-fragmented-nil-market-with-travis-kelce-3-arts-sports/828498/",
+   "brands": [
+    "Publicis",
+    "3 Arts Sports",
+    "Tekta"
+   ]
+  },
+  {
+   "headline": "Microdrama ad spend jumps 132% — and Marc Jacobs and Dr Pepper are already in it",
+   "summary": "App downloads for vertical soap-opera dramas surged 95.5% YoY to 1.45 billion in H1, per a new report — the same format Nuuly used for its dating microdrama play earlier this month.",
+   "chip": {
+    "label": "Ad spend shift",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/microdrama-advertising-surges-as-downloads-soar-report/828416/",
+   "brands": [
+    "Marc Jacobs",
+    "Dr Pepper",
+    "Nuuly"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   }
+  ],
+  "reading": "First new entry since last Thursday — Pizza Hut leans on Josh Allen the same week its rival storyline gets its strongest data point yet: Fanta's Haunted Universe joins Gap's Fashiontainment studio, Ann Taylor's newsletter turnaround and Nuuly's microdrama as brand #4 betting on owned entertainment IP over a famous face. One more studio-style move and the tally flips to that."
+ },
+ "substack_prompt": "\"Halloween Should Be to Fanta What Christmas Is to Coke.\" Fanta's global VP said the strategy out loud when unveiling its Haunted Universe: turn a season into permanently-owned IP, the way Coke owns Christmas. Use The Trend Triangulation structure — name the pattern (call it \"the calendar land-grab\"), stack Fanta against Gap's Fashiontainment studio and Ann Taylor's Substack-first turnaround as three brands trying to own a slice of time instead of a share of voice, and predict which unclaimed occasion (Valentine's? back-to-school?) gets annexed next. Timely because Khan handed you the thesis in one quotable sentence — brands rarely say the strategy this plainly.",
+ "footer": {
+  "time_et": "11:45",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "11:45 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 4 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "0 used — Brand New's Instagram wordmark story paywalled; Marketing Brew's K18 activation too old (Aug 21) & Jack in the Box repeat; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-25-edition-023.html"
+}

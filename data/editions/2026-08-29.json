@@ -1,0 +1,270 @@
+{
+ "date": "2026-08-29",
+ "edition": 27,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Repositioning play",
+    "hot": true
+   },
+   {
+    "label": "Category expansion",
+    "hot": false
+   },
+   {
+    "label": "Data-backed pivot",
+    "hot": false
+   }
+  ],
+  "headline": "Whoop's new CMO decided the wearable wasn't the problem — the audience was",
+  "summary": "DJ van Hameren, who spent 30-plus years at Nike, took over as Whoop's CMO in July and has spent the two months since quietly widening the brand past its hardcore-athlete core: partnerships with cycle-tracking apps, an Aryna Sabalenka tie-in, podcast content on fertility and reproductive health, and national TV spend jumping from $488K in 2025 to $2 million this year. His pitch is \"people's health is every day\" — not just for people who train like it's their job. The early number to back it up: women members are up 111% year-over-year as of August.",
+  "why_it_matters": "This is the standard arc for a performance-tool brand once its early-adopter segment saturates: widen the aperture or stall out. Peloton and Strava have both wrestled with the same fork. What's notable here is the receipts — a hard growth number attached to the pivot within two months of the CMO's arrival, not a rebrand deck promising it'll work eventually.",
+  "take_starter": "If a brand's whole identity was built on being for elite performers, can it credibly reposition as being for everyone without cheapening the \"serious tool for serious people\" cachet that made people want it in the first place — or is category expansion just the polite term for outgrowing your best customers?",
+  "url": "",
+  "brands": [
+   "Whoop",
+   "Nike",
+   "Peloton",
+   "Strava"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Beefeater sends Jamiroquai's Jay Kay back through the \"Virtual Insanity\" set — sober this time",
+   "summary": "A two-minute spot rebuilds the 1990s music video's shifting-floor set for Beefeater 0.0, moving Jay Kay through a gym, pottery studio, restaurant, sauna and nightclub under the line \"Get More with 0.0,\" made with agency Lucky Generals.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/campaign-trail-beefeater-revisits-jamiroquai-video-for-zero-proof-gin/828914/",
+   "brands": [
+    "Beefeater",
+    "Lucky Generals"
+   ]
+  },
+  {
+   "headline": "Old Navy admits its summer campaign flopped, then bets the fall on denim and MrBeast",
+   "summary": "Gap Inc. CEO Richard Dickson says summer marketing \"failed to deliver the anticipated amount of traffic,\" so Old Navy is repositioning as a denim destination, stacking a MrBeast back-to-school partnership onto its already-running Cardi B \"Most Wanted Denim\" push.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/old-navy-is-rewiring-its-marketing-strategy-after-summer-traffic-bust/829053/",
+   "brands": [
+    "Old Navy",
+    "Gap"
+   ]
+  },
+  {
+   "headline": "Fanta builds itself a spooky cinematic universe three months before Halloween",
+   "summary": "The soda brand debuts a horror-movie-style franchise world around its own product rather than a one-off seasonal spot, getting ahead of the Halloween marketing crowd.",
+   "chip": {
+    "label": "New brand universe",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-13-campaigns-that-caught-our-eye-from-fanta-to-heinz/",
+   "brands": [
+    "Fanta"
+   ]
+  },
+  {
+   "headline": "MilkPEP hires \"Morgan & Morgan\" to defend kids from a zombie apocalypse",
+   "summary": "The milk-marketing group borrows the ubiquitous personal-injury law firm's ad tropes and slogans to make a pitch for milk as a kid's best legal defense against the undead.",
+   "chip": {
+    "label": "Ad-parody stunt",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-13-campaigns-that-caught-our-eye-from-fanta-to-heinz/",
+   "brands": [
+    "MilkPEP",
+    "Morgan & Morgan"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Wendy's finally has a CMO again — and he built Old Navy's rival's fry business",
+   "summary": "Tariq Hassan joins as chief marketing and customer growth officer, arriving after stepping down from the top marketing job at McDonald's in January 2025.",
+   "chip": {
+    "label": "Leadership hire",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/8-marketer-moves-to-know-this-week-wendys-skims-kohls-and-more/",
+   "brands": [
+    "Wendy's",
+    "McDonald's"
+   ]
+  },
+  {
+   "headline": "SC Johnson poaches Mattel's former chief brand officer to run Method and Mrs. Meyer's",
+   "summary": "Lisa McKnight, who spent years shaping Barbie's brand turnaround at Mattel, becomes CEO of SC Johnson's lifestyle-brands division — a toy-industry brand builder now steering household cleaning labels.",
+   "chip": {
+    "label": "Cross-category hire",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/8-marketer-moves-to-know-this-week-wendys-skims-kohls-and-more/",
+   "brands": [
+    "SC Johnson",
+    "Mattel",
+    "Method",
+    "Mrs. Meyer's"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   }
+  ],
+  "reading": "The pattern is stacking, not rotating — Old Navy didn't swap Cardi B out for MrBeast, it added him on top, same playbook Estée Lauder and State Farm ran this month with duos and rosters instead of a single face. A single celebrity spot increasingly reads as under-resourced; the new baseline is a portfolio of faces layered onto one campaign. Watch for the next brand to formalize this as a named \"creator bench\" rather than a one-off booking."
+ },
+ "substack_prompt": "\"Whoop Widened. Old Navy Narrowed. Same Week, Opposite Bets.\" Use The Symptom Diagnosis structure: treat Whoop's pivot from elite-athlete tool to everyday-health brand under its new ex-Nike CMO (111% YoY growth in women members) as a symptom of category maturity — once your early-adopter segment saturates, you widen or you stall. Second opinion: Old Navy made the exact opposite move in the same 24 hours, publicly narrowing back to a single hard category anchor (denim) after admitting its broader summer positioning failed to drive traffic. Prognosis: whether widening or narrowing is the right call seems to hinge on how commoditized your core claim already is before you touch it. Timely because both moves broke within a day of each other, handing you a clean two-brand contrast on when to expand a positioning versus when to retreat to it.",
+ "footer": {
+  "time_et": "11:40",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "11:40 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 4 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "9 items — 1 used; Ad Age & The Drum blocked (403); Instagram's Aug 24 rebrand too old; Calendly/Heyder & Shears/Proximal too niche/off-beat; Astral Tequila & pickleball already covered"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-29-edition-027.html"
+}

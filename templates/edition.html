@@ -225,7 +225,7 @@
     <div class="dateline">
       <span>{{DATELINE}}</span>
       <span>EDITION Nº {{EDITION}}</span>
-      <span>READ TIME ≈ {{READ_TIME}} MIN</span>
+      <span>READ TIME ≈ {{READ_TIME}} MIN</span>{{ARCHIVE_LABEL}}
     </div>
     <nav class="dateline" style="margin-top:12px" aria-label="Editions">{{NAV}}</nav>
   </header>
@@ -244,8 +244,7 @@
     <div class="why" style="border-left-color: var(--leaf); margin-top:10px;">
       <b style="color:var(--leaf)">Your take starter</b> — {{BIG_TAKE}}
     </div>
-    <p style="margin:18px 0 0">{{BIG_SRC}}</p>
-  </article>
+{{BIG_SRC_BLOCK}}  </article>
 
   <div class="shelf-tag" aria-hidden="true"><span class="price">№2</span><span class="name">Fresh on the Shelf</span><span class="barcode"></span></div>
 
@@ -282,12 +281,7 @@
   </section>
 
   <footer>
-    <div class="row"><span>SOURCES SCANNED THIS MORNING</span><span>{{TIME_ET}} ET</span></div>
-    <div class="row"><span>MARKETING DIVE (RSS)</span><span>{{N_MARKETINGDIVE}} items</span></div>
-    <div class="row"><span>ADWEEK (RSS)</span><span>{{N_ADWEEK}} items</span></div>
-    <div class="row"><span>BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)</span><span>{{N_PAGE_SCANS}}</span></div>
-    <div class="row total"><span>STORIES THAT MADE THE CUT</span><span>{{MADE_CUT}}</span></div>
-    <div class="row"><span>*** THANK YOU · SEE YOU TOMORROW ***</span><span></span></div>
+{{FOOTER_ROWS}}
   </footer>
 </div>
 <script>

@@ -1,0 +1,357 @@
+{
+ "date": "2026-09-12",
+ "edition": 41,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Luxury crossover",
+    "hot": true
+   },
+   {
+    "label": "Fashion Week stunt",
+    "hot": false
+   },
+   {
+    "label": "Generosity positioning",
+    "hot": false
+   }
+  ],
+  "headline": "Cadbury crashes New York Fashion Week with a Swarovski-studded chocolate purse",
+  "summary": "Cadbury's \"There's Magic in More\" is the brand's biggest U.S. campaign ever, and it's making its case from inside NYFW rather than a grocery aisle. The centerpiece is the Cadbury Clutch — a Swarovski-crystal-studded, insulated handbag built to carry an XL bar for sharing — carried by Nylon editor-in-chief Lauren McCarthy and paired with a fashion partnership with Luar. A Tom Dream-directed hero spot sends viewers into the fictional \"Department of More,\" backed by an episodic comedy series following an intern there, plus a sweepstakes nominating \"generous\" everyday people. It's all funded by parent Hershey's 30% year-over-year marketing spend increase going into 2026-2027.",
+  "why_it_matters": "This is the second mass brand in two days to physically embed itself inside Fashion Week rather than just running an ad near it — Duolingo did it Thursday with a Balenciaga-pronunciation capsule (yesterday's edition). One NYFW cameo is a stunt; two in 48 hours from categories with zero couture pedigree looks like a new playbook for \"borrow luxury's stage, not its price point\" — expect grocery-aisle brands to keep crashing runway season through fall.",
+  "take_starter": "When a chocolate bar and a language app both show up at Fashion Week in the same week, has \"crash the runway\" already curdled into its own cliché — and if so, does Cadbury's generosity angle give it a sturdier reason to be there than Duolingo's pure pun?",
+  "url": "",
+  "brands": [
+   "Cadbury",
+   "Swarovski",
+   "Luar",
+   "Hershey"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Tecate rebrands around a beer can that thinks it's a bullion bar",
+   "summary": "Bulletproof's redesign leans into precious-metals imagery under the tagline \"Ingot We Trust,\" betting a heritage Mexican beer brand can borrow luxury-metal cues without losing its blue-collar drinkers.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_tecate_by_bulletproof.php",
+   "brands": [
+    "Tecate",
+    "Bulletproof"
+   ]
+  },
+  {
+   "headline": "Hotel Willo rebrands as the property that wants you to touch the plants",
+   "summary": "Rethink's identity work for the hospitality brand goes all-in on nature-as-craft, packaged under the tagline \"Make Like a Tree and Weave\" — heritage-adjacent warmth instead of the sterile boutique-hotel look.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_hotel_willo_by_rethink.php",
+   "brands": [
+    "Hotel Willo",
+    "Rethink"
+   ]
+  },
+  {
+   "headline": "Cheez-It builds a whole ad campaign around not hiring a celebrity",
+   "summary": "\"Couch Committee\" seats a coach, a bolo-tie donor and a vintage-gear ex-player on a cheddar-leather couch to litigate college-football hot takes — deliberately skipping the athlete cameo every rival snack brand is running this season.",
+   "chip": {
+    "label": "Anti-celebrity play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/campaign-trail-cheez-it-convenes-couch-committee-for-college-football/830011/",
+   "brands": [
+    "Cheez-It"
+   ]
+  },
+  {
+   "headline": "818 Tequila crashes real weddings so influencer marketing doesn't feel like marketing",
+   "summary": "The Kendall Jenner-founded brand is extending its influencer playbook off the feed and into fans' actual bachelorette parties and receptions with giveaways and on-site activations.",
+   "chip": {
+    "label": "IRL extension",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/818-tequila-wedding-bachelorette-giveaway-strategy",
+   "brands": [
+    "818 Tequila"
+   ]
+  },
+  {
+   "headline": "Poppi and Lucky Charms are still buying their way into sorority rush, five years running",
+   "summary": "What started as a scrappy campus tactic has hardened into a durable media channel — Marketing Brew clocks sustained ROI as more categories follow soda and cereal onto the rush circuit.",
+   "chip": {
+    "label": "Category jump",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/sorority-rush-brand-sponsorships-poppi-lucky-charms-strategy",
+   "brands": [
+    "Poppi",
+    "Lucky Charms"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Old Navy's MrBeast bet actually shows its receipts: 100M views, 22% traffic bump",
+   "summary": "The back-to-school partnership pulled 100M+ global views and 1.4B YouTube impressions, plus a 22% jump in kids'-assortment site traffic — enough that Gap Inc.'s Damon Berger is calling creators \"a centerpiece\" of Old Navy's go-to-market strategy heading into holiday.",
+   "chip": {
+    "label": "Creator economy ROI",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/old-navys-mrbeast-deal-boosts-engagement-amid-bigger-bet-on-creators/830100/",
+   "brands": [
+    "Old Navy",
+    "Gap",
+    "YouTube"
+   ]
+  },
+  {
+   "headline": "Hilton's CMO exits after building the brand's Paris Hilton era",
+   "summary": "Mark Weinstein steps down after 16 years, having spearheaded the \"For the Stay\" platform that put Paris Hilton front and center of the brand's marketing — a reminder that even the campaigns that stick outlast the executives who greenlit them.",
+   "chip": {
+    "label": "Leadership shakeup",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/7-marketer-moves-to-know-about-this-week-hilton-accenture-boston-beer-co-and-more/",
+   "brands": [
+    "Hilton"
+   ]
+  },
+  {
+   "headline": "Forecast: AI buying platforms will run over a quarter of U.S. ad spend by 2030",
+   "summary": "Madison & Wall projects AI-driven media buying will manage 27% of U.S. ad spend within four years, inside a global ad market cresting $1.3 trillion this year — the plumbing brand teams don't see but will feel in every media plan.",
+   "chip": {
+    "label": "Ad-tech shift",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/ai-buying-platforms-will-manage-27-of-us-ad-spend-by-2030-report/",
+   "brands": [
+    "Madison & Wall"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in this week's ad roundup"
+   }
+  ],
+  "reading": "First morning since early August with zero fresh entries — today's crop is two heritage rebrands, an influencer IRL stunt, a sorority sponsorship and, pointedly, Cheez-It's Couch Committee going out of its way to avoid a celebrity face. Read it as a breather, not a break: 36 campaigns in five weeks is still an absurd pace, and NFL Week 3 this weekend is exactly the kind of moment that reloads the tally fast."
+ },
+ "substack_prompt": "Call the Trend Early: Duolingo brought a Balenciaga-pronunciation capsule to New York Fashion Week on Thursday; Cadbury showed up Friday with a Swarovski-studded chocolate clutch. Two mass brands, zero couture pedigree, same runway week — argue whether \"crash Fashion Week\" is about to become the next borrowed-credibility move every CPG marketing team pitches internally this fall, the way \"hire a celebrity\" already has. Timely because you're catching it at exactly two data points, early enough to make a real prediction instead of a retrospective observation.",
+ "footer": {
+  "time_et": "06:20",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:20 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "7 items (Ad Age & The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "9"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 9
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-12-edition-041.html"
+}

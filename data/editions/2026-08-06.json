@@ -1,0 +1,167 @@
+{
+ "date": "2026-08-06",
+ "edition": 4,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Creator economy",
+    "hot": true
+   },
+   {
+    "label": "Fandom marketing",
+    "hot": false
+   },
+   {
+    "label": "IP licensing",
+    "hot": false
+   }
+  ],
+  "headline": "Disney just handed TikTok the keys to the Marvel vault",
+  "summary": "Disney and TikTok launched the Disney Creator Ambassador Program, letting creators build fan content from hundreds of Disney, Marvel, Star Wars, Pixar and FX titles — publishing simultaneously to TikTok and Verts, the vertical-video feed inside the Disney+ app. Top-performing creators get boosted visibility, exclusive event access and career development perks. It's a U.S. pilot for now, with global expansion already on the roadmap.",
+  "why_it_matters": "Forrester VP Mike Proulx called it \"a do-over\" of Disney's failed Sora AI initiative — this time the studio isn't trying to out-build the platform, it's plugging straight into the biggest fandom engine that exists. It also lands the same morning Adweek is writing that \"creators are quietly becoming media conglomerates\" and Unilever is routing its World Cup budget through 50,000+ creators (see Pattern Watch). The brief used to be \"sponsor a creator.\" Increasingly, it's \"become one.\"",
+  "take_starter": "If the IP vault is open for remix, what's actually left for Disney's in-house marketing team to control — the story, or just the release calendar?",
+  "url": "",
+  "brands": [
+   "Disney",
+   "TikTok",
+   "Marvel"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "AB InBev toasts beer's comeback — and quietly writes Bud Light out of the script",
+   "summary": "New global campaign \"Cheers to Beer,\" from Wieden+Kennedy, has Budweiser, Corona, Michelob and Stella Artois raising a glass together; Bud Light, still rebuilding, doesn't get a cameo.",
+   "chip": {
+    "label": "Portfolio pruning",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ab-inbev-toasts-beers-enduring-relevance-as-sales-regain-fizz/",
+   "brands": [
+    "AB InBev",
+    "Bud Light",
+    "Budweiser",
+    "Corona",
+    "Michelob",
+    "Stella Artois",
+    "Wieden+Kennedy"
+   ]
+  },
+  {
+   "headline": "The exec called it \"the dumbest thing\" he'd ever heard — six years later it's still working",
+   "summary": "Applebee's reward-meal tie-in with Survivor, dismissed by CEO John Peyton at first pitch, has produced viral contestant meltdowns and 6M+ paid media impressions this year alone.",
+   "chip": {
+    "label": "Reality TV tie-in",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/john-peyton-applebees-survivor",
+   "brands": [
+    "Applebee's",
+    "Survivor"
+   ]
+  },
+  {
+   "headline": "Coke, Adidas, Unilever, AB InBev and Home Depot all ran the World Cup — differently",
+   "summary": "Coke went zip-code-level \"de-averaging at scale,\" Home Depot debuted a first-time Beckham-fronted sponsorship, and Unilever alone routed its 35-brand push through 50,000+ creators.",
+   "chip": {
+    "label": "Sponsorship playbook",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/how-5-brands-won-world-cup-gold-through-marketing-investments/826954/",
+   "brands": [
+    "Coca-Cola",
+    "Adidas",
+    "Unilever",
+    "AB InBev",
+    "Home Depot"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "WPP says its turnaround is \"on track\" — while revenue drops another 5.6%",
+   "summary": "H1 2026 revenue fell to $6.39B, but CEO Cindy Rose points to landmark new-business wins (Estée Lauder, Airbnb, Wendy's, Heineken) and a #1 net-new-business ranking as proof Elevate28 is working, even as headcount drops 8.4%.",
+   "chip": {
+    "label": "Agency turnaround",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/wpp-is-on-track-with-turnaround-plan-as-revenue-drops-56-in-first-half-of-2026/",
+   "brands": [
+    "WPP",
+    "Estée Lauder",
+    "Airbnb",
+    "Wendy's",
+    "Heineken"
+   ]
+  },
+  {
+   "headline": "Super Bowl ad inventory is already gone — a month earlier than last year",
+   "summary": "Disney/ESPN closed out its Super Bowl ad inventory ahead of NBCUniversal's pace from last September, a sign marketers are locking in big-game budgets earlier than ever.",
+   "chip": {
+    "label": "Media buying",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/super-bowl-ads-disney-espn",
+   "brands": [
+    "Disney",
+    "ESPN",
+    "NBCUniversal"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "New tally: the creator hand-off",
+  "tracks": "Yesterday's nostalgia index goes on pause — two mornings running with zero new entries. Today's sharper story: brands moving past sponsoring creators to handing them the actual media plan — IP, activation dollars, reach.",
+  "tally": [
+   {
+    "date": "2026-08-06",
+    "brand": "Disney",
+    "what": "TikTok Creator Ambassador Program opens the Marvel/Star Wars/Pixar vault to fan creators"
+   },
+   {
+    "date": "2026-08-06",
+    "brand": "Unilever",
+    "what": "50,000+ creators activated across 35 brands, 120+ markets, for its World Cup push"
+   },
+   {
+    "date": "2026-08-06",
+    "brand": "Adweek (trade press)",
+    "what": "names it outright — \"Creators Are Quietly Becoming Media Conglomerates\""
+   }
+  ],
+  "reading": "three independent signals in one morning — a platform deal, a brand-scale activation, and trade press giving the trend a headline — is enough to open a new tally. Prediction: expect at least one more legacy brand to announce a platform-level creator program, not just a sponsorship, before Labor Day."
+ },
+ "substack_prompt": "\"The Brief Used to Say 'Sponsor a Creator.' Today It Says 'Become One.'\" Use the Symptom Diagnosis structure: treat Disney's TikTok deal as the symptom, Unilever's 50K-creator World Cup activation as a second opinion, and diagnose the disease — media fragmentation making brand-owned platforms worth less than direct creator relationships. It's timely because you got three independent data points in a single morning, not one company's earnings-call spin.",
+ "footer": {
+  "time_et": "06:20",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:20 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "9 items — Ad Age, The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-06-edition-004.html"
+}

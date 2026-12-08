@@ -1,0 +1,542 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelf Life — Morning Brand Briefing</title>
+<style>
+  :root {
+    --paper: #FBF9F4;
+    --card: #FFFFFF;
+    --ink-strong: #0E0D0A;
+    --ink: #23211C;
+    --ink-soft: #6B675C;
+    --line: #E4E0D4;
+    --tag-red: #C93A2B;
+    --tag-red-ink: #FFFFFF;
+    --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7;
+    --note: #FFF6D8;
+    --note-edge: #E8D89A;
+    --chip-bg: #F1EEE4;
+  }
+
+  html { background: var(--paper); }
+  body {
+    font-family: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    margin: 0;
+    padding: 0 20px 64px;
+  }
+  .sheet { max-width: 680px; margin: 0 auto; }
+
+  header { padding: 40px 0 20px; border-bottom: 3px solid var(--ink); }
+  .demo-band {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--tag-red);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: "Futura", "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    line-height: 1;
+    color: var(--ink-strong);
+  }
+  h1 .accent { color: var(--tag-red); }
+  .tagline { font-size: 15px; color: var(--ink-soft); font-style: italic; margin: 0; }
+  .dateline {
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  .shelf-tag {
+    display: inline-flex; align-items: stretch;
+    margin: 44px 0 16px;
+    border: 1.5px solid var(--ink);
+    background: var(--card);
+  }
+  .shelf-tag .price {
+    background: var(--tag-red); color: var(--tag-red-ink);
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; padding: 6px 10px;
+    letter-spacing: 0.06em;
+  }
+  .shelf-tag .name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    display: flex; align-items: center; padding: 6px 12px;
+    color: var(--ink-strong);
+  }
+  .shelf-tag .barcode {
+    width: 34px; margin: 5px 8px 5px 0;
+    background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px);
+  }
+
+  .big {
+    background: var(--card); border: 1.5px solid var(--ink);
+    padding: 26px 28px 24px;
+    box-shadow: 5px 5px 0 var(--line);
+  }
+  .big h2 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 26px; line-height: 1.15;
+    margin: 10px 0 12px; text-wrap: balance;
+    color: var(--ink-strong);
+  }
+  .big p { margin: 0 0 12px; font-size: 15.5px; }
+  .kicker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--chip-bg); color: var(--ink-soft);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip.hot { background: var(--tag-red); color: var(--tag-red-ink); }
+  .chip.leaf { background: var(--leaf-soft); color: var(--leaf); }
+  .why {
+    border-left: 3px solid var(--tag-red);
+    padding: 2px 0 2px 14px; margin: 16px 0 0;
+    font-size: 14.5px;
+  }
+  .why b { color: var(--tag-red); font-family: "Futura", sans-serif; letter-spacing: 0.08em; font-size: 12px; text-transform: uppercase; }
+
+  .hit { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .hit:last-of-type { border-bottom: none; }
+  .hit h3 { font-size: 16.5px; margin: 0 0 5px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hit p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-soft); }
+  .hit .src {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--leaf); text-decoration: none;
+  }
+  .hit .src:hover, .hit .src:focus-visible { text-decoration: underline; }
+
+  .pattern {
+    background: var(--leaf-soft); border: 1.5px solid var(--leaf);
+    padding: 20px 24px;
+  }
+  .pattern h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 14px;
+    color: var(--leaf); margin: 0 0 8px;
+  }
+  .pattern p { margin: 0 0 10px; font-size: 14.5px; }
+  .tally {
+    font-family: "SF Mono", Menlo, monospace; font-size: 12.5px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .tally li { padding: 3px 0; }
+  .tally .d { color: var(--ink-soft); }
+
+  .note-card {
+    background: var(--note); border: 1px solid var(--note-edge);
+    padding: 20px 24px; transform: rotate(-0.4deg);
+  }
+  .note-card h3 {
+    font-family: "Futura", sans-serif; text-transform: uppercase;
+    letter-spacing: 0.1em; font-size: 13px; margin: 0 0 8px;
+    color: var(--ink-strong);
+  }
+  .note-card p { margin: 0; font-size: 15px; font-style: italic; }
+
+  .structure {
+    margin-top: 14px;
+    background: var(--card); border: 1.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--line);
+    padding: 20px 24px;
+  }
+  .structure-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 4px;
+  }
+  .structure-head h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; margin: 0;
+    color: var(--ink-strong);
+  }
+  .deal-btn {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--tag-red); color: var(--tag-red-ink);
+    border: 1.5px solid var(--ink);
+    padding: 7px 14px; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .deal-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--line); }
+  .deal-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--line); }
+  .deal-btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .structure-name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 21px; margin: 12px 0 2px; color: var(--ink-strong);
+  }
+  .structure-fit { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0 0 12px; }
+  .beats { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
+  .beats li {
+    counter-increment: beat;
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 7px 0; border-top: 1px dashed var(--line);
+    font-size: 14.5px;
+  }
+  .beats li::before {
+    content: counter(beat, decimal-leading-zero);
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; color: var(--tag-red); flex: 0 0 auto;
+  }
+  .beats b { color: var(--ink-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .structure.dealing .deal-body { animation: deal 0.28s ease; }
+    @keyframes deal {
+      from { opacity: 0; transform: translateY(6px) rotate(-0.5deg); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  footer {
+    margin-top: 52px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11.5px; color: var(--ink-soft);
+    border-top: 2px dashed var(--line);
+    padding-top: 18px;
+  }
+  footer .row { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  footer .total { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; color: var(--ink); }
+  a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { .note-card { transform: none; } }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+  <header>
+    <div class="demo-band">▸ Compiled from live trade feeds · refreshed every morning</div>
+    <h1>Shelf<span class="accent">/</span>Life</h1>
+    <p class="tagline">Your morning walk down the aisle — brand moves, the day they happen.</p>
+    <div class="dateline">
+      <span>WED · NOV 18 · 2026</span>
+      <span>EDITION Nº 106</span>
+      <span>READ TIME ≈ 5 MIN</span>
+    </div>
+  </header>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№1</span><span class="name">The Big One</span><span class="barcode"></span></div>
+
+  <article class="big">
+    <div class="kicker-row">
+      <span class="chip hot">Branded Entertainment</span>
+      <span class="chip">Insight-Led Platform</span>
+      <span class="chip">Insurance Category</span>
+    </div>
+    <h2>Geico Builds Its Brand Character in the Back Seat of a Middle-School Carpool</h2>
+    <p>Geico just dropped "Miles that Matter by Geico," the second installment of a docuseries platform it's quietly building with Dazn's branded-content studio Team Whistle. Eight episodes follow former NFL players Greg Olsen, Luke Kuechly and Jonathan Stewart coaching a Charlotte middle-school football team chasing a second undefeated season, streaming across Dazn, Team Whistle and Youth Inc. There's no highlight reel here — the camera lingers on practices, film sessions and the car rides in between, built on VP Kate Jalkut's organizing insight that "the car has become a second dinner table" for families with kids in sports. Geico's own branding stays almost invisible by design, earned through existing team sponsorships rather than a logo slapped on the jersey.</p>
+    <div class="why">
+      <b>Why it matters</b> — Insurance is one of the flattest, most commoditized categories in advertising, and Geico is explicitly chasing "brand consideration" through relationship storytelling instead of mascot gags or rate-comparison math. It also reads as a quiet rebuttal to this fall's celebrity-centerpiece boom (see Pattern Watch, now pushing 90 entries): proof a brand can manufacture emotional ROI from an owned content platform instead of renting a marquee face for one spot. Team Whistle's own house rule — content that gets "very overly branded" loses the audience — is the tension every brand chasing "content, not ads" will have to manage into 2027.
+    </div>
+    <div class="why" style="border-left-color: var(--leaf); margin-top:10px;">
+      <b style="color:var(--leaf)">Your take starter</b> — If an insight as small as "the car is the second dinner table" can carry eight episodes with almost no visible Geico branding, does that prove insight-led branded content beats a celebrity booking on ROI — or does it just work because insurance has nothing else interesting to sell?
+    </div>
+  </article>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№2</span><span class="name">Fresh on the Shelf</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Burger King Lets Customers Vote on Which Restaurants Get Gutted</h3>
+    <p>"Rebuild My BK" crowdsources remodel priorities through a microsite and loyalty bonus points, with President Tom Curtis literally on camera doing construction work as part of the chain's turnaround push.</p>
+    <span class="chip">Listening Campaign</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/burger-kings-push-for-consumer-feedback-takes-aim-at-its-own-restaurants/874704/">marketingdive.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Snapdragon Hitches Its Brand to F1's Newest, Youngest Champion</h3>
+    <p>Qualcomm's consumer brand built an anthem film around 20-year-old world champion Kimi Antonelli timed to the Las Vegas Grand Prix, with CMO Don McGuire explicitly rejecting trackside-logo "advertising value equivalency" for harder ROI measurement.</p>
+    <span class="chip hot">Celebrity Centerpiece</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/why-qualcomm-teamed-with-f1s-new-star-in-race-for-sports-marketing-roi/874895/">marketingdive.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Crystal Ski Gets a Fresh Carve From Landor</h3>
+    <p>The ski-travel brand's new wordmark and snowflake-inflected mark chase a sharper, more premium look, Landor's latest hospitality-sector identity makeover.</p>
+    <span class="chip">Rebrand</span> &nbsp;<a class="src" href="https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_crystal_ski_by_landor.php">underconsideration.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№3</span><span class="name">At the Register</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Disney's Q4 Beat Runs on Sports and Spider-Man, Not Streaming Hype</h3>
+    <p>Revenue and EPS both grew 16% on surging Monday Night Football viewership and a Marvel-fueled Disney+ record month, even as the company guides toward two more years of layoffs chasing $3B in savings by fiscal 2029.</p>
+    <span class="chip">Earnings</span> &nbsp;<a class="src" href="https://www.adweek.com/convergent-tv/disney-posts-blowout-q4-boosted-by-sports-and-marvel-comics-universe/">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>The Trade Desk Posts Its First Revenue Decline Since 2020, Loses Three Execs</h3>
+    <p>Three senior leaders exit within days of the DSP's first down quarter since the pandemic, following a 15% workforce cut and $44M in restructuring charges as co-founder Dave Pickles steps back into running the tech.</p>
+    <span class="chip">Adtech Shakeup</span> &nbsp;<a class="src" href="https://www.adweek.com/programmatic/the-trade-desk-facing-first-revenue-decline-since-2020-loses-three-senior-executives/">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Kroger Hands Its Ad Business to a Retail-Media Lifer</h3>
+    <p>Melanie Zimmermann, formerly of Macy's Media Network and Criteo, takes over Kroger Precision Marketing just as the retailer's ad arm posts its strongest profit growth since 2021.</p>
+    <span class="chip">Retail Media</span> &nbsp;<a class="src" href="https://www.adweek.com/commerce/kroger-names-melanie-zimmermann-to-lead-advertising-business/">adweek.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№4</span><span class="name">Pattern Watch</span><span class="barcode"></span></div>
+
+  <div class="pattern">
+    <h3>Running tally: the celebrity centerpiece</h3>
+    <p>Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.</p>
+    <ul class="tally">
+      <li>AUG 07 — DoorDash · <span class="d">casts creator Tana Mongeau as the face of its CringeMart hidden-camera series</span></li>
+      <li>AUG 07 — ESPN · <span class="d">hands its NFL season kickoff campaign to comedian Stavvy Halkias</span></li>
+      <li>AUG 07 — Kalshi · <span class="d">casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad</span></li>
+      <li>AUG 07 — Old Navy · <span class="d">fronts its fall denim push with Cardi B</span></li>
+      <li>AUG 10 — Bazooka · <span class="d">pits "Mormon Wives" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands</span></li>
+      <li>AUG 11 — CeraVe · <span class="d">pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera</span></li>
+      <li>AUG 11 — Hasbro · <span class="d">sends Mummy Pig back onto Kylie Kelce's podcast for a second run</span></li>
+      <li>AUG 12 — DNA Vibe · <span class="d">lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines</span></li>
+      <li>AUG 13 — Foot Locker · <span class="d">fronts its newest spot with Method Man</span></li>
+      <li>AUG 13 — J.P. Morgan Wealth Management · <span class="d">casts NFL quarterback Jayden Daniels to sell financial advice</span></li>
+      <li>AUG 13 — Google Pixel · <span class="d">taps Stephen Curry for its latest push</span></li>
+      <li>AUG 14 — Marc Jacobs · <span class="d">casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script</span></li>
+      <li>AUG 14 — Shinola · <span class="d">hands actor Nicholas Braun the director's chair as well as the lead role in "Set the Pace"</span></li>
+      <li>AUG 18 — Liquid Death x Garage Beer · <span class="d">recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt</span></li>
+      <li>AUG 19 — Chipotle · <span class="d">taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha</span></li>
+      <li>AUG 20 — IM8 · <span class="d">signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table</span></li>
+      <li>AUG 25 — Pizza Hut · <span class="d">renames itself "Hut" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart</span></li>
+      <li>AUG 26 — Stella Artois · <span class="d">casts Theo James and David Beckham in a Netflix "Gentlemen" tie-in, the debut campaign of AB InBev's new content partnership</span></li>
+      <li>AUG 26 — Estée Lauder · <span class="d">pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its "Guilty as Skin" group-chat content series</span></li>
+      <li>AUG 26 — State Farm · <span class="d">piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots</span></li>
+      <li>AUG 27 — Gap · <span class="d">mints "the Hailey Jean" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc.</span></li>
+      <li>AUG 27 — Starbucks · <span class="d">pairs Martha Stewart with "Off Campus" actor Belmont Cameli in a recurring bit defending the PSL's "basic" reputation</span></li>
+      <li>AUG 28 — Old Navy · <span class="d">stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark</span></li>
+      <li>AUG 28 — Dr Pepper Fansville · <span class="d">writes real LSU coach Lane Kiffin into a scripted "illegal lane change" skit for its ninth-season college-football franchise</span></li>
+      <li>AUG 28 — Beefeater · <span class="d">recruits Jamiroquai frontman Jay Kay to physically reprise "Virtual Insanity" for its 0.0 zero-proof gin launch</span></li>
+      <li>AUG 31 — Factor · <span class="d">casts tennis star Serena Williams in a GLP-1-era meal-plan spot for "Let's Eat Real"</span></li>
+      <li>SEP 01 — Hershey's · <span class="d">fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence</span></li>
+      <li>SEP 03 — BMW · <span class="d">puts rapper Common behind the wheel for its newest spot</span></li>
+      <li>SEP 03 — BBC x Expedia · <span class="d">sends actor Alan Cumming on a New York tour to front the campaign</span></li>
+      <li>SEP 03 — Graza · <span class="d">casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its "Hot Lap Test" olive oil campaign</span></li>
+      <li>SEP 04 — Amazon · <span class="d">casts Kathryn Hahn as the harried mom fronting its "Spend Less on Groceries" push</span></li>
+      <li>SEP 04 — Credit One Bank · <span class="d">reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show</span></li>
+      <li>SEP 09 — Caesars Sportsbook · <span class="d">gives NFL legend Clay Matthews a full prosthetic "looksmaxxing" makeover to sell app improvements</span></li>
+      <li>SEP 09 — Every Man Jack · <span class="d">turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line</span></li>
+      <li>SEP 10 — Bonobos · <span class="d">casts Jack Quaid to front a scripted episodic content series, "The Weekday Warrior Show"</span></li>
+      <li>SEP 11 — Dunkin' · <span class="d">reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in that week's ad roundup</span></li>
+      <li>SEP 14 — Zoom · <span class="d">casts Kate McKinnon as a scheming "evil CEO" in the sequel to its Bowen Yang-led global brand reset</span></li>
+      <li>SEP 14 — Samsung · <span class="d">recruits Couples Therapy's Dr. Orna Guralnik plus three celebrity duos, including Clay Matthews and Nick Foles, to sell phone-switching as a breakup</span></li>
+      <li>SEP 14 — IHOP · <span class="d">soundtracks its stuffed French toast relaunch with Katseye's "Pinky Up" — the same track Hershey's used two weeks earlier</span></li>
+      <li>SEP 15 — Guardant Health · <span class="d">casts Grey's Anatomy's Patrick Dempsey to front "The Reckoning," a colorectal-cancer-screening campaign built around a wall of victims' names</span></li>
+      <li>SEP 15 — Accredited Debt Relief · <span class="d">taps former NFL coach Bill Cowher as its debt-relief pitchman, timed to its first-ever media AOR appointment</span></li>
+      <li>SEP 16 — Coach · <span class="d">casts Elle Fanning as a bus driver ferrying musician PinkPantheress for its "Live Your Story" Tabby campaign</span></li>
+      <li>SEP 17 — Sharpie · <span class="d">launches year three of its NFL "Rookie of the Year" program around draft pick Jeremiyah Love's off-field comic-book hobby</span></li>
+      <li>SEP 17 — Zoom · <span class="d">writes SNL's Colin Jost into the same campaign universe as Bowen Yang and Kate McKinnon, stacking a third comedian onto one franchise</span></li>
+      <li>SEP 18 — Converse · <span class="d">puts new global ambassador Karina of aespa at the center of a Chuck 70 X spot that backfires into an apology, exposing the read-risk of the celebrity bet</span></li>
+      <li>SEP 21 — Subway · <span class="d">casts Will Arnett as the literal "subconscious" fronting its new agency-and-CMO reset, "Feed Your SUBconscious"</span></li>
+      <li>SEP 21 — Just Salad · <span class="d">makes NBA Finals MVP Jalen Brunson an equity partner rather than a paid face, its second-ever athlete deal</span></li>
+      <li>SEP 22 — Gap · <span class="d">stands up an in-house "Fashiontainment" studio and signs a multiyear deal with boy band Just Your Type instead of casting one face for one spot</span></li>
+      <li>SEP 22 — Beats · <span class="d">multiplies existing ambassador Kendall Jenner into an entire ensemble cast to sell its customizable Beats 360</span></li>
+      <li>SEP 24 — Wayfair · <span class="d">casts NFL quarterback Matthew Stafford and his whole family to front its new "Wayfair Delivers" brand platform</span></li>
+      <li>SEP 24 — E.l.f. Cosmetics · <span class="d">names Latin Grammy winner Joaquina brand ambassador timed to her track landing on e.l.f.'s own in-house album</span></li>
+      <li>SEP 25 — Brooklinen · <span class="d">assembles a four-person in-house ensemble — comedian Robby Hoffman, SNL's Ben Marshall, musician-actor Alana Haim, Knicks forward Mikal Bridges — for its first-ever celebrity-led campaign</span></li>
+      <li>SEP 25 — Dunkin' · <span class="d">sends Rachel Dratch's "Pumpkin Spice," a fictional lost Spice Girl, to the VMAs, extending its September nostalgia bit into a second act</span></li>
+      <li>SEP 25 — Chase · <span class="d">casts Drew Barrymore and Kevin Hart in a "Scream Halloween" parody tied to the film's 30th anniversary</span></li>
+      <li>SEP 25 — Stiller's Soda · <span class="d">puts Ben Stiller in a full cat costume to front its new spot</span></li>
+      <li>SEP 25 — Campari · <span class="d">recruits Alan Cumming — his second brand deal in three weeks — for a cocktail-craft content series</span></li>
+      <li>SEP 29 — Converse · <span class="d">the Karina ad backlash escalates into real death threats against Rodney Rambo, a former CMO with zero involvement who'd left the company in January — amplified, per the report, by AI answer engines misattributing blame</span></li>
+      <li>OCT 01 — On · <span class="d">recasts Zendaya as an action hero to chase younger women</span></li>
+      <li>OCT 01 — Ro · <span class="d">personifies its Ro Sparks supplement line as Megan Fox</span></li>
+      <li>OCT 01 — Reese's · <span class="d">recruits Christina Ricci and Kathy Najimy for its first "Halloween Council" judging trick-or-treat streets</span></li>
+      <li>OCT 02 — Asics · <span class="d">narrates "Human Nature," a mock nature documentary on sedentary life, with Sigourney Weaver</span></li>
+      <li>OCT 02 — Amex · <span class="d">skips the ad entirely and wires Harry Styles' fandom straight into a membership perk — presale tickets, exclusive merch and pop-ups tied to his "Together, Together" tour</span></li>
+      <li>OCT 03 — Scouting America · <span class="d">re-ups NBA guard Josh Hart's "The Comeback" recruitment spot across Instagram, TikTok, Disney+, ESPN+ and Prime Video, the nonprofit's third year running the athlete-ambassador play</span></li>
+      <li>OCT 06 — Ford · <span class="d">fronts its "Real Parts. Real Pros. Real Easy" service-center campaign with comedian Nate Bargatze, picked for being family-trusted and car-dumb like the customer</span></li>
+      <li>OCT 06 — Chili's · <span class="d">pairs pop star Lizzo with creator Keila Pacheco for a Triple Dipper mukbang that outperformed its studio-made spot and grew the item from 7% to 15% of sales</span></li>
+      <li>OCT 08 — Adweek · <span class="d">names the "equity era" outright — Sydney Sweeney's Novig stake draws 65M views and backlash, with Mbappé and Kendall Jenner cutting similar equity-for-endorsement deals</span></li>
+      <li>OCT 10 — Polymarket · <span class="d">builds a fictional corporate "HQ" to house twelve celebrity ambassadors at once, led by a reported $15M/year flat fee to LeBron James, the biggest single-campaign roster in the tally so far</span></li>
+      <li>OCT 10 — Free People · <span class="d">reframes the model itself — calling its Willow tie-up "cultural co-authorship" rather than a paid endorsement, ceding creative control instead of booking a face</span></li>
+      <li>OCT 12 — Smirnoff · <span class="d">surfaces at Advertising Week as having named Troye Sivan "chief vibes officer" for its Gen Z "Go Off" platform, pairing him with a downloadable pop-star out-of-office voicemail</span></li>
+      <li>OCT 13 — Pringles · <span class="d">casts TikTok creator (and real funeral director) Dan the Funeral Man to front its "Once You Drop" Halloween urn stunt</span></li>
+      <li>OCT 14 — Reformation · <span class="d">brings back Olivia Jade, the face of the 2019 Varsity Blues scandal, to front its "Good Sport" campaign — deliberate controversy as a post-IPO growth bet, not a redemption arc</span></li>
+      <li>OCT 15 — Wendy's x Bravo · <span class="d">sponsors Peacock's AI-hosted "Your Bravoverse" fan hub, fronted by a generative avatar trained on Andy Cohen's persona — the pattern's first fully synthetic centerpiece: license the likeness, skip the retainer</span></li>
+      <li>OCT 16 — Polymarket · <span class="d">follows up its 12-ambassador "HQ" stunt by hiring Oscar winner Kathryn Bigelow to direct its newest ad — the centerpiece moves from in front of the camera to the director's chair</span></li>
+      <li>OCT 19 — Away · <span class="d">recruits DJ John Summit as "Chief Destruction Officer" after he torches a rival Rimowa suitcase on camera — the pattern's first case of deputizing a competitor's viral meltdown into a titled role, no retainer required</span></li>
+      <li>OCT 19 — Honey Baked Ham · <span class="d">re-ups Hasbro's Kylie Kelce (Aug 11 entry) for its holiday ad — the tally's first repeat alum, two unrelated brand deals in two months</span></li>
+      <li>OCT 21 — Target · <span class="d">casts D'Arcy Carden and an ensemble of comedic actors as fictional faculty for its "Academy of Giftology" holiday platform, giving even store associates invented titles like Chief Giftologist and Head of Giftonomics</span></li>
+      <li>OCT 21 — Absolut · <span class="d">signs Charli XCX to a two-year "chaotic" partnership — a tenancy, not a one-off spot, its biggest pop-culture bet in years</span></li>
+      <li>OCT 21 — Snap · <span class="d">names Robert Downey Jr. "chief customer experience officer" for its Specs AR glasses — the third invented C-suite title in this tally in nine days, after Smirnoff's chief vibes officer and Away's chief destruction officer</span></li>
+      <li>OCT 21 — Kohl's · <span class="d">re-ups "Kohl's Mom" Ellie Kemper for its "The North Kohl's" holiday campaign — a continuity hire, not a new signing, while the retailer works through leadership turnover</span></li>
+      <li>OCT 22 — Banana Republic · <span class="d">casts comedian Jack Innanen to play every staffer in "The Agency," its first owned scripted series for TikTok, pulling 10M+ views on episode one alone</span></li>
+      <li>OCT 23 — Away · <span class="d">turns its John Summit "Chief Destruction Officer" hire into an actual campaign, putting its aluminum luggage through F1-grade stress tests against rival Rimowa — the stunt hire becomes the ad itself</span></li>
+      <li>OCT 23 — Kalshi · <span class="d">recruits NBA forward Dillon Brooks to block real-life rival LeBron James on-court, its second celebrity play since Timothée Chalamet in August</span></li>
+      <li>OCT 23 — E.l.f. · <span class="d">casts actors Priah Ferguson, Keyla Monterroso Mejia and Bebe Wood as a sisters-with-powers trio to front "e.l.f.ing Magical Sisters," wrapping Y2K witch nostalgia around the celebrity-persona play</span></li>
+      <li>OCT 23 — Walmart x Sam's Club · <span class="d">casts Walton Goggins and Jason Sudeikis to front the retailers' unification campaign, ensemble casting standing in for a product story</span></li>
+      <li>OCT 26 — Walmart · <span class="d">reprises Walton Goggins — three days after the Sam's Club unification spot — as the literal Ebenezer Scrooge in "A Who Knew Carol," its Muppets-licensed holiday platform, making him the face of two different Walmart Inc. business units in the same week</span></li>
+      <li>OCT 26 — Sephora · <span class="d">fronts "We All Sephora" with Seth Rogen playing a hapless gift-shopper instead of a beauty expert — unexpected-fit casting now covers category de-intimidation, not just scale</span></li>
+      <li>OCT 27 — Patrón · <span class="d">headlines "La Última Risa," a Día de Muertos stand-up night, with Sofía Niño de Rivera — borrowed comedic persona doing remembrance work instead of a product pitch</span></li>
+      <li>OCT 30 — PlayStation · <span class="d">hands its newest global ad to Blackpink's Lisa, the roster's latest K-pop-fandom booking after Hershey's and IHOP's Katseye runs</span></li>
+      <li>OCT 31 — Ulta Beauty · <span class="d">swaps last year's three pure-celebrity cameos (Paris Hilton, Khloé Kardashian, Kylie Jenner) for two founder-operators — Rare Beauty's Selena Gomez and fragrance-brand founder Tate McRae — turning its holiday spot into a sell-sheet for product it actually stocks</span></li>
+      <li>NOV 02 — Kay · <span class="d">reunites SNL's Colin Jost for a holiday "gift-seeking odyssey" via The Martin Agency — his second brand deal in under two months, after Zoom's Sept 17 booking</span></li>
+      <li>NOV 02 — Express · <span class="d">expands its spring Hamlin-family hit from Delilah Belle Hamlin and Mick Maio to include parents Harry Hamlin and Lisa Rinna, chasing multigenerational reach for the holidays</span></li>
+      <li>NOV 03 — John Lewis · <span class="d">casts Dame Kristin Scott Thomas as "Gloria," reinventing its own 20-year-old anonymous-storytelling Christmas franchise around a movie star for the first time</span></li>
+      <li>NOV 03 — SharkNinja · <span class="d">recruits David Beckham plus Tom Brady, Kevin Hart and Aryna Sabalenka for its first-ever global, house-sitting-themed holiday ad spanning the whole brand instead of one product</span></li>
+      <li>NOV 04 — Dunkin' · <span class="d">casts Channing Tatum as Gambit for its first-ever Marvel partnership — finally giving him the X-Men role a shelved Fox movie spent a decade failing to deliver, with a donut chain finishing the unfinished Hollywood business</span></li>
+      <li>NOV 05 — Old Navy · <span class="d">re-teams with Paris Hilton and recruits Charli D'Amelio, Alan Cumming and Meg Stalter for its "Jingle Jet" holiday ensemble — the same week sister brand Gap posts the stronger comp with zero star power at all</span></li>
+      <li>NOV 06 — Firefox · <span class="d">reunites 2000s meme royalty — Numa Numa Guy, Bad Luck Brian, Overly Attached Girlfriend, Annoying Orange, Liam Kyle Sullivan's "Kelly" — for its "Come Back to Firefox" relaunch, trading athlete and A-lister fees for nostalgia equity instead</span></li>
+      <li>NOV 09 — Pepsi · <span class="d">casts NFL legend Jerome Bettis in "Flag on Flavor," a tailgating video spanning 15 NFL team partnerships, while its real swing for buzz — the Santa-as-Coke's-polar-bear jab — skips celebrity entirely</span></li>
+      <li>NOV 11 — Maybelline · <span class="d">reworks its 35-year "Maybe it's Maybelline" tagline into a possibility platform, fronted by existing global ambassador Miley Cyrus — who recorded a jingle for it last year — continuity casting, not a new signing</span></li>
+      <li>NOV 11 — Johnnie Walker · <span class="d">continues its multi-spot Sabrina Carpenter partnership with a Damien Chazelle-directed holiday ad — the pattern's second continuity booking of the same day</span></li>
+      <li>NOV 12 — Talkspace · <span class="d">reunites longtime ambassador Michael Phelps for its "Rewriting the Rules" Men's Mental Health Awareness Month push — a third straight continuity booking, not a new signing</span></li>
+      <li>NOV 15 — Welch's · <span class="d">casts 2000s Disney/teen-TV alumni Christy Carlson Romano, Sabrina Bryan and Heather Morris to front its "Before the Toast" holiday microdrama — recognizable-but-faded fame standing in for A-list wattage</span></li>
+      <li>NOV 17 — Amazon · <span class="d">reprises Arnold Schwarzenegger as a Prime-suited Santa in "Santa Schwarzenegger," its second own-IP ad crossover of the year after May's Liquid I.V./Off Campus spot, cross-promoting the Dec. 2 Prime Video movie "The Man with the Bag"</span></li>
+      <li>NOV 18 — Snapdragon (Qualcomm) · <span class="d">builds an F1 anthem film around reigning world champion Kimi Antonelli timed to the Las Vegas Grand Prix, with its CMO pitching the deal as measurable affinity rather than trackside logo value</span></li>
+    </ul>
+    <p style="margin-top:10px"><b>Reading:</b> One new entry today — Snapdragon leaning on Kimi Antonelli's title season for an F1 anthem film, chasing durable "muscle and emotion" over trackside logo value. But today's sharper story cuts the other way: Geico's second "Miles that Matter" docuseries proves a brand can build its whole character out of relationships — a middle-school football team, car rides, two former Panthers turned coaches — without renting a single marquee face. The celebrity tally keeps growing, but so does its quieter shadow tally of brands opting for owned insight over borrowed fame. Prediction: expect more "insight-led ensemble" plays from categories (insurance, banking, healthcare) that can't justify A-list fees but still want the emotional ROI celebrities are supposed to deliver.</p>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№5</span><span class="name">Write This Down</span><span class="barcode"></span></div>
+
+  <div class="note-card">
+    <h3>Today's Substack prompt</h3>
+    <p>Write "Two Paths to Sports Marketing ROI" as a Head-to-Head. The matchup: Geico's "Miles that Matter" docuseries versus Snapdragon's Kimi Antonelli anthem film, both landing this week and both explicitly rejecting the old sports-marketing playbook. Round 1 (insight): Geico bets that eight episodes of coach-player relationship-building beats any highlight reel; Snapdragon bets that a 20-year-old world champion's story is worth more than trackside logo exposure Qualcomm's own CMO calls "fleeting." Round 2 (craft): a nearly branding-free docuseries built with a streamer's content studio versus a cinematic anthem film timed to a Grand Prix. Round 3 (fit): which brand had the right to run this play — the insurer that's sponsored football for years and earned its invisibility, or the chipmaker whose product nobody sees but whose CMO insists on "muscle and emotion" ROI? Timely because both dropped the same week as explicit arguments against measuring sports marketing the old way — AVE on one side, overt celebrity branding on the other — making this the cleanest comparison of the fall.</p>
+  </div>
+
+  <section class="structure" id="structure">
+    <div class="structure-head">
+      <h3>Article structure — a shape for today's prompt</h3>
+      <button class="deal-btn" id="dealBtn" type="button">↻ Deal me another</button>
+    </div>
+    <div class="deal-body" id="dealBody" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>SOURCES SCANNED THIS MORNING</span><span>05:10 ET</span></div>
+    <div class="row"><span>MARKETING DIVE (RSS)</span><span>10 items (2 used)</span></div>
+    <div class="row"><span>ADWEEK (RSS)</span><span>10 items (3 used)</span></div>
+    <div class="row"><span>BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)</span><span>~11 items (Ad Age + The Drum blocked 403; 2 used)</span></div>
+    <div class="row total"><span>STORIES THAT MADE THE CUT</span><span>7</span></div>
+    <div class="row"><span>*** THANK YOU · SEE YOU TOMORROW ***</span><span></span></div>
+  </footer>
+</div>
+
+<script>
+  const STRUCTURES = [
+    {
+      name: "The Trend Triangulation",
+      fit: "Best when you have 3+ examples of the same play — like today.",
+      beats: [
+        ["Name the pattern", "give the trend a sticky label in the first two sentences (“the heritage defense”)."],
+        ["Exhibit A, B, C", "one tight paragraph per campaign — what they did, not everything about them."],
+        ["Why now", "the market condition all three brands are reacting to. This is the actual insight."],
+        ["Who's next", "predict the next brand or category to run the play. Be specific; you can score yourself later."],
+        ["Your verdict", "does the play work, and for whom does it backfire?"]
+      ]
+    },
+    {
+      name: "The Brief Reconstruction",
+      fit: "Best for a single standout campaign you can reverse-engineer.",
+      beats: [
+        ["The work", "describe the campaign in two sentences, like you'd pitch it to a friend."],
+        ["Reconstruct the brief", "write the one-page brief that must have produced this — objective, insight, audience, single-minded proposition."],
+        ["The tell", "one detail in the execution that reveals the strategy (casting, tagline verb, channel choice)."],
+        ["What you'd have pushed back on", "your practitioner's edge — the risk the team accepted."],
+        ["Steal this", "one transferable move a reader could use Monday morning."]
+      ]
+    },
+    {
+      name: "The Contrarian Flip",
+      fit: "Best when trade press is unanimously praising something.",
+      beats: [
+        ["The consensus", "steelman the praise — why everyone loves it."],
+        ["The crack", "the assumption the consensus rests on, stated plainly."],
+        ["The evidence", "one historical campaign where this same play aged badly."],
+        ["The condition", "under what circumstances the critics (you) turn out wrong — intellectual honesty is the moat."],
+        ["The reframe", "what you'd measure in 6 months to settle it."]
+      ]
+    },
+    {
+      name: "The Head-to-Head",
+      fit: "Best when two brands run the same play with different execution.",
+      beats: [
+        ["The matchup", "two campaigns, same strategy, framed as a bout."],
+        ["Round 1: insight", "whose consumer truth is sharper?"],
+        ["Round 2: craft", "whose execution actually delivers the insight?"],
+        ["Round 3: fit", "which brand had the right to run this play — and which is borrowing clothes?"],
+        ["Scorecard", "call a winner and say what the loser should have done instead."]
+      ]
+    },
+    {
+      name: "The Time Capsule",
+      fit: "Best for heritage brands making a move that echoes their past.",
+      beats: [
+        ["The move", "today's campaign in one paragraph."],
+        ["Rewind", "the brand's 2–3 defining positioning eras, fast — a timeline, not a history lesson."],
+        ["Continuity or break", "is the new work a return to form or a reinvention? Take a side."],
+        ["The audience shift", "who they were talking to then vs. now (often: the same people, older)."],
+        ["What it signals", "what this tells you about where the category thinks it's headed."]
+      ]
+    },
+    {
+      name: "The Practitioner's Eye",
+      fit: "Best for flexing insider credibility on any single campaign.",
+      beats: [
+        ["What civilians see", "the campaign as a normal person experiences it."],
+        ["What you see", "3 things only someone who's sat in the brand-team chair would notice."],
+        ["The invisible decision", "the hardest internal call this work implies (budget shift, agency change, killed alternative)."],
+        ["The metric that matters", "what the team is actually being graded on — rarely what the press release says."],
+        ["The lesson", "one principle, stated like you'd tell a junior brand manager."]
+      ]
+    },
+    {
+      name: "The Symptom Diagnosis",
+      fit: "Best when a campaign feels like evidence of something bigger.",
+      beats: [
+        ["The symptom", "the campaign, presented as a data point rather than the story."],
+        ["The disease", "the underlying market pressure producing it (ingredient anxiety, retail media squeeze, AI search)."],
+        ["Second opinions", "two other symptoms of the same disease from different categories."],
+        ["Prognosis", "how this pressure reshapes briefs over the next year."],
+        ["Prescription", "what you'd do if you ran a brand exposed to it."]
+      ]
+    },
+    {
+      name: "The Receipt Check",
+      fit: "Best for revisiting a campaign 3–6 months later — nobody does this.",
+      beats: [
+        ["The promise", "what the brand and its agency claimed at launch (quote the press release)."],
+        ["The receipts", "what actually happened — search interest, shelf presence, follow-up work, silence."],
+        ["Kept or broken", "your honest scoring of promise vs. outcome."],
+        ["Why the gap", "the structural reason launches over-promise (award season, CMO tenure, agency PR)."],
+        ["The watchlist", "today's fresh launch you're filing away to receipt-check next quarter."]
+      ]
+    }
+  ];
+
+  const dealBody = document.getElementById("dealBody");
+  const dealBtn = document.getElementById("dealBtn");
+  const section = document.getElementById("structure");
+  let current = -1;
+
+  function deal() {
+    let next;
+    do { next = Math.floor(Math.random() * STRUCTURES.length); } while (next === current && STRUCTURES.length > 1);
+    current = next;
+    const s = STRUCTURES[current];
+    dealBody.innerHTML =
+      '<p class="structure-name">' + s.name + '</p>' +
+      '<p class="structure-fit">' + s.fit + '</p>' +
+      '<ol class="beats">' +
+      s.beats.map(function (b) { return '<li><span><b>' + b[0] + '</b> — ' + b[1] + '</span></li>'; }).join('') +
+      '</ol>';
+    section.classList.remove("dealing");
+    void section.offsetWidth;
+    section.classList.add("dealing");
+  }
+
+  dealBtn.addEventListener("click", deal);
+  deal();
+</script>
+
+</body>
+</html>

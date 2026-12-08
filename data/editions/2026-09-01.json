@@ -1,0 +1,297 @@
+{
+ "date": "2026-09-01",
+ "edition": 30,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Comparative attack ad",
+    "hot": true
+   },
+   {
+    "label": "QSR positioning war",
+    "hot": false
+   },
+   {
+    "label": "Tone shift",
+    "hot": false
+   }
+  ],
+  "headline": "Domino's just declared war on the Big Mac and the Whopper — and dark comedy is the weapon",
+  "summary": "Domino's and AOR WorkInProgress built the chain's newest campaign around hyperbolic, darkly comedic swipes at fast food's most sacred sandwiches — naming the Big Mac and the Whopper directly instead of the usual coded \"other guys\" jab. CMO Kate Trumbull is on record calling the tone a deliberate bet: satire, she argues, cuts through a category that's spent two years shouting value-menu numbers at each other.",
+  "why_it_matters": "Direct-comparison attacks on a named rival's product are rare in QSR precisely because they're expensive to run — you're paying media dollars to put a competitor's icon in your own ad. That Domino's is doing it in the same week Wendy's hired McDonald's own former CMO says the fast-food value war has moved past poaching people and into naming products. When challengers stop being coy about who they're fighting, the fight has escalated.",
+  "take_starter": "If satire aimed at a rival's icon works, is it working because it's funny — or because it confirms everyone already agrees the Big Mac and the Whopper are the sandwiches worth attacking? What does that concession cost the challenger making the joke?",
+  "url": "",
+  "brands": [
+   "Domino's",
+   "WorkInProgress",
+   "Big Mac",
+   "Whopper"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Snickers hands its 40-year-old tagline to a chatbot mid-meltdown",
+   "summary": "BBDO builds two new films around the idea that even an AI assistant \"isn't itself when it's hungry,\" dragging \"You're Not You When You're Hungry\" into the chatbot era instead of retiring it.",
+   "chip": {
+    "label": "Heritage tagline revival",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/snickers-says-even-your-ai-chatbot-isnt-itself-when-its-hungry/",
+   "brands": [
+    "Snickers",
+    "BBDO"
+   ]
+  },
+  {
+   "headline": "Factor casts Serena Williams to sell a GLP-1-era meal plan",
+   "summary": "The tennis star preps for the US Open on camera for \"Let's Eat Real,\" folding weight-loss-drug-adjacent meal planning into a mainstream celebrity spot with no doctor or dietitian in sight.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/factor-serves-up-a-glp-1-meal-plan-in-new-serena-williams-ad-spot/",
+   "brands": [
+    "Factor",
+    "US Open"
+   ]
+  },
+  {
+   "headline": "Chipotle sends 100 creators after \"fresh food,\" not one hero ad",
+   "summary": "New Chief Brand Officer Fernando Machado's first national push — and Chipotle's debut work with agency partner Kids — swaps a single campaign film for a decentralized wall of creator content.",
+   "chip": {
+    "label": "Creator army",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/chipotle-deploys-100-creators-for-latest-ads-spotlighting-fresh-food/829149/",
+   "brands": [
+    "Chipotle",
+    "Kids"
+   ]
+  },
+  {
+   "headline": "An AI test audience flagged Callaway's ad as bad before humans ever saw it",
+   "summary": "The warning signs in the Good Good collab were reportedly obvious enough that simulated AI viewers caught them pre-launch — raising the question of who's actually greenlighting creative now.",
+   "chip": {
+    "label": "AI reality check",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/callaway-and-good-goods-ad-was-so-bad-even-ai-audiences-sounded-the-alarm/",
+   "brands": [
+    "Callaway",
+    "Good Good Golf"
+   ]
+  },
+  {
+   "headline": "Dr. Squatch bets on IShowSpeed's world, not his endorsement",
+   "summary": "Chief Brand Officer John Ludeke explains why the Unilever-owned brand is building Gen Z experiences alongside the streamer instead of buying a straightforward ad read.",
+   "chip": {
+    "label": "Experience over ads",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/why-dr-squatch-is-investing-in-experiences-not-ads-with-ishowspeed/829009/",
+   "brands": [
+    "Dr. Squatch",
+    "Unilever"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "FTC says Amazon pocketed $20B+ by rigging its own ad auctions",
+   "summary": "A fresh lawsuit claims Amazon manipulated ad-auction mechanics for years — a number big enough to reshape how marketers think about trust in retail media.",
+   "chip": {
+    "label": "Regulatory action",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/ftc-claims-amazon-pocketed-over-20-billion-by-manipulating-its-ad-auctions/",
+   "brands": [
+    "FTC",
+    "Amazon"
+   ]
+  },
+  {
+   "headline": "ChatGPT's ad business quietly crosses $1B a year",
+   "summary": "OpenAI's annualized advertising revenue milestone confirms the chatbot is now a media line item brands have to budget for, not a novelty test.",
+   "chip": {
+    "label": "Platform ad growth",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/programmatic/chatgpt-openai-billion-advertising-revenue/",
+   "brands": [
+    "OpenAI",
+    "ChatGPT"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   }
+  ],
+  "reading": "Even health and wellness brands are reaching for a famous face before a proof point — Factor pairs a tennis legend with a GLP-1-era meal plan, no doctor or dietitian required for credibility. Three-plus weeks in, the tally keeps compounding rather than cooling off. Watch for the next entrant to fold a live cultural anxiety — Ozempic, tariffs, AI job fears — into the celebrity wrapper the way Factor just did."
+ },
+ "substack_prompt": "\"Who's Actually Approving Ads Anymore? A Brand's-Eye View of the AI Creative Gauntlet.\" Use The Symptom Diagnosis structure. Symptom: Callaway and Good Good's collab reportedly got flagged as weak by an AI test audience before a single human saw it. Disease: brands are quietly outsourcing early creative judgment to AI simulation tools, while simultaneously treating AI as ad inventory (ChatGPT's ad business just crossed $1B annualized) and as ad subject matter (Snickers just built a whole campaign around a hungry chatbot). Second opinions: pull in the ChatGPT ad-revenue milestone and the Snickers spot as two more data points on the same disease. Prognosis: \"did you test it with an AI audience\" becomes a standard pre-greenlight question within a year, quietly shifting who holds veto power in the approval chain. Prescription: name the one thing a human gut-check still catches that no AI audience will. Timely because all three data points broke inside the same 48 hours.",
+ "footer": {
+  "time_et": "10:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "10:15 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 5 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "7 items — 0 used; Brand New's newest rebrand predates the 36h window; Marketing Brew items undated; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-01-edition-030.html"
+}

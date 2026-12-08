@@ -1,0 +1,362 @@
+{
+ "date": "2026-09-15",
+ "edition": 44,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "New CMO debut",
+    "hot": true
+   },
+   {
+    "label": "Trust rebuild",
+    "hot": false
+   },
+   {
+    "label": "Category redefinition",
+    "hot": false
+   }
+  ],
+  "headline": "Sonos' first campaign under its new CMO isn't selling speakers anymore — it's asking for forgiveness",
+  "summary": "Sonos launched \"Love the Sound. Feel the System.\" this week — the company's most significant repositioning ever, and the debut work from CMO Colleen DeCourcy, who joined in November after stints as co-president/CCO at Wieden+Kennedy and CMO at Snap. The global push reframes Sonos as \"not just a speaker company but an end-to-end sound system,\" a category-widening bet that lands two years after a botched 2024 app update torched customer trust and became a textbook case study in how not to treat your own install base. The repositioning is doing double duty: grow the market Sonos competes in, while quietly signaling the company has moved past the update disaster it spent two years living down.",
+  "why_it_matters": "Second morning in a row a brand's first campaign under a new CMO has doubled as trust repair: yesterday it was ZocDoc hedging against AI answer engines, today it's Sonos hedging against its own 2024 blunder. When outside marketing leadership comes in — DeCourcy from Snap and W+K, ZocDoc's Brian Irving before her — the debut campaign isn't really the headline. It's the receipt that the old regime's problem now has an owner. Worth watching whether \"first campaign under new CMO\" is becoming the default way brands narrate a leadership change: not \"new direction,\" but \"here's what we're finally fixing.\"",
+  "take_starter": "If the redemption-arc launch is turning into its own genre, what does that say about how brands now use a CMO change as a public signal — and which underperforming category leader is overdue for theirs?",
+  "url": "",
+  "brands": [
+   "Sonos",
+   "Wieden+Kennedy",
+   "Snap"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Zoom recruits an \"evil CEO\" to keep torching its own product in ads — and it's working",
+   "summary": "Kate McKinnon joins Zoom's largest-ever global campaign as a silver-suited villain scheming to destroy Zoom, picking up the story where Bowen Yang's rebellious-IT-boss debut left off — every failed scheme just demos another AI feature.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/kate-mckinnon-is-an-evil-ceo-in-sequel-to-zooms-bowen-yang-led-brand-reset/",
+   "brands": [
+    "Zoom"
+   ]
+  },
+  {
+   "headline": "IHOP brings back stuffed French toast after a 6-year fan campaign — and borrows Hershey's exact playlist to sell it",
+   "summary": "The Rococo-styled \"little treat\" relaunch is soundtracked by Katseye's \"Pinky Up\" — the same single Hershey's used to launch its Creme Bar two weeks ago.",
+   "chip": {
+    "label": "Recycled soundtrack",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/ihop-bites-into-little-treat-trend-with-katseye-soundtracked-campaign/830014/",
+   "brands": [
+    "IHOP",
+    "Hershey",
+    "Katseye"
+   ]
+  },
+  {
+   "headline": "Samsung hires a real couples therapist to talk you out of iPhone loyalty",
+   "summary": "\"Switchers\" casts Couples Therapy's Dr. Orna Guralnik and three celebrity duos — including Clay Matthews and Nick Foles — to reframe switching phones as an emotional breakup, not a spec-sheet decision.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/samsung-taps-couples-therapys-dr-orna-guralnik-to-ease-phone-switching-fears/",
+   "brands": [
+    "Samsung",
+    "iPhone"
+   ]
+  },
+  {
+   "headline": "Carter's swaps its apostrophe for a shooting star in its first logo change since 2000",
+   "summary": "\"Watch Them Glow\" targets Gen Z and millennial parents with self-expression messaging, a new Light Makers creator program, and a redesigned mark built for a generation raised on Instagram, not onesie tags.",
+   "chip": {
+    "label": "Legacy rebrand",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-carters-is-refreshing-its-brand-to-reach-gen-z-millennial-parents/830313/",
+   "brands": [
+    "Carter's"
+   ]
+  },
+  {
+   "headline": "Sydney Sweeney goes nude for a sports-betting app — and this time she owns equity in the backlash",
+   "summary": "Novig's \"Just Sports\" ads have drawn fire from athletes like Ariarne Titmus, who called them \"a kick in the face\" to women in sports — almost exactly a year after Sweeney's American Eagle jeans controversy, only now she's a stakeholder, not just talent.",
+   "chip": {
+    "label": "Endorsement backlash",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/one-year-post-american-eagle-scandal-sydney-sweeney-sparks-ire-by-going-naked-for-novig/",
+   "brands": [
+    "Novig",
+    "American Eagle"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "PebblePost hands the CEO seat to an ex-Magnite exec — a direct-mail company betting its future isn't mail",
+   "summary": "Adam Soroca replaces six-year CEO Jacob Ross with a mandate to push the company beyond direct mail into CTV, display, online video, mobile app and audio.",
+   "chip": {
+    "label": "Channel expansion",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/programmatic/former-magnite-exec-adam-soroca-named-pebblepost-ceo/",
+   "brands": [
+    "PebblePost",
+    "Magnite"
+   ]
+  },
+  {
+   "headline": "X and Samba TV team up to prove streaming ads actually sell tickets",
+   "summary": "The new outcomes-measurement tool for entertainment marketers claims a 55% lift across six streaming campaigns, chasing the same measurement dollars Fox and AMC Networks are already fighting over.",
+   "chip": {
+    "label": "Measurement money",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/x-samba-outcomes-measurement-offerings-entertainment-marketers",
+   "brands": [
+    "X",
+    "Samba TV",
+    "Fox",
+    "AMC Networks"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in this week's ad roundup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Zoom",
+    "what": "casts Kate McKinnon as a scheming \"evil CEO\" in the sequel to its Bowen Yang-led global brand reset"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Samsung",
+    "what": "recruits Couples Therapy's Dr. Orna Guralnik plus three celebrity duos, including Clay Matthews and Nick Foles, to sell phone-switching as a breakup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "IHOP",
+    "what": "soundtracks its stuffed French toast relaunch with Katseye's \"Pinky Up\" — the same track Hershey's used two weeks earlier"
+   }
+  ],
+  "reading": "The tally reloaded hard after Monday's quiet morning — three new entries in one push, two of them selling an emotional performance (a villain, a therapist) instead of a product spec. The IHOP/Hershey's needle-drop overlap is a new wrinkle worth its own watch: sync licensing may be running its own copycat cycle in parallel with celebrity casting. Expect the tally to keep climbing as NFL season hits full stride."
+ },
+ "substack_prompt": "The Repeat Needle Drop: IHOP just soundtracked its stuffed-French-toast relaunch with the exact same Katseye single, \"Pinky Up,\" that Hershey's used to launch its Creme Bar two weeks ago. Write about what happens when two unrelated food brands land on the same sync in the same month — is this labels and publishers pushing one \"hot track\" to every agency on their list, or a sign brands have stopped trying to sound different from each other at all? Name the next category (beauty, QSR, apparel) where you'd bet the same song shows up again before the quarter ends. Timely because IHOP's spot is barely a day old and nobody's connected it to Hershey's yet.",
+ "footer": {
+  "time_et": "06:12",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:12 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (7 within 36h)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (10 within 36h)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "6 items (Ad Age & The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-15-edition-044.html"
+}

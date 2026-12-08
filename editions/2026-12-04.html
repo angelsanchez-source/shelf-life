@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shelf Life — Morning Brand Briefing</title>
+<style>
+  :root {
+    --paper: #FBF9F4;
+    --card: #FFFFFF;
+    --ink-strong: #0E0D0A;
+    --ink: #23211C;
+    --ink-soft: #6B675C;
+    --line: #E4E0D4;
+    --tag-red: #C93A2B;
+    --tag-red-ink: #FFFFFF;
+    --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7;
+    --note: #FFF6D8;
+    --note-edge: #E8D89A;
+    --chip-bg: #F1EEE4;
+  }
+
+  html { background: var(--paper); }
+  body {
+    font-family: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    margin: 0;
+    padding: 0 20px 64px;
+  }
+  .sheet { max-width: 680px; margin: 0 auto; }
+
+  header { padding: 40px 0 20px; border-bottom: 3px solid var(--ink); }
+  .demo-band {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--tag-red);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: "Futura", "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    line-height: 1;
+    color: var(--ink-strong);
+  }
+  h1 .accent { color: var(--tag-red); }
+  .tagline { font-size: 15px; color: var(--ink-soft); font-style: italic; margin: 0; }
+  .dateline {
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  .shelf-tag {
+    display: inline-flex; align-items: stretch;
+    margin: 44px 0 16px;
+    border: 1.5px solid var(--ink);
+    background: var(--card);
+  }
+  .shelf-tag .price {
+    background: var(--tag-red); color: var(--tag-red-ink);
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; padding: 6px 10px;
+    letter-spacing: 0.06em;
+  }
+  .shelf-tag .name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    display: flex; align-items: center; padding: 6px 12px;
+    color: var(--ink-strong);
+  }
+  .shelf-tag .barcode {
+    width: 34px; margin: 5px 8px 5px 0;
+    background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px);
+  }
+
+  .big {
+    background: var(--card); border: 1.5px solid var(--ink);
+    padding: 26px 28px 24px;
+    box-shadow: 5px 5px 0 var(--line);
+  }
+  .big h2 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 26px; line-height: 1.15;
+    margin: 10px 0 12px; text-wrap: balance;
+    color: var(--ink-strong);
+  }
+  .big p { margin: 0 0 12px; font-size: 15.5px; }
+  .kicker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--chip-bg); color: var(--ink-soft);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip.hot { background: var(--tag-red); color: var(--tag-red-ink); }
+  .chip.leaf { background: var(--leaf-soft); color: var(--leaf); }
+  .why {
+    border-left: 3px solid var(--tag-red);
+    padding: 2px 0 2px 14px; margin: 16px 0 0;
+    font-size: 14.5px;
+  }
+  .why b { color: var(--tag-red); font-family: "Futura", sans-serif; letter-spacing: 0.08em; font-size: 12px; text-transform: uppercase; }
+
+  .hit { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .hit:last-of-type { border-bottom: none; }
+  .hit h3 { font-size: 16.5px; margin: 0 0 5px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hit p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-soft); }
+  .hit .src {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--leaf); text-decoration: none;
+  }
+  .hit .src:hover, .hit .src:focus-visible { text-decoration: underline; }
+
+  .pattern {
+    background: var(--leaf-soft); border: 1.5px solid var(--leaf);
+    padding: 20px 24px;
+  }
+  .pattern h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 14px;
+    color: var(--leaf); margin: 0 0 8px;
+  }
+  .pattern p { margin: 0 0 10px; font-size: 14.5px; }
+  .tally {
+    font-family: "SF Mono", Menlo, monospace; font-size: 12.5px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .tally li { padding: 3px 0; }
+  .tally .d { color: var(--ink-soft); }
+
+  .note-card {
+    background: var(--note); border: 1px solid var(--note-edge);
+    padding: 20px 24px; transform: rotate(-0.4deg);
+  }
+  .note-card h3 {
+    font-family: "Futura", sans-serif; text-transform: uppercase;
+    letter-spacing: 0.1em; font-size: 13px; margin: 0 0 8px;
+    color: var(--ink-strong);
+  }
+  .note-card p { margin: 0; font-size: 15px; font-style: italic; }
+
+  .structure {
+    margin-top: 14px;
+    background: var(--card); border: 1.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--line);
+    padding: 20px 24px;
+  }
+  .structure-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 4px;
+  }
+  .structure-head h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; margin: 0;
+    color: var(--ink-strong);
+  }
+  .deal-btn {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--tag-red); color: var(--tag-red-ink);
+    border: 1.5px solid var(--ink);
+    padding: 7px 14px; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .deal-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--line); }
+  .deal-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--line); }
+  .deal-btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .structure-name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 21px; margin: 12px 0 2px; color: var(--ink-strong);
+  }
+  .structure-fit { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0 0 12px; }
+  .beats { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
+  .beats li {
+    counter-increment: beat;
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 7px 0; border-top: 1px dashed var(--line);
+    font-size: 14.5px;
+  }
+  .beats li::before {
+    content: counter(beat, decimal-leading-zero);
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; color: var(--tag-red); flex: 0 0 auto;
+  }
+  .beats b { color: var(--ink-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .structure.dealing .deal-body { animation: deal 0.28s ease; }
+    @keyframes deal {
+      from { opacity: 0; transform: translateY(6px) rotate(-0.5deg); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  footer {
+    margin-top: 52px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11.5px; color: var(--ink-soft);
+    border-top: 2px dashed var(--line);
+    padding-top: 18px;
+  }
+  footer .row { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  footer .total { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; color: var(--ink); }
+  a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { .note-card { transform: none; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="demo-band">▸ Compiled from live trade feeds · refreshed every morning</div>
+    <h1>Shelf<span class="accent">/</span>Life</h1>
+    <p class="tagline">Your morning walk down the aisle — brand moves, the day they happen.</p>
+    <div class="dateline">
+      <span>FRIDAY · DEC 4 · 2026</span>
+      <span>EDITION Nº 122</span>
+      <span>READ TIME ≈ 5 MIN</span>
+      <span style="color:var(--tag-red)">FROM THE ARCHIVE</span>
+    </div>
+    <nav class="dateline" style="margin-top:12px" aria-label="Editions"><a href="2026-12-03.html">← DEC 03</a>
+      <a href="../archive.html">Archive</a>
+      <a href="2026-12-05.html">DEC 05 →</a></nav>
+  </header>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№1</span><span class="name">The Big One</span><span class="barcode"></span></div>
+
+  <article class="big">
+    <div class="kicker-row">
+      <span class="chip hot">Celebrity Centerpiece</span>
+      <span class="chip">Brand Character</span>
+      <span class="chip">IP Play</span>
+    </div>
+    <h2>Monopoly Go Didn&#x27;t Rent Scarlett Johansson and Chris Evans&#x27;s Fame — It Optioned Their Actual Friendship</h2>
+    <p>Scopely just launched the biggest campaign in its history: a 30-video live-action series set in GoVille, the Monopoly Go universe, starring real-life friends Scarlett Johansson and Chris Evans as fictional landlord-and-tenant rivals, with Will Ferrell voicing Mr. Monopoly as the breathless narrator. The lead episode, &quot;The Rent Collector,&quot; has Evans buy up Johansson&#x27;s block and jack her rent, then keep acquiring the Electric Company, Water Works and all four railroads while she vows payback. It&#x27;s the deepest chapter yet of Scopely&#x27;s &quot;Friendship Pays&quot; platform, teased in advance with a parody movie trailer, faux digital posters and its own dedicated Instagram account — treating a mobile game&#x27;s marketing budget like a franchise rollout.</p>
+    <div class="why">
+      <b>Why it matters</b> — This isn&#x27;t a celebrity cameo, it&#x27;s a structural upgrade on one. Instead of paying two stars to show up, Scopely paid to dramatize something true about them — their real friendship — and now owns the fictional universe built on top of it as reusable IP. That&#x27;s a direct escalation of the celebrity-centerpiece pattern this briefing has been tracking all week (Aflac&#x27;s Affleck booking, Spotify&#x27;s data-confession Wrapped ad), and it raises the bar from &quot;which famous face can we afford&quot; to &quot;which real relationship can we option.&quot;
+    </div>
+    <div class="why" style="border-left-color: var(--leaf); margin-top:10px;">
+      <b style="color:var(--leaf)">Your take starter</b> — If the trick only works because Johansson and Evans are actually friends, is this a repeatable platform or a one-time lightning strike dressed up as a &quot;platform&quot;?
+    </div>
+  </article>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№2</span><span class="name">Fresh on the Shelf</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Disney&#x27;s Super Bowl Rookie Class Includes a $500M Startup and a Pair of AR Glasses</h3>
+    <p>Quince (fresh off a $500M raise), Listerine (recently sold in a $48.7B deal) and Snap&#x27;s Specs AR glasses are confirmed among Disney&#x27;s 18 first-time Super Bowl 61 advertisers, unveiled at a Dec. 1 New York press event.</p>
+    <span class="chip hot">Category First</span> &nbsp;<a class="src" href="https://www.adweek.com/brand-marketing/quince-listerine-snap-specs-super-bowl-ads/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Abercrombie Cast Its Holiday Rom-Com Leads From a Real Off-Screen Couple</h3>
+    <p>&quot;A Very Abercrombie Holiday&quot; stars Off Campus actors Mika Abdalla and Josh Heuston in a blizzard-crossed, three-minute rom-com, chasing Prime Video&#x27;s third-biggest debut season ever and its core 18-34 female audience.</p>
+    <span class="chip">Culture Tie-in</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/" rel="noopener nofollow">marketingdive.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Reese&#x27;s Wants You to Cut Down a Candy Tree Instead of a Real One</h3>
+    <p>Saatchi &amp; Saatchi NY and MiltonOne built a full &quot;Tree Farm&quot; platform around Reese&#x27;s seasonal Peanut Butter Trees — two spots plus an episodic social series reframing the Christmas-tree ritual around candy.</p>
+    <span class="chip">Tradition Remix</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/reeses-reimagines-christmas-traditions-with-peanut-butter-tree-farm/876208/" rel="noopener nofollow">marketingdive.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Sally Beauty Is Riding Shotgun With Uber to Chase Younger, Cheaper-Minded Shoppers</h3>
+    <p>Co-branded cars in LA hand out beauty swag, plus a nationwide $10-off-a-ride code, as Sally Beauty leans into value and convenience mid-refresh after a nearly flat fiscal year (+0.9% sales).</p>
+    <span class="chip">Convenience Play</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/" rel="noopener nofollow">marketingdive.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Your Pet&#x27;s DNA Company Now Has a &quot;Wrapped.&quot; So Does Your Notetaking App.</h3>
+    <p>Embark&#x27;s &quot;Our Year in Dogs,&quot; Granola&#x27;s &quot;Crunched,&quot; plus YouTube, Waymo and Wikipedia have all cloned Spotify&#x27;s year-end recap format — Strava&#x27;s been running one for 13 years — testing how long the format&#x27;s monoculture moment can survive this many copies.</p>
+    <span class="chip hot">Data Diary Boom</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola" rel="noopener nofollow">marketingbrew.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№3</span><span class="name">At the Register</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>McCann Just Took BMW&#x27;s Global Creative Business From Jung von Matt</h3>
+    <p>Omnicom&#x27;s McCann won BMW&#x27;s global creative agency-of-record business after a lengthy review, inheriting a brand spending roughly $820M on media annually as profits have slid nearly 24% this year.</p>
+    <span class="chip">Account Shakeup</span> &nbsp;<a class="src" href="https://www.adweek.com/agencies/mccann-takes-the-wheel-as-bmws-global-creative-agency/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Tubi Is Back in the Super Bowl After Taking a Year Off</h3>
+    <p>Fox&#x27;s free streamer confirmed its return to Super Bowl 61 on ABC after a one-year hiatus, continuing its roughly every-other-year cadence with past spots from Mischief @ No Fixed Address.</p>
+    <span class="chip">Media Buy</span> &nbsp;<a class="src" href="https://www.adweek.com/convergent-tv/tubi-will-return-to-super-bowl-after-one-year-hiatus/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№4</span><span class="name">Pattern Watch</span><span class="barcode"></span></div>
+
+  <div class="pattern">
+    <h3>Running tally: the celebrity centerpiece</h3>
+    <p>Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.</p>
+    <ul class="tally">
+      <li>NOV 26 — Aflac · <span class="d">reunites with Ben Affleck and his Artists Equity for &quot;High Stakes,&quot; casting the real Affleck to &quot;translate&quot; the Aflac Duck</span></li>
+      <li>NOV 27 — DEC 1 — (none) · <span class="d">zero new celebrity-centerpiece bookings for six straight days, the freeze running clean through Cyber Monday</span></li>
+      <li>DEC 02 — Spotify · <span class="d">first-ever global Wrapped ad puts Karol G, Don Toliver, Trueno and FC Barcelona front and center confessing their own listening data</span></li>
+      <li>DEC 02 — Don Julio · <span class="d">the diluted version of the same instinct: Lil Jon and Big Sean as talent cameo in a DoorDash gifting bit, not a persona-built campaign</span></li>
+      <li>DEC 03 — Monopoly Go! · <span class="d">Scopely casts real-life friends Scarlett Johansson and Chris Evans as fictional landlord/tenant rivals (Will Ferrell narrating as Mr. Monopoly) in &quot;The Rent Collector&quot; — the format&#x27;s biggest, most expensive booking yet</span></li>
+    </ul>
+    <p style="margin-top:10px"><b>Reading:</b> Three bookings in two days turns &quot;the freeze broke&quot; into a real run. But Monopoly Go&#x27;s move is a different species from Spotify&#x27;s or Don Julio&#x27;s — it doesn&#x27;t borrow a famous face, it options a real relationship and writes fiction on top of it. Harder to repeat (you need two famous friends willing to fake-feud on camera), but far stickier once it lands: owned IP instead of a one-off booking. Prediction: expect fewer straight cameos next and more brands trying to license real relationships — co-stars, rival athletes, business partners — as a renewable platform rather than a single ad buy.</p>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№5</span><span class="name">Write This Down</span><span class="barcode"></span></div>
+
+  <div class="note-card">
+    <h3>Today's Substack prompt</h3>
+    <p>Write &quot;The Friendship Option&quot;: Scopely didn&#x27;t rent Scarlett Johansson and Chris Evans&#x27;s fame, it optioned their real friendship and is now running it as a 30-episode platform it owns outright — a fundamentally different asset than Aflac&#x27;s one-off Affleck booking or Don Julio&#x27;s talent cameo, because a brand can keep remixing it long after the news cycle moves on. For a brand manager watching celebrity-deal costs climb every quarter, the real question isn&#x27;t which famous face you can afford — it&#x27;s whether you&#x27;re renting a face for a quarter or optioning a relationship you can build on for years. Timely because Q1 pitch decks are already being built around &quot;the next Monopoly Go,&quot; and most will copy the casting, not the actual structural insight.</p>
+  </div>
+
+  <section class="structure" id="structure">
+    <div class="structure-head">
+      <h3>Article structure — a shape for today's prompt</h3>
+      <button class="deal-btn" id="dealBtn" type="button">↻ Deal me another</button>
+    </div>
+    <div class="deal-body" id="dealBody" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>SOURCES SCANNED THIS MORNING</span><span>06:05 ET</span></div>
+    <div class="row"><span>MARKETING DIVE (RSS)</span><span>10 items (3 used)</span></div>
+    <div class="row"><span>ADWEEK (RSS)</span><span>10 items (4 used)</span></div>
+    <div class="row"><span>BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)</span><span>4 sources (1 used; Brand New: 4 new logos found, none big enough to top today&#x27;s slate; Marketing Brew: 1 trend story used; Ad Age + The Drum blocked 403)</span></div>
+    <div class="row total"><span>STORIES THAT MADE THE CUT</span><span>8</span></div>
+    <div class="row"><span>*** THANK YOU · SEE YOU TOMORROW ***</span><span></span></div>
+  </footer>
+</div>
+<script>
+  const STRUCTURES = [
+    {
+      name: "The Trend Triangulation",
+      fit: "Best when you have 3+ examples of the same play — like today.",
+      beats: [
+        ["Name the pattern", "give the trend a sticky label in the first two sentences (“the heritage defense”)."],
+        ["Exhibit A, B, C", "one tight paragraph per campaign — what they did, not everything about them."],
+        ["Why now", "the market condition all three brands are reacting to. This is the actual insight."],
+        ["Who's next", "predict the next brand or category to run the play. Be specific; you can score yourself later."],
+        ["Your verdict", "does the play work, and for whom does it backfire?"]
+      ]
+    },
+    {
+      name: "The Brief Reconstruction",
+      fit: "Best for a single standout campaign you can reverse-engineer.",
+      beats: [
+        ["The work", "describe the campaign in two sentences, like you'd pitch it to a friend."],
+        ["Reconstruct the brief", "write the one-page brief that must have produced this — objective, insight, audience, single-minded proposition."],
+        ["The tell", "one detail in the execution that reveals the strategy (casting, tagline verb, channel choice)."],
+        ["What you'd have pushed back on", "your practitioner's edge — the risk the team accepted."],
+        ["Steal this", "one transferable move a reader could use Monday morning."]
+      ]
+    },
+    {
+      name: "The Contrarian Flip",
+      fit: "Best when trade press is unanimously praising something.",
+      beats: [
+        ["The consensus", "steelman the praise — why everyone loves it."],
+        ["The crack", "the assumption the consensus rests on, stated plainly."],
+        ["The evidence", "one historical campaign where this same play aged badly."],
+        ["The condition", "under what circumstances the critics (you) turn out wrong — intellectual honesty is the moat."],
+        ["The reframe", "what you'd measure in 6 months to settle it."]
+      ]
+    },
+    {
+      name: "The Head-to-Head",
+      fit: "Best when two brands run the same play with different execution.",
+      beats: [
+        ["The matchup", "two campaigns, same strategy, framed as a bout."],
+        ["Round 1: insight", "whose consumer truth is sharper?"],
+        ["Round 2: craft", "whose execution actually delivers the insight?"],
+        ["Round 3: fit", "which brand had the right to run this play — and which is borrowing clothes?"],
+        ["Scorecard", "call a winner and say what the loser should have done instead."]
+      ]
+    },
+    {
+      name: "The Time Capsule",
+      fit: "Best for heritage brands making a move that echoes their past.",
+      beats: [
+        ["The move", "today's campaign in one paragraph."],
+        ["Rewind", "the brand's 2–3 defining positioning eras, fast — a timeline, not a history lesson."],
+        ["Continuity or break", "is the new work a return to form or a reinvention? Take a side."],
+        ["The audience shift", "who they were talking to then vs. now (often: the same people, older)."],
+        ["What it signals", "what this tells you about where the category thinks it's headed."]
+      ]
+    },
+    {
+      name: "The Practitioner's Eye",
+      fit: "Best for flexing insider credibility on any single campaign.",
+      beats: [
+        ["What civilians see", "the campaign as a normal person experiences it."],
+        ["What you see", "3 things only someone who's sat in the brand-team chair would notice."],
+        ["The invisible decision", "the hardest internal call this work implies (budget shift, agency change, killed alternative)."],
+        ["The metric that matters", "what the team is actually being graded on — rarely what the press release says."],
+        ["The lesson", "one principle, stated like you'd tell a junior brand manager."]
+      ]
+    },
+    {
+      name: "The Symptom Diagnosis",
+      fit: "Best when a campaign feels like evidence of something bigger.",
+      beats: [
+        ["The symptom", "the campaign, presented as a data point rather than the story."],
+        ["The disease", "the underlying market pressure producing it (ingredient anxiety, retail media squeeze, AI search)."],
+        ["Second opinions", "two other symptoms of the same disease from different categories."],
+        ["Prognosis", "how this pressure reshapes briefs over the next year."],
+        ["Prescription", "what you'd do if you ran a brand exposed to it."]
+      ]
+    },
+    {
+      name: "The Receipt Check",
+      fit: "Best for revisiting a campaign 3–6 months later — nobody does this.",
+      beats: [
+        ["The promise", "what the brand and its agency claimed at launch (quote the press release)."],
+        ["The receipts", "what actually happened — search interest, shelf presence, follow-up work, silence."],
+        ["Kept or broken", "your honest scoring of promise vs. outcome."],
+        ["Why the gap", "the structural reason launches over-promise (award season, CMO tenure, agency PR)."],
+        ["The watchlist", "today's fresh launch you're filing away to receipt-check next quarter."]
+      ]
+    }
+  ];
+
+  const dealBody = document.getElementById("dealBody");
+  const dealBtn = document.getElementById("dealBtn");
+  const section = document.getElementById("structure");
+  let current = -1;
+
+  function deal() {
+    let next;
+    do { next = Math.floor(Math.random() * STRUCTURES.length); } while (next === current && STRUCTURES.length > 1);
+    current = next;
+    const s = STRUCTURES[current];
+    dealBody.innerHTML =
+      '<p class="structure-name">' + s.name + '</p>' +
+      '<p class="structure-fit">' + s.fit + '</p>' +
+      '<ol class="beats">' +
+      s.beats.map(function (b) { return '<li><span><b>' + b[0] + '</b> — ' + b[1] + '</span></li>'; }).join('') +
+      '</ol>';
+    section.classList.remove("dealing");
+    void section.offsetWidth;
+    section.classList.add("dealing");
+  }
+
+  dealBtn.addEventListener("click", deal);
+  deal();
+</script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+{
+ "date": "2026-09-13",
+ "edition": 42,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Legacy relaunch",
+    "hot": true
+   },
+   {
+    "label": "Shrinking growth pool",
+    "hot": false
+   },
+   {
+    "label": "Reformulation play",
+    "hot": false
+   }
+  ],
+  "headline": "Mr. Pibb didn't hire a single celebrity to become 2026's fastest-growing brand — it just added caffeine",
+  "summary": "Coca-Cola's late-2025 Mr. Pibb relaunch — more caffeine, a redesigned can, same 50-year-old name — just topped Morning Consult's 2026 Fastest Growing Brands report with an 11.2-point jump in purchase consideration, edging out Jimmy Dean and Snickers. The number that makes it a story: only 14% of the 1,101 brands Morning Consult tracks grew at all this year, down from 94% last year, and just 40 brands have grown every single year over five. Morning Consult's Bobby Blanchard put it plainly — \"the universe of brands that we can consider kind of shrinks because we have less money to play with\" — and most of what's left standing is old, established names, not new entrants.",
+  "why_it_matters": "When consumer wallets close this hard, growth stops being about bold new bets and starts being about which legacy SKU you can cheaply reformulate and repackage. Mr. Pibb spent nothing on a celebrity face — it spent on caffeine content and a can redesign — and still out-grew brands with nine-figure marketing budgets. That's a very different growth playbook than the one the Pattern Watch tally below has been logging for five weeks straight.",
+  "take_starter": "If \"relaunch what you already own\" is quietly outperforming \"hire someone famous\" in a down market, which legacy SKU in your own portfolio is the next Mr. Pibb — and what's stopping the team from greenlighting it?",
+  "url": "",
+  "brands": [
+   "Mr. Pibb",
+   "Coca-Cola",
+   "Morning Consult",
+   "Jimmy Dean",
+   "Snickers"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Portland Fire's mascot is a pink, glitter-breathing dragon — and the WNBA's next branding flex",
+   "summary": "Rose debuted via a scorch-marks-and-glitter scavenger hunt across Portland, with the expansion team's SVP defending the gender-coded color choice on purpose: \"just because it's the WNBA, doesn't mean pink is off-limits.\"",
+   "chip": {
+    "label": "New brand character",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/portland-fire-mascot-rose-dragon-wnba",
+   "brands": [
+    "Portland Fire",
+    "WNBA"
+   ]
+  },
+  {
+   "headline": "Le Creuset boldly goes where no Dutch oven has gone before",
+   "summary": "\"Cook Long and Prosper\" fuses the cookware brand's enamelware heritage with Star Trek's 60-year-old catchphrase — a straight nostalgia mashup with zero product-insight pretense.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/cook_long_and_prosper.php",
+   "brands": [
+    "Le Creuset",
+    "Star Trek"
+   ]
+  },
+  {
+   "headline": "Spoak tells you to \"Use Your Inside Voice\" with a butterfly-logo overhaul",
+   "summary": "Nimble's redesign swaps the interior-design platform's old mark for softer geometric symbolism, betting quieter self-expression reads better than the loud DTC-startup look it's leaving behind.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_spoak_by_nimble.php",
+   "brands": [
+    "Spoak",
+    "Nimble"
+   ]
+  },
+  {
+   "headline": "Warner Bros. Discovery bets Gen Z will watch a basketball tournament if it's on YouTube, not just TV",
+   "summary": "Two Team USA games got co-streamed live for the first time, with tune-in content built around Paige Bueckers, Angel Reese and Caitlin Clark's personalities rather than the matchup itself.",
+   "chip": {
+    "label": "Platform-native play",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/warner-bros-discovery-basketball-world-cup",
+   "brands": [
+    "Warner Bros. Discovery",
+    "YouTube",
+    "Team USA"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Amazon starts selling ChatGPT ads through its own ad platform",
+   "summary": "The U.S. pilot lets Amazon's DSP place ads inside ChatGPT responses for non-endemic advertisers, landing right as OpenAI's ad business crosses a $1 billion annualized revenue run rate.",
+   "chip": {
+    "label": "AI ad-tech land grab",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/amazon-pilots-ad-services-in-chatgpt-what-marketers-need-to-know/829945/",
+   "brands": [
+    "Amazon",
+    "ChatGPT",
+    "OpenAI"
+   ]
+  },
+  {
+   "headline": "Snapchat pitches holiday advertisers a half-day speed edge — while its ad-sales chief exits",
+   "summary": "The new Commerce Power Pack claims 37% higher third-party ROAS in testing, arriving the same week Snap swaps in Ronan Harris as chief commercial officer to replace the departing Ajit Mohan.",
+   "chip": {
+    "label": "Ad-platform shakeup",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/snapchat-promises-advertisers-faster-conversions-for-the-holidays/829965/",
+   "brands": [
+    "Snapchat"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in this week's ad roundup"
+   }
+  ],
+  "reading": "Second straight quiet morning for new celebrity centerpieces — today's real thread is heritage instead: a dragon mascot, a Star Trek Dutch-oven mashup and a fifty-year-old soda relaunch, all leaning on built-in nostalgia rather than a new famous face. Call it a weekend lull rather than a trend reversal — NFL Week 3 kicks off in hours, and that's historically when this tally reloads fastest."
+ },
+ "substack_prompt": "The Reformulation Play: Mr. Pibb didn't hire a single celebrity to become 2026's fastest-growing brand — it just added caffeine, redesigned the can, and let Morning Consult's numbers do the talking, in a year when only 14% of tracked brands grew at all. Argue whether \"relaunch what you already own\" is quietly becoming brand teams' safest growth lever now that consumer wallets are closing and celebrity price tags keep climbing — and name the next legacy SKU due for the same treatment. Timely because the report just dropped and nobody's connected it to the celebrity-fatigue story yet.",
+ "footer": {
+  "time_et": "06:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:15 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "9 items (Ad Age & The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-13-edition-042.html"
+}

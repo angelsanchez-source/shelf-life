@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-04",
+ "edition": 122,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Celebrity Centerpiece",
+    "hot": true
+   },
+   {
+    "label": "Brand Character",
+    "hot": false
+   },
+   {
+    "label": "IP Play",
+    "hot": false
+   }
+  ],
+  "headline": "Monopoly Go Didn't Rent Scarlett Johansson and Chris Evans's Fame — It Optioned Their Actual Friendship",
+  "summary": "Scopely just launched the biggest campaign in its history: a 30-video live-action series set in GoVille, the Monopoly Go universe, starring real-life friends Scarlett Johansson and Chris Evans as fictional landlord-and-tenant rivals, with Will Ferrell voicing Mr. Monopoly as the breathless narrator. The lead episode, \"The Rent Collector,\" has Evans buy up Johansson's block and jack her rent, then keep acquiring the Electric Company, Water Works and all four railroads while she vows payback. It's the deepest chapter yet of Scopely's \"Friendship Pays\" platform, teased in advance with a parody movie trailer, faux digital posters and its own dedicated Instagram account — treating a mobile game's marketing budget like a franchise rollout.",
+  "why_it_matters": "This isn't a celebrity cameo, it's a structural upgrade on one. Instead of paying two stars to show up, Scopely paid to dramatize something true about them — their real friendship — and now owns the fictional universe built on top of it as reusable IP. That's a direct escalation of the celebrity-centerpiece pattern this briefing has been tracking all week (Aflac's Affleck booking, Spotify's data-confession Wrapped ad), and it raises the bar from \"which famous face can we afford\" to \"which real relationship can we option.\"",
+  "take_starter": "If the trick only works because Johansson and Evans are actually friends, is this a repeatable platform or a one-time lightning strike dressed up as a \"platform\"?",
+  "url": "",
+  "brands": [
+   "Monopoly Go",
+   "Scopely",
+   "Instagram"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Disney's Super Bowl Rookie Class Includes a $500M Startup and a Pair of AR Glasses",
+   "summary": "Quince (fresh off a $500M raise), Listerine (recently sold in a $48.7B deal) and Snap's Specs AR glasses are confirmed among Disney's 18 first-time Super Bowl 61 advertisers, unveiled at a Dec. 1 New York press event.",
+   "chip": {
+    "label": "Category First",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/quince-listerine-snap-specs-super-bowl-ads/",
+   "brands": [
+    "Quince",
+    "Listerine",
+    "Snap",
+    "Disney",
+    "Super Bowl"
+   ]
+  },
+  {
+   "headline": "Abercrombie Cast Its Holiday Rom-Com Leads From a Real Off-Screen Couple",
+   "summary": "\"A Very Abercrombie Holiday\" stars Off Campus actors Mika Abdalla and Josh Heuston in a blizzard-crossed, three-minute rom-com, chasing Prime Video's third-biggest debut season ever and its core 18-34 female audience.",
+   "chip": {
+    "label": "Culture Tie-in",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
+   "brands": [
+    "Abercrombie & Fitch",
+    "Prime Video"
+   ]
+  },
+  {
+   "headline": "Reese's Wants You to Cut Down a Candy Tree Instead of a Real One",
+   "summary": "Saatchi & Saatchi NY and MiltonOne built a full \"Tree Farm\" platform around Reese's seasonal Peanut Butter Trees — two spots plus an episodic social series reframing the Christmas-tree ritual around candy.",
+   "chip": {
+    "label": "Tradition Remix",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/reeses-reimagines-christmas-traditions-with-peanut-butter-tree-farm/876208/",
+   "brands": [
+    "Reese's",
+    "Saatchi & Saatchi",
+    "MiltonOne"
+   ]
+  },
+  {
+   "headline": "Sally Beauty Is Riding Shotgun With Uber to Chase Younger, Cheaper-Minded Shoppers",
+   "summary": "Co-branded cars in LA hand out beauty swag, plus a nationwide $10-off-a-ride code, as Sally Beauty leans into value and convenience mid-refresh after a nearly flat fiscal year (+0.9% sales).",
+   "chip": {
+    "label": "Convenience Play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
+   "brands": [
+    "Sally Beauty",
+    "Uber"
+   ]
+  },
+  {
+   "headline": "Your Pet's DNA Company Now Has a \"Wrapped.\" So Does Your Notetaking App.",
+   "summary": "Embark's \"Our Year in Dogs,\" Granola's \"Crunched,\" plus YouTube, Waymo and Wikipedia have all cloned Spotify's year-end recap format — Strava's been running one for 13 years — testing how long the format's monoculture moment can survive this many copies.",
+   "chip": {
+    "label": "Data Diary Boom",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola",
+   "brands": [
+    "Embark",
+    "Granola",
+    "YouTube",
+    "Waymo",
+    "Wikipedia",
+    "Spotify",
+    "Strava"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "McCann Just Took BMW's Global Creative Business From Jung von Matt",
+   "summary": "Omnicom's McCann won BMW's global creative agency-of-record business after a lengthy review, inheriting a brand spending roughly $820M on media annually as profits have slid nearly 24% this year.",
+   "chip": {
+    "label": "Account Shakeup",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/mccann-takes-the-wheel-as-bmws-global-creative-agency/",
+   "brands": [
+    "McCann",
+    "BMW",
+    "Jung von Matt",
+    "Omnicom"
+   ]
+  },
+  {
+   "headline": "Tubi Is Back in the Super Bowl After Taking a Year Off",
+   "summary": "Fox's free streamer confirmed its return to Super Bowl 61 on ABC after a one-year hiatus, continuing its roughly every-other-year cadence with past spots from Mischief @ No Fixed Address.",
+   "chip": {
+    "label": "Media Buy",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/tubi-will-return-to-super-bowl-after-one-year-hiatus/",
+   "brands": [
+    "Tubi",
+    "Fox",
+    "ABC",
+    "Super Bowl",
+    "Mischief"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-11-26",
+    "brand": "Aflac",
+    "what": "reunites with Ben Affleck and his Artists Equity for \"High Stakes,\" casting the real Affleck to \"translate\" the Aflac Duck"
+   },
+   {
+    "date": "2026-11-27",
+    "brand": "DEC 1 — (none)",
+    "what": "zero new celebrity-centerpiece bookings for six straight days, the freeze running clean through Cyber Monday"
+   },
+   {
+    "date": "2026-12-02",
+    "brand": "Spotify",
+    "what": "first-ever global Wrapped ad puts Karol G, Don Toliver, Trueno and FC Barcelona front and center confessing their own listening data"
+   },
+   {
+    "date": "2026-12-02",
+    "brand": "Don Julio",
+    "what": "the diluted version of the same instinct: Lil Jon and Big Sean as talent cameo in a DoorDash gifting bit, not a persona-built campaign"
+   },
+   {
+    "date": "2026-12-03",
+    "brand": "Monopoly Go!",
+    "what": "Scopely casts real-life friends Scarlett Johansson and Chris Evans as fictional landlord/tenant rivals (Will Ferrell narrating as Mr. Monopoly) in \"The Rent Collector\" — the format's biggest, most expensive booking yet"
+   }
+  ],
+  "reading": "Three bookings in two days turns \"the freeze broke\" into a real run. But Monopoly Go's move is a different species from Spotify's or Don Julio's — it doesn't borrow a famous face, it options a real relationship and writes fiction on top of it. Harder to repeat (you need two famous friends willing to fake-feud on camera), but far stickier once it lands: owned IP instead of a one-off booking. Prediction: expect fewer straight cameos next and more brands trying to license real relationships — co-stars, rival athletes, business partners — as a renewable platform rather than a single ad buy."
+ },
+ "substack_prompt": "Write \"The Friendship Option\": Scopely didn't rent Scarlett Johansson and Chris Evans's fame, it optioned their real friendship and is now running it as a 30-episode platform it owns outright — a fundamentally different asset than Aflac's one-off Affleck booking or Don Julio's talent cameo, because a brand can keep remixing it long after the news cycle moves on. For a brand manager watching celebrity-deal costs climb every quarter, the real question isn't which famous face you can afford — it's whether you're renting a face for a quarter or optioning a relationship you can build on for years. Timely because Q1 pitch decks are already being built around \"the next Monopoly Go,\" and most will copy the casting, not the actual structural insight.",
+ "footer": {
+  "time_et": "06:05",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:05 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (3 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (4 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "4 sources (1 used; Brand New: 4 new logos found, none big enough to top today's slate; Marketing Brew: 1 trend story used; Ad Age + The Drum blocked 403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-12-04-edition-122.html"
+}

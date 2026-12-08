@@ -1,0 +1,233 @@
+{
+ "date": "2026-08-23",
+ "edition": 21,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Gaming activation",
+    "hot": true
+   },
+   {
+    "label": "Category convergence",
+    "hot": false
+   },
+   {
+    "label": "Luxury x Gen Z",
+    "hot": false
+   }
+  ],
+  "headline": "Jo Malone just dropped a $100 fragrance into a Fortnite battle royale — and it's the most normal thing a luxury brand has done all year",
+  "summary": "Jo Malone London's first-ever gaming activation isn't a branded island stunt — it's a limited-time minigame built inside Fortnite's Minigame Box PvP hub with creators Birdo and Dagwummy, designed around the British coastline mood of its new Sea Salt & Bergamot cologne. Players could drop into the experience through Aug. 24 via island code 8532-9413-6963, backed by creator livestreams and social content across TikTok, Instagram and Fortnite itself. The stated goal, per the brand: reach \"consumers who may not encounter the brand on more traditional social media platforms\" — which is 2026 for \"we need Gen Z and we know they're not at the department store counter.\"",
+  "why_it_matters": "Luxury beauty has spent years treating gaming as beneath the category — too downmarket, too gamer-coded, too far from the marble countertop. Jo Malone just quietly ended that hesitation. When a 30-year-old British heritage perfumer goes looking for its next customer inside a battle royale island code instead of a glossy magazine spread, that's not a stunt, it's a concession: the department-store discovery model is broken for anyone under 25, and gaming is the new sampling counter.",
+  "take_starter": "If Fortnite is now safe ground for a heritage fragrance house, which luxury category holds out longest against gaming — and what do they lose by waiting versus what Jo Malone just risked by going first?",
+  "url": "",
+  "brands": [
+   "Jo Malone London",
+   "Fortnite"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Nuuly ditches the omnichannel playbook for a 12-part dating microdrama",
+   "summary": "\"Heart on My Sleeve\" follows actor Wally Baram through failed dates in rented outfits, dropping in three-episode batches on TikTok, Reels and Shorts through Aug. 25 — because, per Nuuly's creative director, \"advertising now makes it really congested.\"",
+   "chip": {
+    "label": "Content-not-ads play",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/why-nuuly-is-betting-on-a-microdrama-for-its-social-first-fall-campaign/828301/",
+   "brands": [
+    "Nuuly"
+   ]
+  },
+  {
+   "headline": "Newman's Own bets millennials will buy nostalgia with a purpose chaser",
+   "summary": "New CMO Mark Anthony Edmonson refreshes packaging around \"Great Ingredients. Greater Purpose,\" leaning on $600M+ in charitable giving since 1982 to turn childhood-pantry familiarity into a values pitch for shoppers who never met Paul Newman.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/newmans-own-bets-on-its-purpose-driven-heritage-to-engage-millennials/828148/",
+   "brands": [
+    "Newman's Own"
+   ]
+  },
+  {
+   "headline": "K18 rolls a 150-pound hairball through Manhattan to sell an anti-hair-loss serum",
+   "summary": "161 billion strands of real salon hair — the math of what NYC could theoretically save with FutureIQ serum — got pushed by hand from Midtown to a Sephora pop-up, because the CMO wanted a \"wait, is this actually real?\" moment in an age of AI-skeptical consumers.",
+   "chip": {
+    "label": "Trust-building stunt",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/k18-tumblehair-hairball-activation-ooh-strategy",
+   "brands": [
+    "K18",
+    "Sephora"
+   ]
+  },
+  {
+   "headline": "Apple lets a MacBook narrate its own TikTok series",
+   "summary": "The point-of-view series hands storytelling duty to the product itself rather than a celebrity or a customer, part of Adweek's latest \"Ads of the Week\" haul alongside Dunkin', Coca-Cola and Disney.",
+   "chip": {
+    "label": "New brand character",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-dunkin-to-verizon/",
+   "brands": [
+    "Apple",
+    "Dunkin'",
+    "Coca-Cola",
+    "Disney"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Walmart Connect grows 43% as retail media keeps eating the ad budget",
+   "summary": "Walmart's global ad revenue rose 38% year over year in Q2, with retail-media arm Walmart Connect up 43% excluding Vizio — another quarter of the ad dollars migrating from agencies straight to the shelf.",
+   "chip": {
+    "label": "Retail media surge",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-8-commerce-moves-from-target-citi-klarna-and-more/",
+   "brands": [
+    "Walmart",
+    "Walmart Connect",
+    "Vizio"
+   ]
+  },
+  {
+   "headline": "Omnicom quietly outsources the team that built its flagship AI platform",
+   "summary": "At least 468 engineers and product staff behind Omni — the AI system Omnicom showcased as central to its future at CES in January — get transferred to contractor Endava, plus 50 additional layoffs in the Omni Platforms division.",
+   "chip": {
+    "label": "AI walkback",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/exclusive-omnicom-offloads-hundreds-of-staffers-who-built-its-ai-platform-to-third-party-contractor/",
+   "brands": [
+    "Omnicom",
+    "Endava"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   }
+  ],
+  "reading": "Second quiet day in a row for the celebrity tally — but not for brand storytelling generally. Nuuly's microdrama today follows Gap's content-studio hire from Thursday: two data points for a rival pattern where brands build the show themselves instead of renting a famous face to stand in front of the camera. If a third brand launches an owned-content series this week, that becomes tomorrow's tally, not this one."
+ },
+ "substack_prompt": "\"Brands Are Becoming Studios, Not Advertisers.\" Three unrelated brands, same week, same underlying move: Jo Malone built a playable minigame instead of buying media, Nuuly built a 12-episode drama instead of a hero spot, and Apple let a MacBook narrate its own TikTok series instead of casting a spokesperson. None of these are \"ads\" in the traditional sense — they're owned entertainment products with a brand attached. Use The Trend Triangulation structure: name the pattern in your first two lines, run Exhibit A/B/C on each brand, then argue why now (ad fatigue plus platform algorithms rewarding native-feeling content over polished spots) and who's next to make the leap. Timely because Nuuly's own creative director just said the quiet part out loud — \"advertising now makes it really congested\" — which is as close to an industry confession as you'll get this year.",
+ "footer": {
+  "time_et": "10:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "10:10 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "1 used — Brand New scanned (6 items, none brand-strategy scale); Marketing Brew scanned (K18 used); Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-23-edition-021.html"
+}

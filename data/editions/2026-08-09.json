@@ -1,0 +1,162 @@
+{
+ "date": "2026-08-09",
+ "edition": 7,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Turnaround marketing",
+    "hot": true
+   },
+   {
+    "label": "CMO exit",
+    "hot": false
+   },
+   {
+    "label": "Mass marketing revival",
+    "hot": false
+   }
+  ],
+  "headline": "Papa Johns fires its playbook, not just its CMO",
+  "summary": "Jenna Bromberg — the CMO who bought Papa Johns four billion earned-media impressions with a Toy Story 5 tie-in — is out, replaced by Chris Lyn-Sue, a Popeyes/RBI/Bacardi veteran who already did a stint as interim CMO. The name change is the small story. The real one: North American comp sales just fell 8.3%, and CEO Todd Penegor's answer is a hard pivot away from micro-targeted digital toward \"broad national awareness\" — expanded marketing co-ops in most U.S. markets, a new dedicated field-marketing team, mass reach over precision. It lands the same week Kraft Heinz confirmed it's dumping another $100M into media chasing its own \"green shoots.\"",
+  "why_it_matters": "See Pattern Watch: two legacy brands, same week, reaching for the checkbook instead of a new idea the moment growth stalls. When performance marketing stops performing, the fallback is apparently the oldest lever in the drawer — spend more, broader.",
+  "take_starter": "When comps are falling, is \"more mass marketing\" a strategy, or an admission that three years of hyper-targeted digital never actually built the brand?",
+  "url": "",
+  "brands": [
+   "Papa Johns",
+   "Kraft Heinz"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Kraft Heinz throws another $100M at a turnaround it's not sure is working yet",
+   "summary": "Executives cite \"green shoots\" from higher-impact media buys and stronger creative on its core brands — the polite way of saying the last round of spend wasn't enough.",
+   "chip": {
+    "label": "Turnaround spend",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/kraft-heinz-zeroes-in-on-marketing-as-it-pours-another-100m-into-turnaroun/827183/",
+   "brands": [
+    "Kraft Heinz"
+   ]
+  },
+  {
+   "headline": "Eli Lilly borrows Candace Parker's whistle to sell women's health",
+   "summary": "The pharma giant teams with Amazon Ads and WNBA on Prime for a spot fronted by the league's breakout analyst, riding women's sports' hottest media real estate.",
+   "chip": {
+    "label": "Women's sports play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/lillys-womens-sports-push-gets-assist-from-wnba-on-prime-campaign/827059/",
+   "brands": [
+    "Eli Lilly",
+    "Amazon Ads",
+    "WNBA"
+   ]
+  },
+  {
+   "headline": "Tracee Ellis Ross proves you can out-culture a beauty budget",
+   "summary": "A sitcom-style ad strategy — including a Girlfriends reunion cameo — turned Pattern Beauty into 50M impressions and 200% site-traffic growth without buying its way in.",
+   "chip": {
+    "label": "Founder brand",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/how-tracee-ellis-ross-built-a-beauty-brand-that-became-a-cultural-movement/",
+   "brands": [
+    "Pattern Beauty"
+   ]
+  },
+  {
+   "headline": "Disney hands TikTok the keys to its fandoms",
+   "summary": "A new content-sharing partnership leans on creators to keep franchise fandom alive on the platform where the audience already lives, instead of fighting to pull them elsewhere.",
+   "chip": {
+    "label": "Platform partnership",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/disney-tiktok-partner-on-content-sharing-as-creators-fuel-fandom/827054/",
+   "brands": [
+    "Disney",
+    "TikTok"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Nielsen buys DoubleVerify for $2.15B, and \"independent\" adtech gets a little more extinct",
+   "summary": "The measurement giant absorbs one of the category's last neutral verification players, extending a consolidation wave that's already got advertisers nervous.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/nielsen-acquires-doubleverify-to-link-ad-verification-audience-measurement/827319/",
+   "brands": [
+    "Nielsen",
+    "DoubleVerify"
+   ]
+  },
+  {
+   "headline": "Omnicom lands the Ozempic account, because of course it does",
+   "summary": "The holding co. wins the U.S. media business for Novo Nordisk's blockbuster GLP-1 franchise — one of the category's biggest prizes currently up for grabs.",
+   "chip": {
+    "label": "Account win",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/omnicom-wins-us-media-account-for-ozempic-and-wegovy-maker-novo-nordisk/",
+   "brands": [
+    "Omnicom",
+    "Novo Nordisk",
+    "Ozempic"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "New tally: the panic-spend turnaround",
+  "tracks": "Legacy brands under sales pressure reaching for bigger marketing budgets and new CMOs instead of new positioning. Retiring the heritage-rewind tally after a quiet weekend for archive-raids — but two turnaround brands doubled down on spend within a day of each other.",
+  "tally": [
+   {
+    "date": "2026-08-06",
+    "brand": "Kraft Heinz",
+    "what": "pours nearly $100M more into marketing chasing \"green shoots\" in a stalled U.S. business"
+   },
+   {
+    "date": "2026-08-06",
+    "brand": "Papa Johns",
+    "what": "ousts its CMO, pivots to mass marketing and field teams after an 8.3% N.A. comp-sales decline"
+   }
+  ],
+  "reading": "it's the mirror image of Foot Locker's move to reach backward into the archive — this is reaching forward with the checkbook. Both are what a brand does when it doesn't have a new idea and the board wants a slide by Friday. Prediction: expect a CPG or QSR earnings call this month to announce a similar \"stepped-up marketing investment\" line, with a quiet CMO change attached."
+ },
+ "substack_prompt": "\"Money vs. Memory: The Two Turnaround Playbooks.\" Foot Locker and Goldfish dug into their own archives this week; Papa Johns and Kraft Heinz opened their wallets instead. Use the Head-to-Head structure to pit \"the nostalgia defense\" against \"the panic-spend defense\" as competing answers to the same underlying problem — a stalled brand — and call which one actually works, and for whom. It's timely because you have two clean, contemporaneous examples of each strategy from the same 72 hours to score against each other.",
+ "footer": {
+  "time_et": "06:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:15 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "7 items — Ad Age, The Drum blocked (403); Brand New quiet since Fri"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-09-edition-007.html"
+}

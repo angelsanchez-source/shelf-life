@@ -1,0 +1,296 @@
+{
+ "date": "2026-09-05",
+ "edition": 34,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Identity overhaul",
+    "hot": false
+   },
+   {
+    "label": "New C-suite seat",
+    "hot": false
+   },
+   {
+    "label": "Post-Pizza Hut reset",
+    "hot": false
+   }
+  ],
+  "headline": "KFC hires a brand cop to keep its own identity overhaul from going sideways",
+  "summary": "KFC has named Amy Ellis Durini — a Yum Brands veteran who's been CMO and chief strategy officer of Taco Bell's international business since 2021, with eight-plus years in KFC international roles before that — to the newly created post of Global Chief Brand Officer, effective Nov. 1. She'll report to KFC global CEO Scott Mezvinsky and own brand strategy, loyalty, retail and new-concept development, working alongside market-level CMOs. The role exists because of what's already underway: KFC quietly unveiled a new global identity in June, refreshing the Colonel, redesigning stores and pushing the menu toward boneless chicken, beverages and dipping sauces off the \"Saucy\" concept — a rollout global CMO Valerie Kubizniak has been steering. The timing lines up with Yum Brands having just completed the sale of Pizza Hut, freeing the parent company to concentrate attention on its remaining crown jewel.",
+  "why_it_matters": "Creating a brand-only C-suite seat mid-rollout is a tell: keeping \"the Colonel\" consistent across dozens of markets while local teams chase local wins is exactly the kind of tension a matrixed CMO structure struggles to referee. Expect more multi-market legacy chains to split brand governance from marketing execution the moment a global refresh outgrows one CMO's bandwidth — especially once a parent company sheds a sibling brand and needs the flagship to carry more weight.",
+  "take_starter": "Durini reports to the CEO, not through Kubizniak, the CMO who's been running the overhaul since June. What does that org chart actually say about how the identity refresh has been landing market to market so far?",
+  "url": "",
+  "brands": [
+   "KFC",
+   "Yum Brands",
+   "Taco Bell",
+   "Pizza Hut"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Snickers tells your glitchy AI chatbot it's not itself when it's hungry",
+   "summary": "The 47-year-old \"You're Not You When You're Hungry\" platform gets an AI-era spin, suggesting underperforming chatbots just need a snack.",
+   "chip": {
+    "label": "Legacy platform, new punchline",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-hersheys-to-cheez-it/",
+   "brands": [
+    "Snickers"
+   ]
+  },
+  {
+   "headline": "Cheez-It moves the sports-bar debate onto your couch",
+   "summary": "New creative brings game-day \"hot takes\" commentary energy home just as college football season ramps up.",
+   "chip": {
+    "label": "Fandom content",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-hersheys-to-cheez-it/",
+   "brands": [
+    "Cheez-It"
+   ]
+  },
+  {
+   "headline": "Allstate bets your game-day superstitions are worth insuring",
+   "summary": "New spot leans into the rituals fans swear keep their team winning — good-natured proof that \"protection\" can stretch to cover jinxes.",
+   "chip": {
+    "label": "Fandom insight",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-hersheys-to-cheez-it/",
+   "brands": [
+    "Allstate"
+   ]
+  },
+  {
+   "headline": "LA Galaxy had zero players at the World Cup — and marketed the summer anyway",
+   "summary": "No roster presence at the tournament didn't stop the club from building a content push around it, betting fandom doesn't require a jersey on the pitch.",
+   "chip": {
+    "label": "Newsjacking",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/la-galaxy-world-cup-mls",
+   "brands": [
+    "LA Galaxy",
+    "World Cup"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Stellantis loses the marketer who gave it its best Super Bowl ads",
+   "summary": "Olivier Francois steps down as Fiat CEO and Stellantis CMO; Arnaud Belloni, back from a stint at Renault after 16 years running the automaker's European nameplates, picks up part of the brief.",
+   "chip": {
+    "label": "Leadership exit",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/8-marketer-moves-to-know-this-week-stellantis-kfc-cleveland-clinic-and-more/",
+   "brands": [
+    "Stellantis",
+    "Fiat",
+    "Renault"
+   ]
+  },
+  {
+   "headline": "The Trade Desk cuts 15% of staff after a rough Q2",
+   "summary": "The adtech giant trims headcount following a lackluster quarter — a gut check for the programmatic pipes brands buy media through.",
+   "chip": {
+    "label": "Adtech correction",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/programmatic/the-trade-desk-sheds-15-of-staff-on-heels-of-lackluster-q2-showing/",
+   "brands": [
+    "The Trade Desk"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   }
+  ],
+  "reading": "First blank morning since we started counting — nothing new clears the bar today, tally holds at 29. Read that as the trade calendar going quiet for the weekend, not the pattern breaking: expect a Monday pile-up as everything embargoed for Labor Day weekend lands at once."
+ },
+ "substack_prompt": "The Brand Officer Autopsy: KFC just created a Global Chief Brand Officer role — one that didn't exist yesterday — five months after quietly launching a global identity overhaul under its existing CMO. Map out what a \"chief brand officer\" does that a \"chief marketing officer\" structurally can't, using KFC's new org chart as your case study, and predict which other multi-market legacy brand names this title next. Timely because the appointment has a hard start date (Nov. 1), which means you can put a marker down now on whether the Colonel gets more consistent by year-end — and check the receipts later.",
+ "footer": {
+  "time_et": "06:10",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:10 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "5 items (Brand New on break; AdAge/TheDrum blocked)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-05-edition-034.html"
+}

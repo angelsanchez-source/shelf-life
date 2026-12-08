@@ -257,6 +257,7 @@
   .hitline p { margin: 0 0 7px; font-size: 14px; color: var(--ink-soft); }
   .hitline .where { font-family: "SF Mono", Menlo, monospace; font-size: 11px; color: var(--leaf); text-decoration: none; }
   .hitline .where:hover, .hitline .where:focus-visible { text-decoration: underline; }
+  .hitline .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
   .brands { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0; padding: 0; list-style: none; }
   .brands li { margin: 0; }
   .brands button {
@@ -332,6 +333,17 @@
   var stories = [];
   var ready = false;
 
+  // Lowercase, split on punctuation, pad with spaces. Terms are then matched
+  // at word starts only: typing "ulta" must not hit "consultancy", but
+  // typing "nost" should still reach "nostalgia play".
+  function norm(s) {
+    return " " + String(s == null ? "" : s)
+      .toLowerCase()
+      .replace(/[^a-z0-9&+']+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim() + " ";
+  }
+
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -342,6 +354,17 @@
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) {
       stories = (data && data.stories) || [];
+      // Built here rather than shipped: see the note in build.py build_index.
+      for (var i = 0; i < stories.length; i++) {
+        var s = stories[i];
+        s.haystack = norm([
+          s.headline, s.summary,
+          (s.brands || []).join(" "),
+          (s.chips || []).map(function (c) { return c.label; }).join(" "),
+          s.section, s.date_label
+        ].join(" "));
+        s.brandhay = norm((s.brands || []).join(" "));
+      }
       ready = true;
       if (q.value.trim()) { run(); }
     })
@@ -352,12 +375,11 @@
   function score(story, terms) {
     var hay = story.haystack;
     for (var i = 0; i < terms.length; i++) {
-      if (hay.indexOf(terms[i]) === -1) { return 0; }
+      if (hay.indexOf(" " + terms[i]) === -1) { return 0; }
     }
     var brandHit = 0;
-    var brands = (story.brands || []).join(" ").toLowerCase();
     for (var j = 0; j < terms.length; j++) {
-      if (brands.indexOf(terms[j]) !== -1) { brandHit = 1; break; }
+      if (story.brandhay.indexOf(" " + terms[j]) !== -1) { brandHit = 1; break; }
     }
     return 1 + brandHit;
   }
@@ -379,7 +401,7 @@
         "<span>" + esc(s.section) + "</span>" + brands + "</div>" +
         "<h4>" + esc(s.headline) + "</h4>" +
         (s.summary ? "<p>" + esc(s.summary) + "</p>" : "") +
-        '<div class="row-ed chips" style="padding:0;border:none">' + chips +
+        '<div class="chips">' + chips +
         ' <a class="where" href="editions/' + esc(s.date) + '.html">read that edition ↗</a>' +
         (s.url ? ' <a class="where" href="' + esc(s.url) + '" rel="noopener nofollow">source ↗</a>' : "") +
         "</div></article>";
@@ -396,7 +418,7 @@
       return;
     }
     if (!ready) { meta.textContent = "Loading the index…"; return; }
-    var terms = raw.split(/\s+/).filter(Boolean);
+    var terms = norm(raw).split(" ").filter(Boolean);
     var matches = [];
     for (var i = 0; i < stories.length; i++) {
       var s = score(stories[i], terms);

@@ -1,0 +1,168 @@
+{
+ "date": "2026-08-07",
+ "edition": 5,
+ "read_time_min": 7,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Pharma marketing",
+    "hot": true
+   },
+   {
+    "label": "Women's sports",
+    "hot": false
+   },
+   {
+    "label": "Athlete partnership",
+    "hot": false
+   }
+  ],
+  "headline": "Eli Lilly benches the clinical pitch and drafts a WNBA legend instead",
+  "summary": "Lilly partnered with Amazon Ads to run a 30-second spot starring Candace Parker during a July 30 WNBA-on-Prime doubleheader — no drug name, no side-effect scroll, just Parker cycling through her real post-playing roles (wife, mother, team president, owner, broadcast analyst, trailblazer) while Lilly's line lands: health belongs in every one of them. It's the 150-year-old pharma giant's first real swing at culture marketing instead of category marketing.",
+  "why_it_matters": "The GLP-1 category is drowning in direct-response ads and mandatory disclaimers; Lilly stepping outside the drug-name framework and into a live sports broadcast — while Prime's WNBA rights, NWSL expansion and this summer's Women's World Cup coverage are all driving up women's-sports ad value — is pharma borrowing a lifestyle-brand playbook beer and QSR have run for decades. It also reads as a hedge: if DTC drug-ad rules tighten, cultural equity built independent of a SKU is the thing regulators can't touch.",
+  "take_starter": "When a pharma company advertises like a sneaker brand, is it actually building trust — or just renting an audience's credibility it hasn't earned yet?",
+  "url": "",
+  "brands": [
+   "Eli Lilly",
+   "Amazon Ads",
+   "WNBA"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Papa Johns swaps its CMO and its whole playbook in the same week",
+   "summary": "Jenna Bromberg is out after 20 months; Chris Lyn-Sue (ex-Popeyes/RBI) steps up and immediately pivots the chain back to mass-reach national advertising after North American comps fell 8.3% in Q2.",
+   "chip": {
+    "label": "Turnaround bet",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/papa-johns-changes-cmo-role-ramps-up-mass-marketing-amid-struggles/827203/",
+   "brands": [
+    "Papa Johns"
+   ]
+  },
+  {
+   "headline": "Kraft Heinz throws another $100M at marketing and dares the turnaround to fail",
+   "summary": "Marketing climbs to at least 6% of net sales, concentrated on fewer big bets — a five-year NFL deal, a new Disney tie-up — while \"It Has to Be Heinz\" and \"Really Philly Good\" do the equity-building.",
+   "chip": {
+    "label": "Turnaround bet",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/kraft-heinz-zeroes-in-on-marketing-as-it-pours-another-100m-into-turnaroun/827183/",
+   "brands": [
+    "Kraft Heinz",
+    "NFL",
+    "Disney"
+   ]
+  },
+  {
+   "headline": "TBWA rebrands itself — in-house, on purpose, kind of unhinged",
+   "summary": "The agency ditched an outside shop and designed its own identity internally: a grunge, hand-drawn monogram built around a yellow slash, filed under the cheeky line \"New Phone, Who Dis'rupt?\"",
+   "chip": {
+    "label": "Agency rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_tbwa_done_in_house.php",
+   "brands": [
+    "TBWA"
+   ]
+  },
+  {
+   "headline": "Fossil lets AI pick its watch buyers — and blows past its own goal by 4x",
+   "summary": "An airport and in-flight targeting push sorted travelers into three buyer profiles, landing 58.8M impressions against a 14.7M goal, with in-flight Wi-Fi clicks topping 50% CTR.",
+   "chip": {
+    "label": "AI targeting",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/fossil-ads-using-ai-to-identify-target-profiles-earn-588m-impressions/827148/",
+   "brands": [
+    "Fossil"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Omnicom pries Ozempic's ad dollars away from WPP",
+   "summary": "Omnicom won Novo Nordisk's $520M U.S. media account (part of a $618M global prize), unseating incumbent WPP as the GLP-1 maker looks to \"scale consumer-focused strategies.\"",
+   "chip": {
+    "label": "Account win",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/omnicom-wins-us-media-account-for-ozempic-and-wegovy-maker-novo-nordisk/",
+   "brands": [
+    "Omnicom",
+    "Novo Nordisk",
+    "WPP",
+    "Ozempic"
+   ]
+  },
+  {
+   "headline": "Nielsen buys its way into knowing if your ads actually ran",
+   "summary": "Nielsen is acquiring ad-verification player DoubleVerify for $2.15B cash — a 30% premium — pushing the ratings giant beyond TV measurement into digital brand-safety and verification.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/nielsen-to-buy-doubleverify-for-215b-cash/",
+   "brands": [
+    "Nielsen",
+    "DoubleVerify"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the creator hand-off",
+  "tracks": "Brands moving past sponsoring creators to handing them the actual media plan — IP, activation dollars, reach.",
+  "tally": [
+   {
+    "date": "2026-08-06",
+    "brand": "Disney",
+    "what": "TikTok Creator Ambassador Program opens the Marvel/Star Wars/Pixar vault to fan creators"
+   },
+   {
+    "date": "2026-08-06",
+    "brand": "Unilever",
+    "what": "50,000+ creators activated across 35 brands, 120+ markets, for its World Cup push"
+   },
+   {
+    "date": "2026-08-06",
+    "brand": "Adweek (trade press)",
+    "what": "names it outright — \"Creators Are Quietly Becoming Media Conglomerates\""
+   }
+  ],
+  "reading": "quiet morning for the pattern — no new hand-offs surfaced, and one quiet day isn't a reversal. Today's bigger story was struggling brands (Papa Johns, Kraft Heinz) reinvesting in old-fashioned mass reach instead, which is almost the opposite instinct. Watching to see which impulse wins the quarter. Prediction stands: a platform-level creator program lands before Labor Day."
+ },
+ "substack_prompt": "\"Two Struggling Food Brands, One Instinct: Spend More.\" Papa Johns and Kraft Heinz both hit rough patches this quarter — and both responded not by pulling back but by pouring more into marketing, betting on mass reach and fewer, bigger partnerships over targeted spend. Use the Head-to-Head structure: same underlying strategy, different execution, different brand histories. It's timely because both bets landed on the same news morning, which means you get a real natural experiment you can go back and grade in six months.",
+ "footer": {
+  "time_et": "06:18",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:18 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "25 items — Ad Age, The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-07-edition-005.html"
+}

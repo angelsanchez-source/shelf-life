@@ -1,0 +1,167 @@
+{
+ "date": "2026-08-10",
+ "edition": 8,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Creator-led stunt",
+    "hot": true
+   },
+   {
+    "label": "Taboo commerce",
+    "hot": false
+   },
+   {
+    "label": "Category reframe",
+    "hot": false
+   }
+  ],
+  "headline": "DoorDash builds an entire store out of your most embarrassing purchases",
+  "summary": "DoorDash launched CringeMart, a dedicated in-app hub that collects everything you don't want to be seen buying — hemorrhoid cream, plungers, sexual wellness products — in one checkout-free, judgment-free spot. Creative studio Loop built a five-episode hidden-camera series fronted by creator Tana Mongeau, where actors are \"caught\" mid-awkward-purchase by real shoppers before DoorDash swoops in as the fix. Backing it up: OOH billboards in LA and New York running real-time purchase counters (a condom sold \"every 37 seconds,\" per DoorDash's own data). Zaria Parvez, DoorDash's head of social, put it plainly: \"DoorDash almost feels like the solution to avoid that moment and avoid that cringe… an actual, practical use case.\"",
+  "why_it_matters": "It's the sharpest version of a move four brands ran this week (see Pattern Watch): hire one instantly-legible face and let them carry the whole campaign. The difference is DoorDash didn't just rent Mongeau's fame — it built the insight around a real, permanent shopping behavior (nobody wants to be seen buying lube at CVS), which is a much harder thing to copy than a celebrity booking.",
+  "take_starter": "Is \"we remove the embarrassment\" a positioning DoorDash can actually own for the long haul, or is CringeMart a brilliant one-quarter stunt that quietly folds back into the regular app once the billboards come down?",
+  "url": "",
+  "brands": [
+   "DoorDash",
+   "Loop"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "ESPN hands its NFL hype machine to the guy who yells about the Ravens",
+   "summary": "\"Football's On\" puts comedian Stavros \"Stavvy\" Halkias front and center to sell ESPN's football-season lineup ahead of the network's first Super Bowl year.",
+   "chip": {
+    "label": "Stunt hire",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/convergent-tv/espn-and-stavvy-want-you-to-know-footballs-on-in-new-campaign/",
+   "brands": [
+    "ESPN",
+    "NFL"
+   ]
+  },
+  {
+   "headline": "Kalshi bets a surreal Timothée Chalamet spot is worth more than a media plan",
+   "summary": "The prediction-market upstart's Chalamet-fronted ad was named Ad Age's Most Effective Ad of the week — pure star wattage doing the positioning work.",
+   "chip": {
+    "label": "Surreal cameo",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-9-campaigns-that-caught-our-eye-from-heineken-to-goldfish/",
+   "brands": [
+    "Kalshi"
+   ]
+  },
+  {
+   "headline": "Old Navy zips Cardi B into its fall denim story",
+   "summary": "The retailer's new denim push casts Cardi B as the face of the season, leaning on her persona to do the heavy lifting over product storytelling.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-9-campaigns-that-caught-our-eye-from-heineken-to-goldfish/",
+   "brands": [
+    "Old Navy"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Walmart's Sparky and Amazon's Alexa turn AI chat into the newest ad channel",
+   "summary": "Shoppers using Walmart's Sparky assistant spend 35% more on average — retailers are quietly turning conversational AI into a new, ownable piece of shelf space brands will have to pay to be found on.",
+   "chip": {
+    "label": "Retail media",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/how-ai-assistants-are-driving-sales-for-6-big-retailers/",
+   "brands": [
+    "Walmart",
+    "Amazon"
+   ]
+  },
+  {
+   "headline": "Paramount's WBD merger drags into 2027 as the CNN fight racks up $650M a quarter",
+   "summary": "David Ellison says CNN ownership concerns, not antitrust, are really behind the lawsuits delaying the deal — now pushed to a March 2027 trial.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/tvnewser/ticker-david-ellison-believes-cnn-plays-a-role-in-paramount-wbd-merger-delay/",
+   "brands": [
+    "Paramount",
+    "Warner Bros. Discovery"
+   ]
+  },
+  {
+   "headline": "Super Bowl ad inventory is already sold out",
+   "summary": "The biggest ad buy on the calendar is spoken for well ahead of kickoff — a reminder of how far upstream brand budgets now have to plan.",
+   "chip": {
+    "label": "Media scarcity",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/super-bowl-ads-disney-espn",
+   "brands": []
+  }
+ ],
+ "pattern": {
+  "name": "New tally: the celebrity centerpiece",
+  "tracks": "Retiring the panic-spend-turnaround tally after a quiet stretch — no new entries since Kraft Heinz and Papa Johns. In its place: four brands, four categories, one identical move this week — hire a single famous face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   }
+  ],
+  "reading": "with organic reach cratering and feeds flooded with AI-generated filler, a real, recognizable human face has become the fastest way to stop the scroll — casting is standing in for insight. Prediction: at least one of these backfires within the quarter when the takeaway is \"great ad for [celebrity],\" not \"great ad for the brand.\""
+ },
+ "substack_prompt": "\"The Celebrity Centerpiece Economy.\" You've got four clean exhibits from the same 48 hours — DoorDash/Tana Mongeau, ESPN/Stavvy, Kalshi/Chalamet, Old Navy/Cardi B — spanning delivery, sports media, fintech, and retail. Use the Trend Triangulation structure to name the pattern, walk the exhibits, explain why attention scarcity is pushing every brief toward \"cast a face\" over \"find an insight,\" predict which category runs this play next, and give your verdict on when borrowed fame builds the brand versus when it just rents the moment.",
+ "footer": {
+  "time_et": "06:20",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:20 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — all previously featured"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 5 new used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "4 items — 2 used from Marketing Brew; Brand New quiet since Aug 7; Ad Age, The Drum blocked/unreadable"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-10-edition-008.html"
+}

@@ -1,0 +1,265 @@
+{
+ "date": "2026-08-31",
+ "edition": 29,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "CMO poach",
+    "hot": true
+   },
+   {
+    "label": "QSR marketing war",
+    "hot": false
+   },
+   {
+    "label": "Leadership shakeup",
+    "hot": false
+   }
+  ],
+  "headline": "Wendy's just hired McDonald's own former CMO — and that's the real story, not the org chart",
+  "summary": "Tariq Hassan, who ran marketing for McDonald's until he exited in January 2025, has resurfaced as Wendy's new chief marketing and customer growth officer. It's not a lateral move between neutral categories — it's a direct rival hiring the person who spent years shaping the marketing playbook of the QSR category leader, at a moment when value-menu wars, AI-drive-thru bets and culture-war ad backlash are all live fronts for fast food.",
+  "why_it_matters": "Talent raids between direct competitors are a much louder signal than a typical CMO hire: they telegraph exactly which playbook the hiring brand wants to run, and which one it thinks is winning. Wendy's has built its identity on scrappy social-first jabs at McDonald's for years — hiring the architect of the other side's marketing is the brand-strategy equivalent of poaching a rival's head coach.",
+  "take_starter": "When a challenger brand hires the category leader's own former CMO, is it buying proven playbooks or importing someone else's blind spots — and how would you tell the difference from the outside in six months?",
+  "url": "",
+  "brands": [
+   "Wendy's",
+   "McDonald's"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Beefeater sends Jamiroquai's Jay Kay back into \"Virtual Insanity\" — for a gin with no alcohol in it",
+   "summary": "Lucky Generals and directors Julien Martorell and Quentin Garabedian rebuild the 1990s video's moving-floor room into a whole complex — gym, sauna, nightclub — shot practically, no CGI, to sell Beefeater 0.0 under the line \"Get More with 0.0.\"",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/campaign-trail-beefeater-revisits-jamiroquai-video-for-zero-proof-gin/828914/",
+   "brands": [
+    "Beefeater",
+    "Lucky Generals"
+   ]
+  },
+  {
+   "headline": "SC Johnson pulls a toy exec into the cleaning aisle to run Method and Mrs. Meyer's",
+   "summary": "Lisa McKnight, formerly Mattel's chief brand and commercial officer, becomes CEO of SC Johnson's lifestyle brands division — a cross-category bet that brand-building instincts travel further than category expertise.",
+   "chip": {
+    "label": "Cross-category poach",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/8-marketer-moves-to-know-this-week-wendys-skims-kohls-and-more/",
+   "brands": [
+    "SC Johnson",
+    "Mattel",
+    "Method",
+    "Mrs. Meyer's"
+   ]
+  },
+  {
+   "headline": "Old Navy stops chasing traffic and rebrands itself \"a denim destination\"",
+   "summary": "After a Q2 comp-sales slide to $2.1B and a CEO change, new leadership under Richard Dickson is narrowing the story: denim outperformed all summer, so denim becomes the whole positioning, not just a product line.",
+   "chip": {
+    "label": "Category repositioning",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/old-navy-is-rewiring-its-marketing-strategy-after-summer-traffic-bust/829053/",
+   "brands": [
+    "Old Navy"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Meta pays $18B to make its teen-safety lawsuit go away",
+   "summary": "29 state AGs get a settlement that forces two-hour daily limits, nighttime blocking and algorithmic feed options for teens — and Meta is now pushing TikTok and YouTube to eat the same restrictions.",
+   "chip": {
+    "label": "Regulatory settlement",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/sociable-how-will-metas-settlement-impact-social-media/829045/",
+   "brands": [
+    "Meta",
+    "TikTok",
+    "YouTube"
+   ]
+  },
+  {
+   "headline": "Meta quietly takes placement control away from advertisers",
+   "summary": "Brands can no longer opt out of specific placements like Facebook search or Reels in-stream — Meta's automated system now decides where ads run, full stop.",
+   "chip": {
+    "label": "Platform control squeeze",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/sociable-meta-removes-option-to-exclude-ad-placements/828941/",
+   "brands": [
+    "Meta"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   }
+  ],
+  "reading": "The pattern is branching: it's no longer just \"hire a famous face for a new spot,\" it's brands using a real person to physically re-inhabit an existing piece of pop culture — Fansville borrowing a real coach into its fictional world, Beefeater putting the actual Jay Kay back inside his own iconic video. Borrowed nostalgia is starting to out-borrow borrowed fame. Watch for more brands to skip hiring a celebrity for something new and instead pay one to re-enact something audiences already love."
+ },
+ "substack_prompt": "\"The Great Category-Hop: What a Burger Chain and a Cleaning-Products Company Are Betting On By Hiring Each Other's Kind of Exec.\" Use The Head-to-Head structure. Round 1: Wendy's hiring McDonald's own former CMO Tariq Hassan — a same-category, direct-rival raid. Round 2: SC Johnson hiring Mattel's former brand chief Lisa McKnight to run Method and Mrs. Meyer's — a cross-category leap betting that toy-brand instincts transfer to cleaning products. Round 3: fit — which bet is riskier, importing a rival's exact playbook or importing an outsider's completely different one? Scorecard: call which model you'd actually recommend to a brand president staffing up right now. Timely because both hires broke in the same 72-hour window, making the comparison unusually clean.",
+ "footer": {
+  "time_et": "10:20",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "10:20 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 4 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 1 used (2 stories, marketer-moves roundup)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "5 items — 0 used; Brand New on summer break til Sept 8; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-31-edition-029.html"
+}

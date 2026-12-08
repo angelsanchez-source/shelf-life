@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-06",
+ "edition": 124,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Media Ecosystem Play",
+    "hot": true
+   },
+   {
+    "label": "Super Bowl Strategy",
+    "hot": false
+   },
+   {
+    "label": "Measurement Flex",
+    "hot": false
+   }
+  ],
+  "headline": "Disney Didn't Sell a Super Bowl Ad. It Sold the Whole Disney Universe.",
+  "summary": "For its first Super Bowl broadcast ever (LXI, on ESPN and ABC), Disney isn't just airing a game — it's running CEO Josh D'Amaro's \"One Disney\" plan live, in public, with real money attached. The broadcast pulls in ESPN, ABC, Lucasfilm and Disney Parks at once, offers an alternate feed that turns SoFi Stadium into a Star Wars-style arena, and streams everywhere from Disney+ to Hulu to the ESPN app. A week-long \"ESPN Beach\" fan activation takes over Santa Monica Pier with 15 Disney properties and sponsors including Ford and Hyundai. The payoff for advertisers: Disney is pairing its own first-party streaming data with Nielsen panel measurement in a clean room — \"the first publisher to do this around a Super Bowl,\" per the company — so brands buy proof, not just a slot. Inventory reportedly hit $12M asks and sold out faster than any prior NFL championship, with 18 first-time Super Bowl advertisers (including Quince and Waymo) buying in — Quince liked the ecosystem enough to extend its buy into the Oscars too.",
+  "why_it_matters": "Flip yesterday's \"institutional borrow\" pattern inside-out: instead of a brand renting someone else's built-in trust, Disney packaged its entire house of IP, networks and streaming data into one sellable ecosystem — and ESPN's chairman is already calling it \"a template\" for the NBA Finals. If this works, the 30-second spot stops being the unit of currency; the integrated, measurable, cross-platform bundle is.",
+  "take_starter": "If 18 brands skipped buying \"a Super Bowl ad\" in favor of buying into Disney's whole ecosystem, is the single 30-second anthem spot already a legacy format for everyone except the brands still trying to win a culture-moment headline?",
+  "url": "",
+  "brands": [
+   "Disney",
+   "ESPN",
+   "ABC",
+   "Nielsen",
+   "Super Bowl"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Abercrombie Cast a Real Couple Because the Internet Already Shipped Them",
+   "summary": "\"A Very Abercrombie Holiday\" stars Mika Abdalla and Josh Heuston — real-life partners and the leads of Prime Video's \"Off Campus\" — in a three-minute rom-com short built around a blizzard-derailed surprise, running across Abercrombie's and the stars' own social channels.",
+   "chip": {
+    "label": "IRL Casting",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
+   "brands": [
+    "Abercrombie & Fitch",
+    "Prime Video"
+   ]
+  },
+  {
+   "headline": "Reese's Invented a Christmas Tree Farm Made Entirely of Candy",
+   "summary": "Two Saatchi & Saatchi-made spots, \"Oh Tiny Trees\" and \"Tree Farmer,\" turn Reese's seasonal Peanut Butter Trees into a full tree-picking tradition, backed by an episodic \"day in the life\" social series and a NYC holiday-party activation.",
+   "chip": {
+    "label": "Nostalgia Play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/reeses-reimagines-christmas-traditions-with-peanut-butter-tree-farm/876208/",
+   "brands": [
+    "Reese's",
+    "Saatchi & Saatchi"
+   ]
+  },
+  {
+   "headline": "Don Julio Turned Last-Minute Gifting Into a $19.42 Mystery Box",
+   "summary": "Lil Jon and Big Sean front a DoorDash tie-up selling five limited-edition mystery chains (sized for 1942 bottles) for exactly $19.42 apiece, in six gifting-hub cities starting Dec. 16 — tequila as impulse-buy stocking stuffer.",
+   "chip": {
+    "label": "Gifting Stunt",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/don-julio-doordash-tap-lil-jon-and-big-sean-to-assist-last-minute-gift-giv/876115/",
+   "brands": [
+    "Don Julio",
+    "DoorDash"
+   ]
+  },
+  {
+   "headline": "Sally Beauty Is Riding Shotgun With Uber for Value Shoppers",
+   "summary": "Co-branded Sally Beauty/Uber cars run LA streets through Dec. 30 with in-ride beauty gifts, plus a nationwide $10-off-your-ride-to-Sally code — a convenience play built for a CMO who's explicitly chasing \"meet customers where they are.\"",
+   "chip": {
+    "label": "Retail Access Play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
+   "brands": [
+    "Sally Beauty",
+    "Uber"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "P&G Let a Retailer's AI Pick Its Next Cascade Buyers",
+   "summary": "A Sam's Club Connect case study has P&G using predictive targeting to find likely new Cascade Platinum Plus buyers — reporting 94% prediction accuracy and 2.3x marketing effectiveness — though the exec making the case admits \"even the most sophisticated model cannot make an uninspiring ad resonate.\"",
+   "chip": {
+    "label": "Retail Media",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
+   "brands": [
+    "P&G",
+    "Sam's Club",
+    "Cascade"
+   ]
+  },
+  {
+   "headline": "Creators Are About to Out-Earn Linear TV Ad Budgets, Not Just Out-Vibe Them",
+   "summary": "Madison & Wall now sizes 2026 influencer paid-media spend at $52B inside a $116B creator economy (headed to $178B by 2030) — with Comscore estimating brands would need $61.6B in linear TV just to match the reach of $11.6B in creator spend.",
+   "chip": {
+    "label": "Ad Dollar Shift",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+   "brands": [
+    "Madison & Wall",
+    "Comscore"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the institutional borrow",
+  "tracks": "Tracking brands skipping their own campaign brief in favor of attaching to a trusted institution's built-in audience and credibility — a league, a library, a landmark.",
+  "tally": [
+   {
+    "date": "2026-12-03",
+    "brand": "NYPL brands",
+    "what": "Uniqlo, Puma, Madewell and Talea Beer Co. all strike library collabs for cred and library-card sign-ups"
+   },
+   {
+    "date": "2026-12-03",
+    "brand": "Adobe",
+    "what": "becomes BWT Alpine F1's first-ever AI fan-experience partner instead of just buying a car decal"
+   },
+   {
+    "date": "2026-12-04",
+    "brand": "Ulta",
+    "what": "becomes the NFL's first beauty retail partner, trading a 30-second ad for shield-and-32-team licensing rights"
+   }
+  ],
+  "reading": "A quiet weekend in the trades means no fourth exhibit dropped overnight — but Disney's Super Bowl LXI ecosystem bundle (today's Big One) is the pattern's mirror image: instead of a brand borrowing an institution's trust, the institution is now packaging itself to be bought wholesale. Prediction holds: watch for the next \"official partner of ___\" deal to land before a single traditional campaign brief does, and watch Disney's NBA Finals plans to see if the ecosystem-bundle model spreads beyond football."
+ },
+ "substack_prompt": "Write \"The Institution, Rented vs. Owned\": this week brands paid to borrow the NFL's, the NYPL's and F1's built-in trust — and then Disney turned around and proved a brand doesn't have to borrow an institution if it can afford to become one, bundling ESPN, Pixar, Star Wars and Disney+ into a single sellable Super Bowl ecosystem with its own measurement layer attached. The question for anyone without a media empire to bundle: what's the smallest version of \"becoming the institution\" a normal-sized brand budget can actually pull off? Timely because Q1 partnership and sponsorship pitches are being drafted right now, and most will ask \"which league can we rent\" without asking the harder, more interesting question Disney just answered.",
+ "footer": {
+  "time_et": "05:20",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "05:20 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (7 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (0 used — nothing newer than Fri's repeats)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "Brand New: 18 found, 0 used (paywalled); Marketing Brew: unreachable; Ad Age + The Drum blocked 403"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-12-06-edition-124.html"
+}

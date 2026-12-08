@@ -1,0 +1,289 @@
+{
+ "date": "2026-09-02",
+ "edition": 31,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   {
+    "label": "K-pop collab",
+    "hot": false
+   },
+   {
+    "label": "Gen Z indulgence",
+    "hot": false
+   }
+  ],
+  "headline": "Hershey hands its Creme Bar over to K-pop supergroup Katseye — betting the candy aisle runs on borrowed fame",
+  "summary": "Hershey's new salted caramel and affogato Creme Bars get a fully loaded launch built entirely around Katseye: a 60-second subway-set spot from MiltonOne (Publicis) and Martin (Omnicom) has the group performing \"Pinky Up\"-inspired choreography mid-bite, then the campaign spreads across CTV, streaming audio, out-of-home, sampling events and an Uber tie-in. Senior brand manager Katrina Vatter frames the brief bluntly: \"How do we infuse this with Gen Z culture in a way that is going to be authentic and not cringy?\" It lands alongside a stated 30%-plus jump in Hershey's brand marketing spend.",
+  "why_it_matters": "This is entry twenty-seven on our celebrity-centerpiece tally in under a month, and it's the biggest one yet: a 130-year-old confectionery icon choosing to rent a global fandom rather than build a new insight of its own. When heritage brands start reaching for the same borrowed-fame lever as challenger startups, it stops looking like a tactic and starts looking like the only lever left.",
+  "take_starter": "If \"accessible premium\" now means \"famous people we borrowed for a quarter,\" what happens to the Creme Bar's own equity the day Katseye's fandom moves on to the next brand deal?",
+  "url": "",
+  "brands": [
+   "Hershey",
+   "Katseye",
+   "Publicis",
+   "Omnicom",
+   "Uber"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "UPS Store finally gets a mascot — and hands her the whole unify-the-franchise job",
+   "summary": "Blu, a blue-polo-clad character built with Paramount Media Labs, portals into stores to sell printing, mailboxes and shredding — not shipping — anchoring a multiyear campaign meant to unify messaging across independently owned franchise locations, with NFL player and small-business owner Aidan Hutchinson along for the ride.",
+   "chip": {
+    "label": "New brand character",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/the-ups-store-enlists-first-brand-character-to-support-franchisees/829215/",
+   "brands": [
+    "The UPS Store",
+    "Paramount"
+   ]
+  },
+  {
+   "headline": "Away swaps ad posts for an actual TV season — and week-one numbers a marketer would kill for",
+   "summary": "The luggage brand's six-episode \"Actually Away,\" a Grand Central meet-cute built from real customer stories, posted 125% engagement growth and 58% more views in its first week; VP of brand Quynh Dang credits the shift from posts to \"programming\": \"when you have strong brand storytelling... it lifts all boats.\"",
+   "chip": {
+    "label": "Branded microdrama",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/away-luggage-microdrama-programming-strategy-social-media",
+   "brands": [
+    "Away"
+   ]
+  },
+  {
+   "headline": "The Bulls turned their schedule release into a GTA fan-fic and the group chats did the rest",
+   "summary": "Benny the Bull runs a Grand Theft Auto-style Chicago heist to fetch the schedule from Matas Buzelis, stuffed with hyperlocal (Sears Tower, parking tickets) and NBA-insider Easter eggs; VP of content marketing Luka Dukich's brief was blunt — \"we make it for the group chat\" — and it delivered 1.1M+ views and nearly 4M impressions in a dead offseason week.",
+   "chip": {
+    "label": "Stunt content",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/chicago-bulls-easter-egg-schedule-release-video",
+   "brands": [
+    "Chicago Bulls",
+    "Grand Theft Auto"
+   ]
+  },
+  {
+   "headline": "Meta just dared TikTok and YouTube to match its own $18B teen-safety settlement",
+   "summary": "Fresh off agreeing to roughly $18B in penalties and new teen guardrails — two-hour daily caps, no late-night access, hidden like counts, capped beauty filters — Meta is now publicly pressuring TikTok and YouTube to adopt the same restrictions, reframing a liability into a competitive dare.",
+   "chip": {
+    "label": "Rival call-out play",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/social-marketing/metas-push-on-rivals-may-be-pr-genius-if-it-doesnt-overplay-its-hand/",
+   "brands": [
+    "Meta",
+    "TikTok",
+    "YouTube"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "The FTC's Amazon lawsuit isn't just a number anymore — it's a mechanism",
+   "summary": "New filing details describe a \"hidden\" second-price-auction surcharge, internally a \"soft reserve price,\" that Amazon allegedly layered in since 2019 and quietly ramped ahead of Prime Day and Black Friday to mask the scale; Amazon counters that inflation-adjusted CPCs stayed flat while conversion rose 24%. Either way, 1M+ brands were exposed on a platform that now owns roughly three-quarters of U.S. retail media.",
+   "chip": {
+    "label": "Regulatory action",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/amazon-hid-surcharges-on-ad-auctions-alleges-ftc-complaint/829274/",
+   "brands": [
+    "FTC",
+    "Amazon"
+   ]
+  },
+  {
+   "headline": "The \"retail media can't build brands\" argument just ran into P&G's own spending",
+   "summary": "Analyst Andrew Lipsman pushes back on retail-media skeptics like Mark Ritson, arguing on-site and off-site retail media can deliver the same reach and mental availability as classic brand channels — and points to P&G more than doubling its off-site retail media spend in the past year as the tell.",
+   "chip": {
+    "label": "Retail media",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-media-can-build-brandsincluding-ways-other-media-cant/",
+   "brands": [
+    "P&G"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   }
+  ],
+  "reading": "Twenty-seven entries in under a month, and today's is a 130-year-old candy brand outsourcing its \"Gen Z voice\" to a K-pop supergroup instead of finding one of its own. The pattern isn't slowing — it's climbing upmarket, from streamers and athletes into full-blown fandoms. Watch for the first brand to run this play twice in a single year and get called out for it in the trades."
+ },
+ "substack_prompt": "\"Rent vs. Own: The Brand-IP Split Hiding in This Week's Launches.\" Use The Symptom Diagnosis structure. Symptom: Hershey rents Katseye's fame for its Creme Bar launch — entry #27 on a celebrity-centerpiece tally that's been compounding for a month. Disease: as talent partnerships get commoditized and expensive, some brands are quietly hedging by building assets they own outright instead. Second opinions: in the same 36 hours, UPS Store debuted its first owned mascot (Blu), Away built an owned episodic content universe (\"Actually Away\"), and the Chicago Bulls leaned on an owned team mascot (Benny) for a viral stunt — three owned-IP bets landing right alongside the loudest rented-fame play yet. Prognosis: expect more owned-IP launches timed deliberately against celebrity fatigue, especially from brands that can't afford this year's going rate for a pop star. Prescription: name the one signal that tells you, within the first ten seconds of an ad, whether you're watching a brand that rented its personality or built one. Timely because both camps shipped flagship work in the same week.",
+ "footer": {
+  "time_et": "10:14",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "10:14 UTC"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "~16 items — 2 used; Brand New's newest rebrand predates the 36h window; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-02-edition-031.html"
+}

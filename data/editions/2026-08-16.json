@@ -1,0 +1,203 @@
+{
+ "date": "2026-08-16",
+ "edition": 14,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   {
+    "label": "Prestige content",
+    "hot": false
+   },
+   {
+    "label": "Auto",
+    "hot": false
+   }
+  ],
+  "headline": "Genesis just funded a 17-minute Marilyn Monroe film — and swears it's not an ad",
+  "summary": "Genesis Motor America tapped Oscar-nominated director Maggie Gyllenhaal to make \"Flesh Impact,\" a 17-minute short premiering at the Venice Film Festival in September. Dakota Johnson plays Monroe at the height of her fame; 89-year-old Ellen Burstyn plays the older Monroe \"the world never got to see.\" The origin story: an AI-generated video of Monroe exiting Genesis's new SUV, built around the vehicle's distinctive entry/exit design and framed internally as \"iconic arrivals\" — then handed off to a real filmmaker instead of an ad agency. It's timed to Monroe's 100th birthday and pitched as fulfilling her wish for serious acting roles, leaning on the brand's existing arts patronage (LACMA, the Met, Whitney, Tate) as the credibility that earns it the right to tell this story at all.",
+  "why_it_matters": "This is the same instinct as Crocs building Niles instead of renting a celebrity, one rung further: instead of avoiding the endorsement model altogether, Genesis is buying the prestige of it while insisting it isn't one. CMO Amy Marentic put it bluntly: \"I certainly didn't want the world to think we were using Marilyn to sell a vehicle because it's not our style.\" Pair that with Shinola handing an actor the director's chair last week, and a pattern emerges — brands aren't just hiring famous people anymore, they're hiring authorship, hoping it reads as art rather than marketing.",
+  "take_starter": "If museum patronage is what buys you the standing to license a dead icon for a car launch, is \"we didn't want it to look like an ad\" a sincere brand belief, or just the most expensive disclaimer in marketing?",
+  "url": "",
+  "brands": [
+   "Genesis"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Cuisinart hires a Baroque painter to hawk air fryers",
+   "summary": "\"A Work of Cuisinart: The Starving Artist\" is a 14-episode series where a time-displaced 17th-century painter riffs with a modern home cook, built by agency Fallon specifically for TikTok and Reels scroll behavior.",
+   "chip": {
+    "label": "Vertical-video format",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/cuisinart-caters-to-thumb-scrolling-consumers-with-short-form-series/827792/",
+   "brands": [
+    "Cuisinart",
+    "Fallon",
+    "TikTok"
+   ]
+  },
+  {
+   "headline": "Urban Outfitters finally shows up on your TV — with 76 actual college students",
+   "summary": "\"All Together Now,\" the retailer's first-ever CTV commercial, was shot at Rutgers with 76 real students wearing pieces from across its house of brands, chasing the Gen Z foot traffic still propping up American malls.",
+   "chip": {
+    "label": "Gen Z play",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/urban-outfitters-embraces-campus-life-in-first-ctv-commercial/827619/",
+   "brands": [
+    "Urban Outfitters"
+   ]
+  },
+  {
+   "headline": "Dove turns the US Open into a confidence tour, again",
+   "summary": "Back for year two as the tournament's Official Underarm Sponsor, Dove's \"Don't Sweat It. Make A Racket.\" pairs comedian Carly Aquilino, courtside content and free drinks at ten women-owned bars nationwide.",
+   "chip": {
+    "label": "Sponsorship return",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/doves-marketing-mixes-sports-and-style-for-us-open-sponsorship-return/827652/",
+   "brands": [
+    "Dove",
+    "US Open"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Panera pokes a competitor's C-suite for its next CMO",
+   "summary": "Andrew Rebhun starts as Panera's CMO on Aug. 17, arriving from three years running brand and loyalty at Cava — a direct hire from the fast-casual rival investors keep comparing Panera to, as it chases $7B in systemwide sales by 2028.",
+   "chip": {
+    "label": "Talent move",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/panera-bread-hires-cmo-from-cava-as-transformation-work-continues/827790/",
+   "brands": [
+    "Panera",
+    "Cava"
+   ]
+  },
+  {
+   "headline": "Academy Sports joins the retail-media land grab",
+   "summary": "Academy Sports + Outdoors launched \"Academy Retail Media\" with Instacart, letting brands target its shoppers across e-commerce and stores — one more specialty retailer deciding its checkout data is worth more as an ad product than a loyalty perk.",
+   "chip": {
+    "label": "Retail media",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-9-commerce-moves-from-target-kroger-walmart-and-more/",
+   "brands": [
+    "Academy Sports",
+    "Instacart"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   }
+  ],
+  "reading": "two straight days without a new celebrity-centerpiece entry — the first pause since we started counting. Could be the weekend news lull, or the play cresting after thirteen in nine days. What's filling the gap is instructive: Genesis's Marilyn Monroe short and Shinola's actor-directed spot are both brands buying prestige and authorship rather than a straightforward endorsement. Prediction: if the tally hasn't added a new name by Tuesday, \"borrowed fame\" may be quietly giving way to \"borrowed prestige\" as the more fashionable brand play."
+ },
+ "substack_prompt": "\"Borrowed Prestige.\" Genesis spent real money to make an arthouse Marilyn Monroe short with an awarded film director, and its CMO went out of her way to insist the brand wasn't \"using Marilyn to sell a vehicle\" — even though it's timed to a new SUV launch. Use the Contrarian Flip structure: steelman the \"authentic tribute\" framing the trade press is giving this, then push on the crack — a licensed dead icon, an AI-generated seed idea and a car reveal are still the mechanics of a paid endorsement, just with better production values. Timely because it's the same week Panera hired its CMO straight from a rival's playbook and Academy Sports turned its shopper data into ad inventory — everyone's spending real money on the \"we're not really selling\" version of selling.",
+ "footer": {
+  "time_et": "07:20",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:20 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 1 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "1 used — Marketing Brew (Genesis Motor America); Brand New scanned, two rebrands found but details paywalled; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-16-edition-014.html"
+}

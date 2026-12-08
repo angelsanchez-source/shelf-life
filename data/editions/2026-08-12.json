@@ -1,0 +1,172 @@
+{
+ "date": "2026-08-12",
+ "edition": 10,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Stunt hire",
+    "hot": true
+   },
+   {
+    "label": "Gen Z pitch",
+    "hot": false
+   },
+   {
+    "label": "Category-risk marketing",
+    "hot": false
+   }
+  ],
+  "headline": "CeraVe takes a sledgehammer to a tanning bed to talk Gen Z out of \"tanmaxxing\"",
+  "summary": "CeraVe launched a four-episode documentary-style series pairing Bachelorette alum-turned-contractor Tyler Cameron with dermatologist Dr. Chloe Goodman to renovate the backyard of a Tri Delta sorority house at Florida State — opening episode one by demolishing a tanning bed with sledgehammers on camera. Tanning-related searches are at five-year highs as \"tanmaxxing\" spreads across Gen Z social feeds, and the reworked yard swaps the tanning setup for a shaded pergola, UV meters that alert students when to reapply, and dispensing stations stocked with CeraVe's new Invisible Mineral Sunscreen SPF 50.",
+  "why_it_matters": "Instead of a warning-label PSA, CeraVe chose to physically dismantle the behavior it's fighting, on camera, and paired a recognizable face with an actual credentialed expert to do it — the same instinct driving nearly every campaign in this week's Pattern Watch. For a beauty/CPG brand watching a genuinely risky trend spread faster than any campaign cycle, \"meet them in the comments\" is turning into \"meet them in the yard, with a sledgehammer.\"",
+  "take_starter": "CeraVe traded a warning label for a wrecking ball and a reality-TV alum: is stunt demolition plus a credentialed expert the new template for brands wading into a trend that's actually hurting their customers, or does the entertainment value risk undercutting the safety message?",
+  "url": "",
+  "brands": [
+   "CeraVe"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Gap benches its own choreography to let Gen Z move messy",
+   "summary": "The fall \"Denim on Your Own\" push trades Gap's signature synchronized dance sequences for loose, unstructured movement from rising talent Malcolm Todd and Inde Navarrette, set to a cover of Robyn's \"Dancing on My Own.\"",
+   "chip": {
+    "label": "Legacy format break",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/gap-hits-pause-on-its-classic-dance-ads-in-quest-to-win-gen-z/",
+   "brands": [
+    "Gap"
+   ]
+  },
+  {
+   "headline": "Hasbro sends Mummy Pig back on a mom's podcast, unfiltered",
+   "summary": "A second appearance on Kylie Kelce's \"Not Gonna Lie\" gives the animated Peppa Pig mom an 8-minute short on parenting and self-care, chasing millennial moms who grew up on the show themselves.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/mummy-pig-returns-to-kylie-kelces-podcast-as-hasbro-aims-for-millennial-moms/",
+   "brands": [
+    "Hasbro",
+    "Peppa Pig"
+   ]
+  },
+  {
+   "headline": "Brompton gets a slab-serif and keeps its blue",
+   "summary": "Studio Blackburn's new identity for the folding-bike brand leans into a custom slab-serif wordmark while holding onto the brand's signature blue — evolution, not overhaul.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_brompton_bikes.php",
+   "brands": [
+    "Studio Blackburn",
+    "Brompton"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "AI search is quietly rerouting ad budgets to Reddit and YouTube",
+   "summary": "With AI overviews cutting referral traffic up to 60% and YouTube videos 4.3x likelier to surface in Google's AI answers, marketers are chasing the platforms that feed the models — Reddit's ad revenue is up 64% YoY to $762M.",
+   "chip": {
+    "label": "Retail media shift",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/behind-reddit-and-youtubes-roles-in-ai-visibility/827313/",
+   "brands": [
+    "Reddit",
+    "YouTube",
+    "Google"
+   ]
+  },
+  {
+   "headline": "Disney hands its toy aisle a single global marketing boss",
+   "summary": "Joss Hastings takes over marketing for Disney Consumer Products, newly folded under Disney Entertainment — a consolidation meant to tie licensing and merch tighter to franchise output.",
+   "chip": {
+    "label": "Org shift",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/disney-marketing-moves-joss-hastings-to-lead-consumer-products-marketing/",
+   "brands": [
+    "Disney"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   }
+  ],
+  "reading": "the format is splitting into two lanes — pure stunt-casting versus credibility-boosted pairs, now that CeraVe is riding shotgun with an actual dermatologist and Hasbro is leaning on Kelce's built-in trust with moms rather than just her reach. Prediction: expect a food or beverage brand to pair a chef or nutritionist with its celebrity face within two weeks to borrow the same credibility move."
+ },
+ "substack_prompt": "\"The Untouchable Clause.\" Three brands broke a rule they'd supposedly never break, back to back: Jif sliced up its own 85%-recognized logo, Gap benched the synchronized choreography that's been its signature since the '90s, and CeraVe skipped the warning-label PSA to literally demolish a tanning bed on camera. Use the Trend Triangulation structure to name the pattern, walk through all three as exhibits, and then ask the harder question — what \"sacred cow\" is your own brand still protecting past its expiration date, and what would it cost to finally touch it?",
+ "footer": {
+  "time_et": "06:21",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:21 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "1 used from Brand New; Marketing Brew checked (4 posts, all already featured); Ad Age, The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-12-edition-010.html"
+}

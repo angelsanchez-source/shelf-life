@@ -1,0 +1,428 @@
+{
+ "date": "2026-09-27",
+ "edition": 56,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Owned Equity",
+    "hot": true
+   },
+   {
+    "label": "Retail Turnaround",
+    "hot": false
+   },
+   {
+    "label": "Design-Led Positioning",
+    "hot": false
+   }
+  ],
+  "headline": "Target hangs its comeback on a red bag and 60 years of design cred",
+  "summary": "Target's new national platform, \"Inside Out,\" turns the store's signature red shopping bag into a canvas for customer self-expression — spots show diverse shoppers with Target hauls materializing straight out of an invisible bag, backed by \"Red Bag Stories\" creator content and \"Bagspotting\" gift-card stunts in Boston and Chicago. It's running broadcast-to-social through October 31, championed by VP of Creative Scott Swartz and arriving weeks after Target poached Hilton's CMO, Mark Weinstein, to run marketing and guest experience.",
+  "why_it_matters": "This lands right on top of Target's actual turnaround: 3.8% comparable sales growth and 3.6% traffic gains in Q2, following a $1 billion operational rebuild announced in March. Instead of leaning on a promo or a celebrity face, Target is re-monetizing an asset it already owns — its own bag — as the brand story. That's the same instinct showing up at McDonald's and M&M's this week: reach for the equity already on your balance sheet before you rent someone else's.",
+  "take_starter": "Is \"our own packaging is the brand\" a genuinely durable design-forward positioning, or is it what a retailer says when the sales rebound is fragile and a celebrity misfire (see: Converse) is too risky to bet the turnaround on?",
+  "url": "",
+  "brands": [
+   "Target",
+   "Hilton"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "M&M's spokescandies crash a crime drama, a telenovela and a \"Survivor\" vote-off",
+   "summary": "BBDO Chicago's \"Screentime\" drops the 79-year-old mascots into genre parodies where every human character gets distracted from the plot by the candy — three 15-second spots under the brand's \"It's more fun together\" platform.",
+   "chip": {
+    "label": "Mascot Multiverse",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/mms-candy-mascots-hop-genres-in-ads-tapping-into-film-tv-tropes/831240/",
+   "brands": [
+    "M&M's",
+    "BBDO",
+    "Survivor"
+   ]
+  },
+  {
+   "headline": "Tecovas would rather license a 1984 deep cut than write a new tagline",
+   "summary": "The Western brand's fall denim push centers on rising country act Chaparelle covering a Mel McDaniel song — full commercial and music video, part of a running strategy of treating musicians (Ryan Bingham, Gillian Welch) as brand pillars, not one-off syncs.",
+   "chip": {
+    "label": "Sonic Branding",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/why-tecovas-places-music-at-the-center-of-its-western-focused-marketing/830565/",
+   "brands": [
+    "Tecovas"
+   ]
+  },
+  {
+   "headline": "Tropical Smoothie Cafe rebrands into \"the palm before the storm\"",
+   "summary": "JKR gives the fast-casual chain a full identity refresh built around that pun-forward new tagline — part of a busy week for Brand New's rebrand feed, from Rakbank's dhow-inspired redesign to Sunseeker's yacht refresh.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/",
+   "brands": [
+    "Tropical Smoothie Cafe",
+    "JKR"
+   ]
+  },
+  {
+   "headline": "Rogaine finally admits hair loss doesn't check your gender at the door",
+   "summary": "The brand is widening its positioning to speak to men and women equally, leaning on experiential activations and creator partnerships instead of the category's traditionally male-only ad language.",
+   "chip": {
+    "label": "Positioning Shift",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/",
+   "brands": [
+    "Rogaine"
+   ]
+  },
+  {
+   "headline": "Cakes Body graduates from influencer deals to producing its own show",
+   "summary": "The founder-led body-care brand is moving past paid creator collabs into owned entertainment — content it produces and controls itself, rather than renting reach one partnership at a time.",
+   "chip": {
+    "label": "Owned Entertainment",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/",
+   "brands": [
+    "Cakes Body"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "McDonald's wants to be a media company now, too",
+   "summary": "After piloting ads on menu boards, kiosks and its app across 450 U.S. restaurants, McDonald's is building a media network it hopes turns into a billion-dollar revenue line — chasing a commerce-media category execs peg at $100B+ by 2028, while shifting spend toward fewer, bigger, IP-driven brand campaigns and away from rapid-fire promos.",
+   "chip": {
+    "label": "Retail Media",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/inside-mcdonalds-new-marketing-model-as-it-enters-media-network-fray/831170/",
+   "brands": [
+    "McDonald's"
+   ]
+  },
+  {
+   "headline": "Dave & Buster's fires up a new agency roster to get butts back in seats",
+   "summary": "The brand appointed Gut for creative and Mediaplus for media buying, a full account shakeup aimed squarely at driving traffic into its locations.",
+   "chip": {
+    "label": "Agency Review",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/dave-busters-hires-new-agencies-to-get-more-people-into-its-locations/",
+   "brands": [
+    "Dave & Buster's",
+    "Gut",
+    "Mediaplus"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BMW",
+    "what": "puts rapper Common behind the wheel for its newest spot"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "BBC x Expedia",
+    "what": "sends actor Alan Cumming on a New York tour to front the campaign"
+   },
+   {
+    "date": "2026-09-03",
+    "brand": "Graza",
+    "what": "casts NASCAR Cup Series drivers Brad Keselowski and Ryan Preece as the faces of its \"Hot Lap Test\" olive oil campaign"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Amazon",
+    "what": "casts Kathryn Hahn as the harried mom fronting its \"Spend Less on Groceries\" push"
+   },
+   {
+    "date": "2026-09-04",
+    "brand": "Credit One Bank",
+    "what": "reunites Love Island's JaNa Craig with Andy Cohen for another season of its parody dating show"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Caesars Sportsbook",
+    "what": "gives NFL legend Clay Matthews a full prosthetic \"looksmaxxing\" makeover to sell app improvements"
+   },
+   {
+    "date": "2026-09-09",
+    "brand": "Every Man Jack",
+    "what": "turns Baker Mayfield from endorser into co-formulator with a signature body wash and deodorant line"
+   },
+   {
+    "date": "2026-09-10",
+    "brand": "Bonobos",
+    "what": "casts Jack Quaid to front a scripted episodic content series, \"The Weekday Warrior Show\""
+   },
+   {
+    "date": "2026-09-11",
+    "brand": "Dunkin'",
+    "what": "reunites the Spice Girls for a nostalgia cameo, one of 13 star-powered spots in that week's ad roundup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Zoom",
+    "what": "casts Kate McKinnon as a scheming \"evil CEO\" in the sequel to its Bowen Yang-led global brand reset"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "Samsung",
+    "what": "recruits Couples Therapy's Dr. Orna Guralnik plus three celebrity duos, including Clay Matthews and Nick Foles, to sell phone-switching as a breakup"
+   },
+   {
+    "date": "2026-09-14",
+    "brand": "IHOP",
+    "what": "soundtracks its stuffed French toast relaunch with Katseye's \"Pinky Up\" — the same track Hershey's used two weeks earlier"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Guardant Health",
+    "what": "casts Grey's Anatomy's Patrick Dempsey to front \"The Reckoning,\" a colorectal-cancer-screening campaign built around a wall of victims' names"
+   },
+   {
+    "date": "2026-09-15",
+    "brand": "Accredited Debt Relief",
+    "what": "taps former NFL coach Bill Cowher as its debt-relief pitchman, timed to its first-ever media AOR appointment"
+   },
+   {
+    "date": "2026-09-16",
+    "brand": "Coach",
+    "what": "casts Elle Fanning as a bus driver ferrying musician PinkPantheress for its \"Live Your Story\" Tabby campaign"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Sharpie",
+    "what": "launches year three of its NFL \"Rookie of the Year\" program around draft pick Jeremiyah Love's off-field comic-book hobby"
+   },
+   {
+    "date": "2026-09-17",
+    "brand": "Zoom",
+    "what": "writes SNL's Colin Jost into the same campaign universe as Bowen Yang and Kate McKinnon, stacking a third comedian onto one franchise"
+   },
+   {
+    "date": "2026-09-18",
+    "brand": "Converse",
+    "what": "puts new global ambassador Karina of aespa at the center of a Chuck 70 X spot that backfires into an apology, exposing the read-risk of the celebrity bet"
+   },
+   {
+    "date": "2026-09-21",
+    "brand": "Subway",
+    "what": "casts Will Arnett as the literal \"subconscious\" fronting its new agency-and-CMO reset, \"Feed Your SUBconscious\""
+   },
+   {
+    "date": "2026-09-21",
+    "brand": "Just Salad",
+    "what": "makes NBA Finals MVP Jalen Brunson an equity partner rather than a paid face, its second-ever athlete deal"
+   },
+   {
+    "date": "2026-09-22",
+    "brand": "Gap",
+    "what": "stands up an in-house \"Fashiontainment\" studio and signs a multiyear deal with boy band Just Your Type instead of casting one face for one spot"
+   },
+   {
+    "date": "2026-09-22",
+    "brand": "Beats",
+    "what": "multiplies existing ambassador Kendall Jenner into an entire ensemble cast to sell its customizable Beats 360"
+   },
+   {
+    "date": "2026-09-24",
+    "brand": "Wayfair",
+    "what": "casts NFL quarterback Matthew Stafford and his whole family to front its new \"Wayfair Delivers\" brand platform"
+   },
+   {
+    "date": "2026-09-24",
+    "brand": "E.l.f. Cosmetics",
+    "what": "names Latin Grammy winner Joaquina brand ambassador timed to her track landing on e.l.f.'s own in-house album"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Brooklinen",
+    "what": "assembles a four-person in-house ensemble — comedian Robby Hoffman, SNL's Ben Marshall, musician-actor Alana Haim, Knicks forward Mikal Bridges — for its first-ever celebrity-led campaign"
+   },
+   {
+    "date": "2026-09-25",
+    "brand": "Dunkin'",
+    "what": "sends Rachel Dratch's \"Pumpkin Spice,\" a fictional lost Spice Girl, to the VMAs, extending its September nostalgia bit into a second act"
+   }
+  ],
+  "reading": "No new entries today — and that gap is the story. The same week this tally sits at 50 borrowed-fame plays, Target, McDonald's, M&M's and Cakes Body all reached for equity they already own instead: a red bag, a media network, a 79-year-old mascot, a founder's own show. Prediction: expect trade press to name this counter-move — \"owned equity over borrowed fame\" — within two weeks, with Converse's Sep 18 ambassador apology cited as the cautionary tale that started the pullback."
+ },
+ "substack_prompt": "Same week the celebrity-centerpiece tally hit 50 entries, four brands quietly went the other way: Target built its whole fall platform on its own shopping bag, McDonald's told investors it's shifting to \"proprietary IP\" over rented stars, M&M's proved its 79-year-old mascots can carry three genre parodies without a single celebrity cameo, and Cakes Body moved from paying influencers to producing its own show. Angle: use the Symptom Diagnosis structure to name \"owned equity over borrowed fame\" as the real market condition — the underlying disease is celebrity-deal risk and cost, with Converse's Sep 18 ambassador-apology as the visible flare-up — and predict which category burns through its owned-IP reserves first. It's timely because four brands making the same quiet choice in one week, right as the opposite trend peaks, is exactly the tension a trend piece needs.",
+ "footer": {
+  "time_et": "07:30",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:30 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items (4 used)"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items (1 used)"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "17 items (Ad Age & The Drum blocked 403; 3 used)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-27-edition-056.html"
+}

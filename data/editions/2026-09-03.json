@@ -1,0 +1,296 @@
+{
+ "date": "2026-09-03",
+ "edition": 32,
+ "read_time_min": 4,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   {
+    "label": "Repositioning",
+    "hot": false
+   },
+   {
+    "label": "Heritage brand",
+    "hot": false
+   }
+  ],
+  "headline": "Axe raids its own 2000s closet — and bets the joke is the strategy now",
+  "summary": "Axe just relaunched three fragrances from its 2002-2012 heyday — Kilo, Touch, Anarchy — in retro packaging that leans hard into \"Y2K Reboot\" branding, Game Boy-style graphics, and (mercifully) refined spray tech to fix the era's notorious over-application problem. The campaign's two spots, \"Afterdate\" and \"Wedding,\" show a put-together adult man flash back into his spiked-hair, double-popped-collar, puka-shell teenage self before snapping back to normal, under the line \"You got better. So did we.\" Dolores Assalini, head of Axe U.S., calls it \"heritage, remixed for today\" — aimed at both the guys who never left and a new generation discovering the scents that built the brand.",
+  "why_it_matters": "Every brand with an embarrassing past used to bury it. Axe is doing the opposite: turning its most-mocked era into the punchline and the product at once. It's a cleaner nostalgia play than most because it doesn't ask you to pretend the brand was ever cool — it asks you to laugh at the fact that it wasn't, together. That's a harder brief to write than a straight throwback, and a much better one.",
+  "take_starter": "If self-aware nostalgia (mocking your own history) outperforms straight nostalgia (romanticizing it), which other category-defining \"cringe eras\" are sitting there un-mined — and which brand is too embarrassed to touch theirs?",
+  "url": "",
+  "brands": [
+   "Axe"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "818 Tequila turns weddings into the campaign channel",
+   "summary": "Kendall Jenner's spirits brand sponsored real wedding and bachelorette events this summer, folding giveaways straight into the biggest IRL moment a customer will ever plan.",
+   "chip": {
+    "label": "IRL stunt",
+    "hot": false
+   },
+   "url": "https://morningbrew.com/stories/818-tequila-wedding-bachelorette-giveaway-strategy",
+   "brands": [
+    "818 Tequila"
+   ]
+  },
+  {
+   "headline": "FX turns \"Adults\" into an actual New York City block",
+   "summary": "The network built an experiential pop-up around its sitcom, pairing with Prince Street Pizza and the Melrose Trading Post instead of buying more media.",
+   "chip": {
+    "label": "Experiential pop-up",
+    "hot": false
+   },
+   "url": "https://morningbrew.com/stories/fx-adults-sitcom-experiential-popup-prince-street-pizza-melrose-trading-post",
+   "brands": [
+    "FX",
+    "Prince Street Pizza",
+    "Melrose Trading Post"
+   ]
+  },
+  {
+   "headline": "Jaylen Brown stops endorsing sneakers and starts owning one",
+   "summary": "Fresh off an NBA Finals MVP run and a trade to the Sixers, Brown is pushing his own brand, 741, into \"a new era\" built around sustainability — not another signature-shoe deal with someone else's logo.",
+   "chip": {
+    "label": "Athlete-owned brand",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/jaylen-brownand-741/",
+   "brands": [
+    "741"
+   ]
+  },
+  {
+   "headline": "Athletic Brewing bets on a new CMO mid-push",
+   "summary": "The non-alcoholic beer brand hands its marketing over to a new chief just as it doubles down on national spend and sports sponsorships — a leadership call, not a launch, but one that shapes every launch after it.",
+   "chip": {
+    "label": "Leadership bet",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/athletic-brewing-appoints-new-cmo-amid-marketing-push/829349/",
+   "brands": [
+    "Athletic Brewing"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Publicis takes PepsiCo, drops out of the Coke chase",
+   "summary": "Publicis won PepsiCo's entire global media account — 200+ markets, a \"One PepsiCo\" model, ending Omnicom's OMD run of over two decades — and immediately walked away from the ~$4B Coca-Cola pitch it was also running.",
+   "chip": {
+    "label": "Account win",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/publicis-lands-pepsicos-global-media-business-withdraws-from-coke-pitch/",
+   "brands": [
+    "Publicis",
+    "PepsiCo",
+    "Omnicom",
+    "Coca-Cola"
+   ]
+  },
+  {
+   "headline": "NFL doubles down on TikTok ahead of kickoff",
+   "summary": "A new multi-year deal adds the league to TikTok GamePlan and TikTok Pro Events, stacking premium ad real estate onto its existing Pulse Premiere presence right before the Sept. 9 season opener.",
+   "chip": {
+    "label": "Distribution bet",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/nfl-expands-tiktok-playbook-with-renewed-deal/",
+   "brands": [
+    "NFL",
+    "TikTok"
+   ]
+  },
+  {
+   "headline": "Back-to-school spend just previewed a cautious holiday",
+   "summary": "$85.4B in back-to-school spend (with $32.4B online) points to a $1.4T holiday season — up from $1.3T, but growing slower than inflation and a soft labor market would like.",
+   "chip": {
+    "label": "Retail signal",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/adweek-commerce-advantage-back-to-school-trends-point-to-what-marketers-can-really-expect-for-the-holidays/",
+   "brands": []
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face (or fandom) and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   },
+   {
+    "date": "2026-08-18",
+    "brand": "Liquid Death x Garage Beer",
+    "what": "recruits NFL star Jason Kelce for a pee-collecting AI-data-center stunt"
+   },
+   {
+    "date": "2026-08-19",
+    "brand": "Chipotle",
+    "what": "taps 16-year-old creator Salish Matter for its first-ever custom Kid's Meal collab, aimed at Gen Alpha"
+   },
+   {
+    "date": "2026-08-20",
+    "brand": "IM8",
+    "what": "signs Lily Collins as ambassador and equity shareholder in parent Prenetics, joining Jay Shetty, Aryna Sabalenka and Ollie Bearman on the cap table"
+   },
+   {
+    "date": "2026-08-25",
+    "brand": "Pizza Hut",
+    "what": "renames itself \"Hut\" through Aug 31 and hands quarterback Josh Allen the wheel of a value-box delivery golf cart"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Stella Artois",
+    "what": "casts Theo James and David Beckham in a Netflix \"Gentlemen\" tie-in, the debut campaign of AB InBev's new content partnership"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "Estée Lauder",
+    "what": "pairs Bowen Yang and Ana Gasteyer as a recurring comic duo fronting its \"Guilty as Skin\" group-chat content series"
+   },
+   {
+    "date": "2026-08-26",
+    "brand": "State Farm",
+    "what": "piles Patrick Mahomes, Cam Skattebo, Andy Reid and Fernando Mendoza onto its existing Jake mascot platform for NFL-season spots"
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Gap",
+    "what": "mints \"the Hailey Jean\" off Hailey Bieber's own favorite vintage pair, the culture-driven bet credited with the Gap brand's 9% sales growth against a shrinking Gap Inc."
+   },
+   {
+    "date": "2026-08-27",
+    "brand": "Starbucks",
+    "what": "pairs Martha Stewart with \"Off Campus\" actor Belmont Cameli in a recurring bit defending the PSL's \"basic\" reputation"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Old Navy",
+    "what": "stacks a MrBeast back-to-school partnership onto its already-running Cardi B denim push, days after admitting summer marketing missed the mark"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Dr Pepper Fansville",
+    "what": "writes real LSU coach Lane Kiffin into a scripted \"illegal lane change\" skit for its ninth-season college-football franchise"
+   },
+   {
+    "date": "2026-08-28",
+    "brand": "Beefeater",
+    "what": "recruits Jamiroquai frontman Jay Kay to physically reprise \"Virtual Insanity\" for its 0.0 zero-proof gin launch"
+   },
+   {
+    "date": "2026-08-31",
+    "brand": "Factor",
+    "what": "casts tennis star Serena Williams in a GLP-1-era meal-plan spot for \"Let's Eat Real\""
+   },
+   {
+    "date": "2026-09-01",
+    "brand": "Hershey's",
+    "what": "fronts its new Creme Bar launch with K-pop supergroup Katseye's choreography and persona to chase Gen Z indulgence"
+   }
+  ],
+  "reading": "Twenty-seven entries deep and today's slate went quiet on borrowed fame — Axe mined its own back catalog instead of renting someone else's face, and Jaylen Brown's 741 push is an athlete owning the brand rather than fronting one. That's not the tally breaking; it's the counter-move showing up. Watch for \"own the IP\" pitches to start showing up in briefs as a direct reaction to celebrity-casting fatigue."
+ },
+ "substack_prompt": "The Nostalgia Audit: Axe just relaunched three 2002-2012 fragrances the same week the celebrity-centerpiece tally hit 27 entries. Angle it as brands facing a choice between renting fame and mining their own history — pick two more brands sitting on an embarrassing, mineable back catalog (their own Y2K era, their own cringe years) and ask why they haven't touched it yet. Timely because Axe just proved self-aware nostalgia can outperform a straight celebrity casting, and nobody's written the \"own your cringe\" thesis yet.",
+ "footer": {
+  "time_et": "07:37",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "07:37 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "9 items (AdAge/TheDrum blocked)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "8"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 8
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-09-03-edition-032.html"
+}

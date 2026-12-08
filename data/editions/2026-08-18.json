@@ -1,0 +1,206 @@
+{
+ "date": "2026-08-18",
+ "edition": 16,
+ "read_time_min": 3,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Branded entertainment",
+    "hot": true
+   },
+   {
+    "label": "Social-first launch",
+    "hot": false
+   },
+   {
+    "label": "Category shift",
+    "hot": false
+   }
+  ],
+  "headline": "Nuuly ditches the sales pitch for a 12-episode TikTok dating drama — and barely shows the clothes",
+  "summary": "Nuuly is dropping \"Heart on My Sleeve,\" a 12-episode microdrama starring Wally Baram as an art teacher navigating dating and self-expression, released exclusively across TikTok, Instagram and YouTube starting August 19 in four batches of three. Built with social-first shop Dayna's House, the series treats the clothing-rental brand as, in senior director of creative and content Kirsten Henri's words, a \"supporting character\" — product placement is deliberately minimal. \"We just really want to make an emotional connection,\" Henri said. \"We want people to feel something.\"",
+  "why_it_matters": "Microdramas — the ReelShort/DramaBox-style vertical soap format — have spent two years as a content curiosity; Nuuly betting a fall campaign on one, and shrinking its own product to a cameo, is a bigger tell than the format itself. It's a straight answer to ad fatigue: if audiences skip anything that smells like a pitch, the fix isn't a better pitch, it's not pitching at all. That's the same instinct behind yesterday's JCPenney mockumentary — brands are increasingly willing to make themselves smaller inside their own campaigns if it buys real attention.",
+  "take_starter": "If a brand is willing to be a cameo in its own marketing, is that confident storytelling — or an admission that nobody wants to watch an ad, dressed up as a creative risk?",
+  "url": "",
+  "brands": [
+   "Nuuly",
+   "Dayna's House",
+   "JCPenney"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "A Quebec tourism board trades postcard-pretty for rough-and-textured",
+   "summary": "LG2 gave Tourisme Abitibi-Témiscamingue a new monogram and identity system under the line \"Blaze a Trail\" — orange, gritty, and a visible break from the region's previous soft-focus tourism branding.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_tourisme_abitibi_temiscamingue_by_lg2.php",
+   "brands": [
+    "LG2",
+    "Tourisme Abitibi-Témiscamingue"
+   ]
+  },
+  {
+   "headline": "StarKist puts all its eggs — and its mascot — in one agency's basket",
+   "summary": "The tuna brand consolidated its marketing under Tombras, aiming to reposition itself as a ready-to-eat protein play and find \"more culturally tapped-in ways\" to use mascot Charlie the Tuna.",
+   "chip": {
+    "label": "Mascot reboot",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/why-starkist-chose-to-consolidate-its-marketing-at-one-agency/827873/",
+   "brands": [
+    "StarKist",
+    "Tombras"
+   ]
+  },
+  {
+   "headline": "A new glossy media brand stakes a claim on Black millennial and Gen Z culture",
+   "summary": "Former People/EW exec Geneva S. Thomas is launching The Knowing, a premium Saturday newsletter (with live events to follow) built around \"news, culture and sovereignty\" for Black audiences.",
+   "chip": {
+    "label": "New brand launch",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/meet-the-knowing-a-glossy-editorial-universe-for-black-millennials-and-gen-z/",
+   "brands": [
+    "The Knowing"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Non-alcoholic beer buys its way onto the Jets and Giants' turf",
+   "summary": "Athletic Brewing signed a multi-year sponsorship with MetLife Stadium, the Jets and the Giants — its first full NFL team deal — leaning on 27% market share in New York State to push non-alc beer toward the mainstream.",
+   "chip": {
+    "label": "Distribution play",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/athletic-brewing-nfl-metlife-jets-giants",
+   "brands": [
+    "Athletic Brewing",
+    "MetLife Stadium",
+    "New York Jets",
+    "New York Giants"
+   ]
+  },
+  {
+   "headline": "Baby-formula challenger Bobbie hires Liquid I.V.'s culture-builder as its first CGO",
+   "summary": "Stacey Andrade-Wells, the ex-Liquid I.V. CMO behind its Super Bowl run, joins Bobbie to push it from \"formula disruptor\" toward household name, building on Molly Baz billboards and a Cardi B endorsement.",
+   "chip": {
+    "label": "C-suite bet",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/bobbies-new-cgo-on-her-plan-to-take-it-from-formula-disruptor-to-household-name/",
+   "brands": [
+    "Bobbie",
+    "Liquid I.V."
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Marc Jacobs",
+    "what": "casts actors Rowan Blanchard and Jemima Kirke, working from a playwright's script"
+   },
+   {
+    "date": "2026-08-14",
+    "brand": "Shinola",
+    "what": "hands actor Nicholas Braun the director's chair as well as the lead role in \"Set the Pace\""
+   }
+  ],
+  "reading": "Fourth straight day without a new celebrity-centerpiece entry — per yesterday's call, that makes it official: the thirteen-in-nine-days sprint (Aug 7–14) has cooled. Nothing has fully replaced it yet, but a family of anti-celebrity moves is stacking up instead — JCPenney's unpaid real shoppers, and now Nuuly shrinking its own brand to a supporting-character cameo inside someone else's story. One more instance and it earns its own tally."
+ },
+ "substack_prompt": "\"The Vanishing Brand.\" Two campaigns in two days — JCPenney's real-shopper mockumentary, Nuuly's barely-there microdrama — share a strange instinct: shrink the brand's presence to make the content itself the sell. Use The Brief Reconstruction structure on Nuuly: write the one-page brief that must have produced a 12-episode dating drama where the product is a cameo, not the star. Then take a side — is minimizing the brand a sign of creative confidence, or a quiet admission that nobody wants to watch an ad? Timely because it's landing right as the celebrity-centerpiece run of the past two weeks officially cools — this may be the shape of whatever replaces it.",
+ "footer": {
+  "time_et": "06:15",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:15 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 1 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "3 used — Brand New & Marketing Brew scanned; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "6"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 6
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-18-edition-016.html"
+}

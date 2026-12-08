@@ -1,0 +1,205 @@
+{
+ "date": "2026-08-14",
+ "edition": 12,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Nostalgia play",
+    "hot": true
+   },
+   {
+    "label": "Branded entertainment",
+    "hot": false
+   },
+   {
+    "label": "Auto category",
+    "hot": false
+   }
+  ],
+  "headline": "Genesis made a 17-minute Marilyn Monroe biopic to sell you a car door",
+  "summary": "Genesis Motor America just unveiled \"Flesh Impact,\" a 17-minute short film directed by Maggie Gyllenhaal starring Dakota Johnson and Ellen Burstyn as Marilyn Monroe at two ages, timed to what would have been Monroe's 100th birthday. It premieres at the Venice Film Festival in September before a wider festival run and online release. The trigger, per Genesis executives, is almost absurdly specific: the brand's new SUV has a distinctive entry/exit door design, and rather than run more banner ads about it, they decided the vehicle \"deserved a moment that was very different\" — commercials and digital will still run, but this is the prestige layer on top. Genesis secured approval from Authentic Brands Group, which controls Monroe's estate, and made a point of casting real actors instead of an AI-generated Monroe.",
+  "why_it_matters": "This is the same instinct that had Marc Jacobs hiring a playwright over a photographer this week and Cuisinart casting a time-traveling painter into a cooking show: brands are increasingly unwilling to just \"run a campaign,\" reaching instead for festival-grade IP with a real director's name on it. What's new here is the nostalgia angle stacked on top — a legacy Hollywood icon, resurrected with human actors specifically as a rebuke to AI facsimiles, to sell a feature as mundane as a car door.",
+  "take_starter": "If a carmaker can out-cinema an indie studio for a Venice premiere, has \"branded content\" quietly stopped being the consolation prize and become the actual A-list format — and does licensing a dead icon's image do more for brand equity than any living spokesperson could?",
+  "url": "",
+  "brands": [
+   "Genesis",
+   "Authentic Brands Group"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Cuisinart casts a Baroque painter into a modern kitchen for 14 episodes",
+   "summary": "\"A Work of Cuisinart: The Starving Artist\" pairs a time-traveling period artist with a contemporary home cook in non-linear, algorithm-built episodes for TikTok, Reels and Shorts — six products woven in as props, not pitches.",
+   "chip": {
+    "label": "Anti-campaign",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/cuisinart-caters-to-thumb-scrolling-consumers-with-short-form-series/827792/",
+   "brands": [
+    "Cuisinart",
+    "TikTok"
+   ]
+  },
+  {
+   "headline": "Foot Locker recruits hip-hop royalty for its latest push",
+   "summary": "Method Man fronts Foot Locker's newest spot, landing it in Adweek's roundup of the week's standout creative — another brand reaching for a recognizable face over a product insight.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-gap-to-marc-jacobs/",
+   "brands": [
+    "Foot Locker"
+   ]
+  },
+  {
+   "headline": "J.P. Morgan Wealth Management drafts an NFL quarterback to sell financial advice",
+   "summary": "Jayden Daniels fronts the bank's newest wealth-management push, part of the same Adweek roundup — sports-to-finance crossover casting keeps creeping into categories that used to lean on credibility, not celebrity.",
+   "chip": {
+    "label": "Celebrity centerpiece",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/creativity/ads-of-the-week-12-campaigns-that-caught-our-eye-from-gap-to-marc-jacobs/",
+   "brands": [
+    "J.P. Morgan Wealth Management"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Samsonite pays $178.5M for the luggage brand Instagram built",
+   "summary": "Samsonite takes an 85% stake in Shay Mitchell's Béis after its own sales dipped 2.5%, buying its way into Gen Z women — even as Béis' once-scrappy, \"unfiltered\" social feed has quietly gone slick.",
+   "chip": {
+    "label": "M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/samsonites-1785m-beis-buy-is-all-about-winning-over-gen-z-women/",
+   "brands": [
+    "Samsonite",
+    "Béis"
+   ]
+  },
+  {
+   "headline": "Panera poaches Cava's marketing chief mid-turnaround",
+   "summary": "Andrew Rebhun leaves Cava's CMO seat for Panera, joining CEO Paul Carbone's \"Panera RISE\" push toward $7B in systemwide sales — a direct bet that fast-casual's sharpest marketing brain can be transplanted.",
+   "chip": {
+    "label": "Talent move",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/panera-bread-hires-cmo-from-cava-as-transformation-work-continues/827790/",
+   "brands": [
+    "Panera",
+    "Cava"
+   ]
+  },
+  {
+   "headline": "Academy Sports opens its own retail media shop with Instacart",
+   "summary": "\"Academy Retail Media\" gives marketers access to Academy's e-commerce and in-store shoppers — another category retailer deciding the data itself is worth monetizing, not just the shelf space.",
+   "chip": {
+    "label": "Retail media",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/retail-roundup-9-commerce-moves-from-target-kroger-walmart-and-more/",
+   "brands": [
+    "Academy Sports",
+    "Instacart"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "the celebrity centerpiece",
+  "tracks": "Tracking brands that hire a recognizable face and build the whole campaign around their persona instead of a product insight.",
+  "tally": [
+   {
+    "date": "2026-08-07",
+    "brand": "DoorDash",
+    "what": "casts creator Tana Mongeau as the face of its CringeMart hidden-camera series"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "ESPN",
+    "what": "hands its NFL season kickoff campaign to comedian Stavvy Halkias"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Kalshi",
+    "what": "casts Timothée Chalamet in a surreal spot that becomes the week's most-talked-about ad"
+   },
+   {
+    "date": "2026-08-07",
+    "brand": "Old Navy",
+    "what": "fronts its fall denim push with Cardi B"
+   },
+   {
+    "date": "2026-08-10",
+    "brand": "Bazooka",
+    "what": "pits \"Mormon Wives\" stars Jessi Draper vs. Mayci Neeley against each other to front rival candy brands"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "CeraVe",
+    "what": "pairs Bachelorette alum Tyler Cameron with a dermatologist to demolish a tanning bed on camera"
+   },
+   {
+    "date": "2026-08-11",
+    "brand": "Hasbro",
+    "what": "sends Mummy Pig back onto Kylie Kelce's podcast for a second run"
+   },
+   {
+    "date": "2026-08-12",
+    "brand": "DNA Vibe",
+    "what": "lets Rob Gronkowski react, unscripted, to its CEO's product pitch instead of reading lines"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Foot Locker",
+    "what": "fronts its newest spot with Method Man"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "J.P. Morgan Wealth Management",
+    "what": "casts NFL quarterback Jayden Daniels to sell financial advice"
+   },
+   {
+    "date": "2026-08-13",
+    "brand": "Google Pixel",
+    "what": "taps Stephen Curry for its latest push"
+   }
+  ],
+  "reading": "this is no longer a trend, it's the default setting — eleven brands in eight days, spanning footwear, finance, tech, CPG and food, all reaching for the same lever. When literally every lane of Adweek's own \"ads we liked\" roundup this week is a famous face, the differentiator stops being \"did you cast someone\" and starts being \"did you cast someone weird\" (Gronk's boredom, a puppet, a resurrected Marilyn Monroe). Prediction: expect the next wave to escalate past living celebrities entirely — licensed dead icons and AI-free \"real actor\" stunts, like Genesis just ran, become the new flex precisely because everyone already has a spokesperson."
+ },
+ "substack_prompt": "\"The Time Machine Play.\" Three unrelated brands reached backward to move forward this week: Genesis commissioned a 17-minute Marilyn Monroe biopic to sell an SUV door, Cuisinart cast a time-traveling Baroque painter into a modern kitchen for its new content series, and Samsonite just paid $178.5M for a luggage brand built entirely on 2018-era \"unfiltered\" Instagram authenticity. Use the Trend Triangulation structure: name the play, walk all three as exhibits, then push into why nostalgia and \"the analog past\" have become the fastest route to feeling premium in a content feed flooded with AI output — and whether that's a durable strategy or just what's left over once \"authentic\" became a marketing claim itself.",
+ "footer": {
+  "time_et": "06:29",
+  "rows": [
+   {
+    "label": "SOURCES SCANNED THIS MORNING",
+    "value": "06:29 ET"
+   },
+   {
+    "label": "MARKETING DIVE (RSS)",
+    "value": "10 items — 2 used"
+   },
+   {
+    "label": "ADWEEK (RSS)",
+    "value": "10 items — 3 used"
+   },
+   {
+    "label": "BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)",
+    "value": "1 used — Marketing Brew (Genesis \"Flesh Impact\"); Brand New (4 posts, too niche), padel/puppets/Polaroid (too dated) skipped; Ad Age & The Drum blocked (403)"
+   },
+   {
+    "label": "STORIES THAT MADE THE CUT",
+    "value": "7"
+   },
+   {
+    "label": "*** THANK YOU · SEE YOU TOMORROW ***",
+    "value": ""
+   }
+  ],
+  "made_cut": 7
+ },
+ "source": "backfill-cloud-task",
+ "original_html": "html/2026-08-14-edition-012.html"
+}
