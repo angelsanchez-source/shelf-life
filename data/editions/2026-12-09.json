@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-09",
+ "edition": 127,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Hand Over the Mic",
+    "hot": true
+   },
+   {
+    "label": "Brand Character",
+    "hot": false
+   },
+   {
+    "label": "Owned Equity",
+    "hot": false
+   }
+  ],
+  "headline": "Bel's Cow Doesn't Say a Word and Cleared Two Billion Impressions Anyway",
+  "summary": "Bel North America says its cow character drove more than two billion impressions, and CEO Peter McGuinness credits culture, snacking behavior and a deliberately restrained use of AI rather than a big celebrity swing. The detail doing the work here is the silence. A character with no voice has no script to translate, no read to re-record, no line that ages badly and no performance to re-clear in another market. It can be dropped into whatever format the internet invented last Tuesday and still be on brand. Two days after a cereal bee booked the Super Bowl, the most efficient spokesperson in CPG turns out to be one that says nothing at all.",
+  "why_it_matters": "Human faces are getting cheaper to generate and more expensive to license at the same time, and every rented voice carries a renewal, a usage window and a reputation risk. A mute owned character sidesteps all three plus the localization bill. That is not nostalgia. That is a cost structure.",
+  "take_starter": "If a character that cannot speak travels further and cheaper than one that can, what is a brand voice actually buying you?",
+  "url": "https://www.adweek.com/brand-marketing/how-bel-turned-a-silent-cow-into-over-2-billion-impressions/",
+  "brands": [
+   "Bel"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "AT&T Is Signing Women's Sports Stars Like It Intends to Keep Them",
+   "summary": "The brand is working to build lasting relationships with women's sports athletes instead of renting a season of relevance and moving on.",
+   "chip": {
+    "label": "Hand Over the Mic",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/at-and-t-womens-sports-sabrina-ionescu",
+   "brands": [
+    "AT&T"
+   ]
+  },
+  {
+   "headline": "Everyone Wants to Be a Human Brand Now That Humans Are Optional",
+   "summary": "Adweek's end-of-year read: the AI-versus-human tension ran the entire 2026 conversation, and human is quietly hardening into a positioning claim.",
+   "chip": {
+    "label": "Positioning claim",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/so-you-want-to-be-a-human-brand-in-the-age-of-ai/",
+   "brands": [
+    "Adweek"
+   ]
+  },
+  {
+   "headline": "Byron Burgers Gets a New Face From Interstate",
+   "summary": "A full logo and identity rebuild, before and after, for a casual-dining chain in a category where everybody's branding has started to look like everybody else's.",
+   "chip": {
+    "label": "Casual-dining reset",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_byron_burgers_by_interstate.php",
+   "brands": [
+    "Byron Burgers",
+    "Interstate"
+   ]
+  },
+  {
+   "headline": "Wichita Named a Team the Turbo Tubs and That's the Whole Strategy",
+   "summary": "A new name and logo from Todd Radom Design and Learfield Creative. Specific, local, slightly ridiculous, impossible to mistake for anyone else. Naming done right.",
+   "chip": {
+    "label": "Name as character",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_name_and_logo_for_wichita_turbo_tubs_by_todd_radom_design.php",
+   "brands": [
+    "Wichita Turbo Tubs",
+    "Todd Radom Design",
+    "Learfield Creative"
+   ]
+  },
+  {
+   "headline": "A Design Awards List That Grades on Effectiveness Instead of Taste",
+   "summary": "The 2026 Designalytics Effectiveness Awards made Brand New's roundup, which is a different question than most design prizes bother to ask.",
+   "chip": {
+    "label": "Redesign receipts",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/2026_designalytics_effectiveness_awards.php",
+   "brands": [
+    "Designalytics"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "ShopMy Cut Its Own Paid Media Down to Size",
+   "summary": "The company pared back its paid media strategy heading into the holidays. Platforms do not quietly advertise less by accident.",
+   "chip": {
+    "label": "Spend pullback",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market",
+   "brands": [
+    "ShopMy"
+   ]
+  },
+  {
+   "headline": "Meta Got Pricier and Buyers Are Rerouting Around It",
+   "summary": "Media buyers are navigating higher ad prices on Meta, the kind of input-cost creep that reshapes a full-year brand plan without ever being a headline.",
+   "chip": {
+    "label": "Price creep",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta",
+   "brands": [
+    "Meta"
+   ]
+  },
+  {
+   "headline": "Somebody Has to Pay for What the Models Are Reading",
+   "summary": "Inside the push to compensate brands, creators and publishers for content in the AI era. This is the fight over who gets paid when a model answers for you.",
+   "chip": {
+    "label": "Who pays for content",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Hand Over the Mic",
+  "tracks": "Who gets to speak for a brand: real people and creators handed actual control, faces that can be licensed and generated, and characters the brand owns outright.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Dove",
+    "what": "dozens of real women in Super Bowl 61 spot"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ro",
+    "what": "gave Mindy Kaling creative control of GLP-1 campaign"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ogilvy",
+    "what": "launched AI-generated celebrity ad platform with CAA"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Publicis",
+    "what": "built a creator practice at Le Truc to elevate creators"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Comscore",
+    "what": "priced the creator gap at $50B for 2026"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Cheerios",
+    "what": "owned mascot BuzzBee fronts Super Bowl 61 ad"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Amazon",
+    "what": "multiyear Kai Cenat deal across Twitch and Prime Video"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Expedia",
+    "what": "borrowed Lily Collins and Emily in Paris to demo its tools"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Taco Bell",
+    "what": "fandom and music collaborators as the brand's voice"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Bel",
+    "what": "silent owned cow character cleared 2B+ impressions"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "AT&T",
+    "what": "building lasting ties with women's sports athletes"
+   }
+  ],
+  "reading": "The owned column of this ledger is now two for two in a week, and Bel adds the wrinkle nobody priced: a character that never speaks needs no translation, no re-record and no renewal, so its cost per market is close to flat. Expect the next wave of mascot revivals to be deliberately wordless, and expect at least one brand to pitch that silence as a virtue by Super Bowl weekend."
+ },
+ "substack_prompt": "Write the post about designing a spokesperson for portability, not fame. Open on Bel's cow clearing two billion impressions without saying a single word, then argue that the real asset is not the character's charm but its frictionlessness: nothing to translate, nothing to re-record, nothing to re-clear, no renewal date. Build the spectrum with this week's receipts: silent owned character at one end (Bel), multiyear human relationships in the middle (AT&T investing in women's sports athletes over years rather than seasons), and generated or licensed faces at the other end, which is exactly the tension Adweek says ate the whole 2026 conversation in its human brand piece. Give Morgan's readers a practical test: for any brand asset, ask what breaks when you take it to a new market, a new format or a new fiscal year, and score your spokesperson options on that. Timely because 2027 plans are being locked right now and because higher Meta pricing means the cheap distribution that used to paper over an expensive spokesperson is gone. Close on the uncomfortable question for a CPG portfolio: which of your brands has a character it could reactivate, and which of them only has a media budget.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 3,
+   "adweek": 10,
+   "page_scans": 2
+  },
+  "made_cut": 9
+ }
+}

@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-08",
- "count": 125,
+ "latest": "2026-12-09",
+ "count": 126,
  "editions": [
+  {
+   "date": "2026-12-09",
+   "edition": 127,
+   "headline": "Bel's Cow Doesn't Say a Word and Cleared Two Billion Impressions Anyway",
+   "chips": [
+    {
+     "label": "Hand Over the Mic",
+     "hot": true
+    },
+    {
+     "label": "Brand Character",
+     "hot": false
+    },
+    {
+     "label": "Owned Equity",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "edition": 126,
@@ -2379,6 +2398,179 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "The Big One",
+   "headline": "Bel's Cow Doesn't Say a Word and Cleared Two Billion Impressions Anyway",
+   "summary": "Bel North America says its cow character drove more than two billion impressions, and CEO Peter McGuinness credits culture, snacking behavior and a deliberately restrained use of AI rather than a big celebrity swing. The detail doing the work here is the silence. A character with no voice has no script to translate, no read to re-record, no line that ages badly and no performance to re-clear in another market. It can be dropped into whatever format the internet invented last Tuesday and still be on brand. Two days after a cereal bee booked the Super Bowl, the most efficient spokesperson in CPG turns out to be one that says nothing at all.",
+   "brands": [
+    "Bel"
+   ],
+   "chips": [
+    {
+     "label": "Hand Over the Mic",
+     "hot": true
+    },
+    {
+     "label": "Brand Character",
+     "hot": false
+    },
+    {
+     "label": "Owned Equity",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/how-bel-turned-a-silent-cow-into-over-2-billion-impressions/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "Fresh on the Shelf",
+   "headline": "AT&T Is Signing Women's Sports Stars Like It Intends to Keep Them",
+   "summary": "The brand is working to build lasting relationships with women's sports athletes instead of renting a season of relevance and moving on.",
+   "brands": [
+    "AT&T"
+   ],
+   "chips": [
+    {
+     "label": "Hand Over the Mic",
+     "hot": true
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/at-and-t-womens-sports-sabrina-ionescu"
+  },
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "Fresh on the Shelf",
+   "headline": "Everyone Wants to Be a Human Brand Now That Humans Are Optional",
+   "summary": "Adweek's end-of-year read: the AI-versus-human tension ran the entire 2026 conversation, and human is quietly hardening into a positioning claim.",
+   "brands": [
+    "Adweek"
+   ],
+   "chips": [
+    {
+     "label": "Positioning claim",
+     "hot": true
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/so-you-want-to-be-a-human-brand-in-the-age-of-ai/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "Fresh on the Shelf",
+   "headline": "Byron Burgers Gets a New Face From Interstate",
+   "summary": "A full logo and identity rebuild, before and after, for a casual-dining chain in a category where everybody's branding has started to look like everybody else's.",
+   "brands": [
+    "Byron Burgers",
+    "Interstate"
+   ],
+   "chips": [
+    {
+     "label": "Casual-dining reset",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_byron_burgers_by_interstate.php"
+  },
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "Fresh on the Shelf",
+   "headline": "Wichita Named a Team the Turbo Tubs and That's the Whole Strategy",
+   "summary": "A new name and logo from Todd Radom Design and Learfield Creative. Specific, local, slightly ridiculous, impossible to mistake for anyone else. Naming done right.",
+   "brands": [
+    "Wichita Turbo Tubs",
+    "Todd Radom Design",
+    "Learfield Creative"
+   ],
+   "chips": [
+    {
+     "label": "Name as character",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_name_and_logo_for_wichita_turbo_tubs_by_todd_radom_design.php"
+  },
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "Fresh on the Shelf",
+   "headline": "A Design Awards List That Grades on Effectiveness Instead of Taste",
+   "summary": "The 2026 Designalytics Effectiveness Awards made Brand New's roundup, which is a different question than most design prizes bother to ask.",
+   "brands": [
+    "Designalytics"
+   ],
+   "chips": [
+    {
+     "label": "Redesign receipts",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/2026_designalytics_effectiveness_awards.php"
+  },
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "At the Register",
+   "headline": "ShopMy Cut Its Own Paid Media Down to Size",
+   "summary": "The company pared back its paid media strategy heading into the holidays. Platforms do not quietly advertise less by accident.",
+   "brands": [
+    "ShopMy"
+   ],
+   "chips": [
+    {
+     "label": "Spend pullback",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market"
+  },
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "At the Register",
+   "headline": "Meta Got Pricier and Buyers Are Rerouting Around It",
+   "summary": "Media buyers are navigating higher ad prices on Meta, the kind of input-cost creep that reshapes a full-year brand plan without ever being a headline.",
+   "brands": [
+    "Meta"
+   ],
+   "chips": [
+    {
+     "label": "Price creep",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta"
+  },
+  {
+   "date": "2026-12-09",
+   "date_label": "Dec 9, 2026",
+   "edition": 127,
+   "section": "At the Register",
+   "headline": "Somebody Has to Pay for What the Models Are Reading",
+   "summary": "Inside the push to compensate brands, creators and publishers for content in the AI era. This is the fight over who gets paid when a model answers for you.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Who pays for content",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers"
+  },
   {
    "date": "2026-12-08",
    "date_label": "Dec 8, 2026",
