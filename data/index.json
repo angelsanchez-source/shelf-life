@@ -5,10 +5,10 @@
   {
    "date": "2026-12-10",
    "edition": 128,
-   "headline": "Dove Sent the Women's Brand to Four Straight Super Bowls. Now the Men Get 30 Seconds.",
+   "headline": "Dove Men Is Paying Super Bowl Money to Finish a Sentence It Started 12 Years Ago",
    "chips": [
     {
-     "label": "Repositioning",
+     "label": "Dormant Brand Revival",
      "hot": false
     },
     {
@@ -16,7 +16,7 @@
      "hot": false
     },
     {
-     "label": "Men's grooming",
+     "label": "Masculinity Reset",
      "hot": false
     }
    ]
@@ -2422,8 +2422,8 @@
    "date_label": "Dec 10, 2026",
    "edition": 128,
    "section": "The Big One",
-   "headline": "Dove Sent the Women's Brand to Four Straight Super Bowls. Now the Men Get 30 Seconds.",
-   "summary": "Dove Men is buying a 30-second spot in Super Bowl 61, its first Super Bowl appearance in 12 years, and the ad introduces what Adweek says the brand is calling its \"next chapter.\" Two things make that worth your attention. One, the Dove house will be in the same game twice, since the women's brand already locked in its fourth consecutive year. Two, a 12-year absence is not a media decision, it is a strategy decision, and nobody ends one with a reminder ad. \"Next chapter\" is the tell. You do not announce a chapter break unless you intend to say something different than you said last time.",
+   "headline": "Dove Men Is Paying Super Bowl Money to Finish a Sentence It Started 12 Years Ago",
+   "summary": "Dove Men will run a 30-second spot in Super Bowl 61 to introduce what Adweek describes as its next chapter. That phrase is doing an enormous amount of work for an enormous amount of money, and the vagueness is the interesting part. Twelve years is a long absence from the biggest stage in American media. It is long enough for a men's grooming brand to go from defining a conversation about men to standing next to one, and long enough for a whole generation of buyers to form their impression of the brand from the shelf rather than from a campaign. You do not buy that slot to announce a new formula. You buy it to get back in the room.",
    "brands": [
     "Dove Men+Care",
     "Dove",
@@ -2431,7 +2431,7 @@
    ],
    "chips": [
     {
-     "label": "Repositioning",
+     "label": "Dormant Brand Revival",
      "hot": false
     },
     {
@@ -2439,7 +2439,7 @@
      "hot": false
     },
     {
-     "label": "Men's grooming",
+     "label": "Masculinity Reset",
      "hot": false
     }
    ],
@@ -2450,8 +2450,8 @@
    "date_label": "Dec 10, 2026",
    "edition": 128,
    "section": "Fresh on the Shelf",
-   "headline": "Marriott Turns 100 and Hands the Microphone to the Guests",
-   "summary": "Leo New York gets the centennial campaign, built around guests' experiences over the past century rather than the company's own list of milestones.",
+   "headline": "Marriott Turns 100 and Lets the Guests Write the Anniversary",
+   "summary": "Leo New York takes the centennial, and the campaign centers on guests' experiences over the past century rather than the company's own milestones.",
    "brands": [
     "Marriott International",
     "Leo New York"
@@ -2469,15 +2469,34 @@
    "date_label": "Dec 10, 2026",
    "edition": 128,
    "section": "Fresh on the Shelf",
-   "headline": "JKR Just Redrew the New York Philharmonic",
-   "summary": "A full logo and identity overhaul, before and after, for one of the most legacy-heavy institutions in American culture. Prestige is not a design brief.",
+   "headline": "Publicis Made a Holiday Action Movie in a Week and Cast Its Own CEO",
+   "summary": "An AI-built film with Arthur Sadoun bungee jumping and a cheeky nod to the WPP spat. The speed is the ad; the CEO is the brand character.",
+   "brands": [
+    "Publicis",
+    "WPP"
+   ],
+   "chips": [
+    {
+     "label": "CEO as action hero",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "Fresh on the Shelf",
+   "headline": "The New York Philharmonic Gets a JKR Rebuild",
+   "summary": "A full logo and identity for a legacy orchestra, which is the hardest brief in design: read as historic and current in the same glance.",
    "brands": [
     "New York Philharmonic",
     "JKR"
    ],
    "chips": [
     {
-     "label": "Legacy institution refresh",
+     "label": "Heritage modernized",
      "hot": false
     }
    ],
@@ -2489,14 +2508,14 @@
    "edition": 128,
    "section": "Fresh on the Shelf",
    "headline": "The Golden Knights Are Manufacturing Traditions on Purpose",
-   "summary": "Ten seasons in, the team is building fandom with traveling hockey clinics, theme nights, merch drops and a customized car instead of waiting for history to accumulate.",
+   "summary": "Ten seasons in, the NHL team is building rituals it does not have yet: traveling clinics, theme nights, merch drops, a customized car.",
    "brands": [
     "Vegas Golden Knights",
     "NHL"
    ],
    "chips": [
     {
-     "label": "Invented heritage",
+     "label": "Invent the ritual",
      "hot": false
     }
    ],
@@ -2507,36 +2526,17 @@
    "date_label": "Dec 10, 2026",
    "edition": 128,
    "section": "Fresh on the Shelf",
-   "headline": "Publicis Made an Entire AI Action Movie in a Week",
-   "summary": "A holiday film starring CEO Arthur Sadoun bungee jumping, plus a cheeky jab at WPP. The creative is fine. The timeline is the actual message.",
+   "headline": "Adweek's 2026 Blooper Reel Is Really a Risk Inventory",
+   "summary": "Ten brand controversies, from marketing missteps to recalls, with Neutrogena, Novig and Target in the lineup. Read it as a checklist, not a scoreboard.",
    "brands": [
-    "Publicis",
-    "WPP"
-   ],
-   "chips": [
-    {
-     "label": "Speed as the flex",
-     "hot": false
-    }
-   ],
-   "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/"
-  },
-  {
-   "date": "2026-12-10",
-   "date_label": "Dec 10, 2026",
-   "edition": 128,
-   "section": "Fresh on the Shelf",
-   "headline": "The 2026 Blowup Reel Is Out, and It's Mostly Self-Inflicted",
-   "summary": "Adweek's ten biggest brand controversies of the year, from marketing missteps to recalls. Read it as a pre-mortem before you sign off on 2027 work.",
-   "brands": [
-    "Adweek",
     "Neutrogena",
     "Novig",
-    "Target"
+    "Target",
+    "Adweek"
    ],
    "chips": [
     {
-     "label": "Year in receipts",
+     "label": "Crisis postmortem",
      "hot": false
     }
    ],
@@ -2547,8 +2547,8 @@
    "date_label": "Dec 10, 2026",
    "edition": 128,
    "section": "At the Register",
-   "headline": "Lowe's Is Welding Loyalty and Retail Media Into One Machine",
-   "summary": "CMO Jen Wilson now oversees loyalty, retail media and more, all aimed at taking share of a $1 trillion U.S. home improvement market.",
+   "headline": "Lowe's Is Welding Loyalty and Retail Media Into One Growth Engine",
+   "summary": "CMO Jen Wilson now oversees the connected pieces as the retailer chases share of a $1 trillion U.S. home improvement market.",
    "brands": [
     "Lowe's"
    ],
@@ -2565,15 +2565,15 @@
    "date_label": "Dec 10, 2026",
    "edition": 128,
    "section": "At the Register",
-   "headline": "Lufthansa Found a New Ad Surface: Its Most Affluent Passengers",
-   "summary": "The airline is bringing more ads onboard, starting at the top of the cabin, and betting big on Starlink Wi-Fi to deliver them.",
+   "headline": "Lufthansa Decided Its Best Seats Are Also Its Best Ad Slots",
+   "summary": "More ads for passengers, starting with the most affluent, with a big bet on Starlink Wi-Fi to carry them. Premium cabins as premium inventory.",
    "brands": [
     "Lufthansa Group",
     "Starlink"
    ],
    "chips": [
     {
-     "label": "New ad surface",
+     "label": "Audience as inventory",
      "hot": false
     }
    ],
@@ -2584,14 +2584,14 @@
    "date_label": "Dec 10, 2026",
    "edition": 128,
    "section": "At the Register",
-   "headline": "Best Buy's Ads Chief Is Out Two Years In",
-   "summary": "Lisa Valentino leaves after pushing the retailer's ad business hard for TV dollars. Retail media's land grab is hitting its leadership-churn phase.",
+   "headline": "Best Buy's Ad Chief Is Out Two Years Into the TV-Dollar Push",
+   "summary": "Lisa Valentino leaves after aggressively chasing TV budgets for Best Buy Ads. Retail media's land grab is entering its results-required phase.",
    "brands": [
     "Best Buy"
    ],
    "chips": [
     {
-     "label": "Retail media churn",
+     "label": "Retail media wobble",
      "hot": false
     }
    ],
