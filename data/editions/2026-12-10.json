@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-10",
+ "edition": 128,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Repositioning",
+    "hot": false
+   },
+   {
+    "label": "Super Bowl 61",
+    "hot": false
+   },
+   {
+    "label": "Men's grooming",
+    "hot": false
+   }
+  ],
+  "headline": "Dove Sent the Women's Brand to Four Straight Super Bowls. Now the Men Get 30 Seconds.",
+  "summary": "Dove Men is buying a 30-second spot in Super Bowl 61, its first Super Bowl appearance in 12 years, and the ad introduces what Adweek says the brand is calling its \"next chapter.\" Two things make that worth your attention. One, the Dove house will be in the same game twice, since the women's brand already locked in its fourth consecutive year. Two, a 12-year absence is not a media decision, it is a strategy decision, and nobody ends one with a reminder ad. \"Next chapter\" is the tell. You do not announce a chapter break unless you intend to say something different than you said last time.",
+  "why_it_matters": "Men's grooming gets re-argued every few years, and brands that go quiet in it get talked over by whoever is louder. Buying back in at Super Bowl prices, with a chapter framing rather than a product claim, says this brand would rather set the terms of the masculinity conversation than inherit them.",
+  "take_starter": "When a brand returns to a category conversation after 12 years away, does it pick up where it left off, or does it have to re-earn the right to have an opinion?",
+  "url": "https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/",
+  "brands": [
+   "Dove Men+Care",
+   "Dove",
+   "Super Bowl"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Marriott Turns 100 and Hands the Microphone to the Guests",
+   "summary": "Leo New York gets the centennial campaign, built around guests' experiences over the past century rather than the company's own list of milestones.",
+   "chip": {
+    "label": "Hand Over the Mic",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/agencies/marriott-international-chooses-leo-new-york-for-centennial-campaign/",
+   "brands": [
+    "Marriott International",
+    "Leo New York"
+   ]
+  },
+  {
+   "headline": "JKR Just Redrew the New York Philharmonic",
+   "summary": "A full logo and identity overhaul, before and after, for one of the most legacy-heavy institutions in American culture. Prestige is not a design brief.",
+   "chip": {
+    "label": "Legacy institution refresh",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_new_york_philharmonic_by_jkr.php",
+   "brands": [
+    "New York Philharmonic",
+    "JKR"
+   ]
+  },
+  {
+   "headline": "The Golden Knights Are Manufacturing Traditions on Purpose",
+   "summary": "Ten seasons in, the team is building fandom with traveling hockey clinics, theme nights, merch drops and a customized car instead of waiting for history to accumulate.",
+   "chip": {
+    "label": "Invented heritage",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/vegas-golden-knights-marketing",
+   "brands": [
+    "Vegas Golden Knights",
+    "NHL"
+   ]
+  },
+  {
+   "headline": "Publicis Made an Entire AI Action Movie in a Week",
+   "summary": "A holiday film starring CEO Arthur Sadoun bungee jumping, plus a cheeky jab at WPP. The creative is fine. The timeline is the actual message.",
+   "chip": {
+    "label": "Speed as the flex",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/",
+   "brands": [
+    "Publicis",
+    "WPP"
+   ]
+  },
+  {
+   "headline": "The 2026 Blowup Reel Is Out, and It's Mostly Self-Inflicted",
+   "summary": "Adweek's ten biggest brand controversies of the year, from marketing missteps to recalls. Read it as a pre-mortem before you sign off on 2027 work.",
+   "chip": {
+    "label": "Year in receipts",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/",
+   "brands": [
+    "Adweek",
+    "Neutrogena",
+    "Novig",
+    "Target"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Lowe's Is Welding Loyalty and Retail Media Into One Machine",
+   "summary": "CMO Jen Wilson now oversees loyalty, retail media and more, all aimed at taking share of a $1 trillion U.S. home improvement market.",
+   "chip": {
+    "label": "Share grab",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
+   "brands": [
+    "Lowe's"
+   ]
+  },
+  {
+   "headline": "Lufthansa Found a New Ad Surface: Its Most Affluent Passengers",
+   "summary": "The airline is bringing more ads onboard, starting at the top of the cabin, and betting big on Starlink Wi-Fi to deliver them.",
+   "chip": {
+    "label": "New ad surface",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/lufthansa-group-brings-more-ads-to-its-passengers-starting-with-the-most-affluent/",
+   "brands": [
+    "Lufthansa Group",
+    "Starlink"
+   ]
+  },
+  {
+   "headline": "Best Buy's Ads Chief Is Out Two Years In",
+   "summary": "Lisa Valentino leaves after pushing the retailer's ad business hard for TV dollars. Retail media's land grab is hitting its leadership-churn phase.",
+   "chip": {
+    "label": "Retail media churn",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/",
+   "brands": [
+    "Best Buy"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Hand Over the Mic",
+  "tracks": "Who gets to speak for a brand: real people and creators handed actual control, faces that can be licensed and generated, and characters the brand owns outright.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Dove",
+    "what": "dozens of real women in Super Bowl 61 spot"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ro",
+    "what": "gave Mindy Kaling creative control of GLP-1 campaign"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ogilvy",
+    "what": "launched AI-generated celebrity ad platform with CAA"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Publicis",
+    "what": "built a creator practice at Le Truc to elevate creators"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Comscore",
+    "what": "priced the creator gap at $50B for 2026"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Cheerios",
+    "what": "owned mascot BuzzBee fronts Super Bowl 61 ad"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Amazon",
+    "what": "multiyear Kai Cenat deal across Twitch and Prime Video"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Expedia",
+    "what": "borrowed Lily Collins and Emily in Paris to demo its tools"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Taco Bell",
+    "what": "fandom and music collaborators as the brand's voice"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Bel",
+    "what": "silent owned cow character cleared 2B+ impressions"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "AT&T",
+    "what": "building lasting ties with women's sports athletes"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Marriott International",
+    "what": "centennial campaign built on guests' own experiences"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Publicis",
+    "what": "own CEO cast as the AI-generated action hero"
+   }
+  ],
+  "reading": "The ledger is drifting away from rented celebrity in two directions at once: toward people who already love you, and toward faces you do not have to pay a renewal on. Marriott spending its once-in-a-century moment on guest stories rather than its own founding myth is the clearest version yet. Expect at least one 2027 anniversary campaign to be built almost entirely from customer-supplied footage, and expect somebody to brag about what it cost."
+ },
+ "substack_prompt": "Write the post about who actually owns a brand's history. Open on Marriott handing its 100th anniversary to guests' experiences instead of its own founding story, then set three contrasts from this week: the Vegas Golden Knights deliberately manufacturing traditions in season ten because they have no history to spend, the New York Philharmonic buying a brand-new identity from JKR despite having more heritage than almost any brand in America, and Dove Men coming back to the Super Bowl after 12 years framing it as a \"next chapter\" rather than a legacy claim. The argument to make: heritage is only an asset when the customer can see themselves inside it, and otherwise it is just a date on a logo. Give readers a test they can run on their own brands — can you tell your origin story with the customer as the protagonist, and if not, what are you actually celebrating? Timely because 2027 plans and anniversary calendars are being locked right now, and because the Super Bowl 61 roster is filling up with brands choosing between saying something new and reminding everyone they exist. Close on the P&G-sized question: in a portfolio of brands older than most of their buyers, which ones have heritage and which ones just have age.",
+ "footer": {
+  "time_et": "07:00",
+  "counts": {
+   "marketingdive": 2,
+   "adweek": 9,
+   "page_scans": 2
+  },
+  "made_cut": 9
+ }
+}

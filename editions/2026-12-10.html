@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shelf Life — Morning Brand Briefing</title>
+<style>
+  :root {
+    --paper: #FBF9F4;
+    --card: #FFFFFF;
+    --ink-strong: #0E0D0A;
+    --ink: #23211C;
+    --ink-soft: #6B675C;
+    --line: #E4E0D4;
+    --tag-red: #C93A2B;
+    --tag-red-ink: #FFFFFF;
+    --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7;
+    --note: #FFF6D8;
+    --note-edge: #E8D89A;
+    --chip-bg: #F1EEE4;
+  }
+
+  html { background: var(--paper); }
+  body {
+    font-family: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    margin: 0;
+    padding: 0 20px 64px;
+  }
+  .sheet { max-width: 680px; margin: 0 auto; }
+
+  header { padding: 40px 0 20px; border-bottom: 3px solid var(--ink); }
+  .demo-band {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--tag-red);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: "Futura", "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    line-height: 1;
+    color: var(--ink-strong);
+  }
+  h1 .accent { color: var(--tag-red); }
+  .tagline { font-size: 15px; color: var(--ink-soft); font-style: italic; margin: 0; }
+  .dateline {
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  .shelf-tag {
+    display: inline-flex; align-items: stretch;
+    margin: 44px 0 16px;
+    border: 1.5px solid var(--ink);
+    background: var(--card);
+  }
+  .shelf-tag .price {
+    background: var(--tag-red); color: var(--tag-red-ink);
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; padding: 6px 10px;
+    letter-spacing: 0.06em;
+  }
+  .shelf-tag .name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    display: flex; align-items: center; padding: 6px 12px;
+    color: var(--ink-strong);
+  }
+  .shelf-tag .barcode {
+    width: 34px; margin: 5px 8px 5px 0;
+    background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px);
+  }
+
+  .big {
+    background: var(--card); border: 1.5px solid var(--ink);
+    padding: 26px 28px 24px;
+    box-shadow: 5px 5px 0 var(--line);
+  }
+  .big h2 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 26px; line-height: 1.15;
+    margin: 10px 0 12px; text-wrap: balance;
+    color: var(--ink-strong);
+  }
+  .big p { margin: 0 0 12px; font-size: 15.5px; }
+  .kicker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--chip-bg); color: var(--ink-soft);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip.hot { background: var(--tag-red); color: var(--tag-red-ink); }
+  .chip.leaf { background: var(--leaf-soft); color: var(--leaf); }
+  .why {
+    border-left: 3px solid var(--tag-red);
+    padding: 2px 0 2px 14px; margin: 16px 0 0;
+    font-size: 14.5px;
+  }
+  .why b { color: var(--tag-red); font-family: "Futura", sans-serif; letter-spacing: 0.08em; font-size: 12px; text-transform: uppercase; }
+
+  .hit { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .hit:last-of-type { border-bottom: none; }
+  .hit h3 { font-size: 16.5px; margin: 0 0 5px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hit p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-soft); }
+  .hit .src {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--leaf); text-decoration: none;
+  }
+  .hit .src:hover, .hit .src:focus-visible { text-decoration: underline; }
+
+  .pattern {
+    background: var(--leaf-soft); border: 1.5px solid var(--leaf);
+    padding: 20px 24px;
+  }
+  .pattern h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 14px;
+    color: var(--leaf); margin: 0 0 8px;
+  }
+  .pattern p { margin: 0 0 10px; font-size: 14.5px; }
+  .tally {
+    font-family: "SF Mono", Menlo, monospace; font-size: 12.5px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .tally li { padding: 3px 0; }
+  .tally .d { color: var(--ink-soft); }
+
+  .note-card {
+    background: var(--note); border: 1px solid var(--note-edge);
+    padding: 20px 24px; transform: rotate(-0.4deg);
+  }
+  .note-card h3 {
+    font-family: "Futura", sans-serif; text-transform: uppercase;
+    letter-spacing: 0.1em; font-size: 13px; margin: 0 0 8px;
+    color: var(--ink-strong);
+  }
+  .note-card p { margin: 0; font-size: 15px; font-style: italic; }
+
+  .structure {
+    margin-top: 14px;
+    background: var(--card); border: 1.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--line);
+    padding: 20px 24px;
+  }
+  .structure-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 4px;
+  }
+  .structure-head h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; margin: 0;
+    color: var(--ink-strong);
+  }
+  .deal-btn {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--tag-red); color: var(--tag-red-ink);
+    border: 1.5px solid var(--ink);
+    padding: 7px 14px; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .deal-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--line); }
+  .deal-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--line); }
+  .deal-btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .structure-name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 21px; margin: 12px 0 2px; color: var(--ink-strong);
+  }
+  .structure-fit { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0 0 12px; }
+  .beats { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
+  .beats li {
+    counter-increment: beat;
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 7px 0; border-top: 1px dashed var(--line);
+    font-size: 14.5px;
+  }
+  .beats li::before {
+    content: counter(beat, decimal-leading-zero);
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; color: var(--tag-red); flex: 0 0 auto;
+  }
+  .beats b { color: var(--ink-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .structure.dealing .deal-body { animation: deal 0.28s ease; }
+    @keyframes deal {
+      from { opacity: 0; transform: translateY(6px) rotate(-0.5deg); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  footer {
+    margin-top: 52px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11.5px; color: var(--ink-soft);
+    border-top: 2px dashed var(--line);
+    padding-top: 18px;
+  }
+  footer .row { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  footer .total { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; color: var(--ink); }
+  a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { .note-card { transform: none; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="demo-band">▸ Compiled from live trade feeds · refreshed every morning</div>
+    <h1>Shelf<span class="accent">/</span>Life</h1>
+    <p class="tagline">Your morning walk down the aisle — brand moves, the day they happen.</p>
+    <div class="dateline">
+      <span>THURSDAY · DEC 10 · 2026</span>
+      <span>EDITION Nº 128</span>
+      <span>READ TIME ≈ 6 MIN</span>
+    </div>
+    <nav class="dateline" style="margin-top:12px" aria-label="Editions"><a href="2026-12-09.html">← DEC 09</a>
+      <a href="../archive.html">Archive</a>
+      <span>Next →</span></nav>
+  </header>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№1</span><span class="name">The Big One</span><span class="barcode"></span></div>
+
+  <article class="big">
+    <div class="kicker-row">
+      <span class="chip">Repositioning</span>
+      <span class="chip">Super Bowl 61</span>
+      <span class="chip">Men&#x27;s grooming</span>
+    </div>
+    <h2>Dove Sent the Women&#x27;s Brand to Four Straight Super Bowls. Now the Men Get 30 Seconds.</h2>
+    <p>Dove Men is buying a 30-second spot in Super Bowl 61, its first Super Bowl appearance in 12 years, and the ad introduces what Adweek says the brand is calling its &quot;next chapter.&quot; Two things make that worth your attention. One, the Dove house will be in the same game twice, since the women&#x27;s brand already locked in its fourth consecutive year. Two, a 12-year absence is not a media decision, it is a strategy decision, and nobody ends one with a reminder ad. &quot;Next chapter&quot; is the tell. You do not announce a chapter break unless you intend to say something different than you said last time.</p>
+    <div class="why">
+      <b>Why it matters</b> — Men&#x27;s grooming gets re-argued every few years, and brands that go quiet in it get talked over by whoever is louder. Buying back in at Super Bowl prices, with a chapter framing rather than a product claim, says this brand would rather set the terms of the masculinity conversation than inherit them.
+    </div>
+    <div class="why" style="border-left-color: var(--leaf); margin-top:10px;">
+      <b style="color:var(--leaf)">Your take starter</b> — When a brand returns to a category conversation after 12 years away, does it pick up where it left off, or does it have to re-earn the right to have an opinion?
+    </div>
+    <p style="margin:18px 0 0"><a class="src" style="font-family:'SF Mono',Menlo,monospace;font-size:11px;color:var(--leaf);text-decoration:none" href="https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/" rel="noopener nofollow">adweek.com ↗</a></p>
+  </article>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№2</span><span class="name">Fresh on the Shelf</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Marriott Turns 100 and Hands the Microphone to the Guests</h3>
+    <p>Leo New York gets the centennial campaign, built around guests&#x27; experiences over the past century rather than the company&#x27;s own list of milestones.</p>
+    <span class="chip hot">Hand Over the Mic</span> &nbsp;<a class="src" href="https://www.adweek.com/agencies/marriott-international-chooses-leo-new-york-for-centennial-campaign/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>JKR Just Redrew the New York Philharmonic</h3>
+    <p>A full logo and identity overhaul, before and after, for one of the most legacy-heavy institutions in American culture. Prestige is not a design brief.</p>
+    <span class="chip">Legacy institution refresh</span> &nbsp;<a class="src" href="https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_new_york_philharmonic_by_jkr.php" rel="noopener nofollow">underconsideration.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>The Golden Knights Are Manufacturing Traditions on Purpose</h3>
+    <p>Ten seasons in, the team is building fandom with traveling hockey clinics, theme nights, merch drops and a customized car instead of waiting for history to accumulate.</p>
+    <span class="chip">Invented heritage</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/vegas-golden-knights-marketing" rel="noopener nofollow">marketingbrew.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Publicis Made an Entire AI Action Movie in a Week</h3>
+    <p>A holiday film starring CEO Arthur Sadoun bungee jumping, plus a cheeky jab at WPP. The creative is fine. The timeline is the actual message.</p>
+    <span class="chip">Speed as the flex</span> &nbsp;<a class="src" href="https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>The 2026 Blowup Reel Is Out, and It&#x27;s Mostly Self-Inflicted</h3>
+    <p>Adweek&#x27;s ten biggest brand controversies of the year, from marketing missteps to recalls. Read it as a pre-mortem before you sign off on 2027 work.</p>
+    <span class="chip">Year in receipts</span> &nbsp;<a class="src" href="https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№3</span><span class="name">At the Register</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Lowe&#x27;s Is Welding Loyalty and Retail Media Into One Machine</h3>
+    <p>CMO Jen Wilson now oversees loyalty, retail media and more, all aimed at taking share of a $1 trillion U.S. home improvement market.</p>
+    <span class="chip">Share grab</span> &nbsp;<a class="src" href="https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/" rel="noopener nofollow">marketingdive.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Lufthansa Found a New Ad Surface: Its Most Affluent Passengers</h3>
+    <p>The airline is bringing more ads onboard, starting at the top of the cabin, and betting big on Starlink Wi-Fi to deliver them.</p>
+    <span class="chip">New ad surface</span> &nbsp;<a class="src" href="https://www.adweek.com/commerce/lufthansa-group-brings-more-ads-to-its-passengers-starting-with-the-most-affluent/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Best Buy&#x27;s Ads Chief Is Out Two Years In</h3>
+    <p>Lisa Valentino leaves after pushing the retailer&#x27;s ad business hard for TV dollars. Retail media&#x27;s land grab is hitting its leadership-churn phase.</p>
+    <span class="chip">Retail media churn</span> &nbsp;<a class="src" href="https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№4</span><span class="name">Pattern Watch</span><span class="barcode"></span></div>
+
+  <div class="pattern">
+    <h3>Running tally: Hand Over the Mic</h3>
+    <p>Who gets to speak for a brand: real people and creators handed actual control, faces that can be licensed and generated, and characters the brand owns outright.</p>
+    <ul class="tally">
+      <li>DEC 07 — Dove · <span class="d">dozens of real women in Super Bowl 61 spot</span></li>
+      <li>DEC 07 — Ro · <span class="d">gave Mindy Kaling creative control of GLP-1 campaign</span></li>
+      <li>DEC 07 — Ogilvy · <span class="d">launched AI-generated celebrity ad platform with CAA</span></li>
+      <li>DEC 07 — Publicis · <span class="d">built a creator practice at Le Truc to elevate creators</span></li>
+      <li>DEC 07 — Comscore · <span class="d">priced the creator gap at $50B for 2026</span></li>
+      <li>DEC 08 — Cheerios · <span class="d">owned mascot BuzzBee fronts Super Bowl 61 ad</span></li>
+      <li>DEC 08 — Amazon · <span class="d">multiyear Kai Cenat deal across Twitch and Prime Video</span></li>
+      <li>DEC 08 — Expedia · <span class="d">borrowed Lily Collins and Emily in Paris to demo its tools</span></li>
+      <li>DEC 08 — Taco Bell · <span class="d">fandom and music collaborators as the brand&#x27;s voice</span></li>
+      <li>DEC 08 — Bel · <span class="d">silent owned cow character cleared 2B+ impressions</span></li>
+      <li>DEC 08 — AT&amp;T · <span class="d">building lasting ties with women&#x27;s sports athletes</span></li>
+      <li>DEC 09 — Marriott International · <span class="d">centennial campaign built on guests&#x27; own experiences</span></li>
+      <li>DEC 09 — Publicis · <span class="d">own CEO cast as the AI-generated action hero</span></li>
+    </ul>
+    <p style="margin-top:10px"><b>Reading:</b> The ledger is drifting away from rented celebrity in two directions at once: toward people who already love you, and toward faces you do not have to pay a renewal on. Marriott spending its once-in-a-century moment on guest stories rather than its own founding myth is the clearest version yet. Expect at least one 2027 anniversary campaign to be built almost entirely from customer-supplied footage, and expect somebody to brag about what it cost.</p>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№5</span><span class="name">Write This Down</span><span class="barcode"></span></div>
+
+  <div class="note-card">
+    <h3>Today's Substack prompt</h3>
+    <p>Write the post about who actually owns a brand&#x27;s history. Open on Marriott handing its 100th anniversary to guests&#x27; experiences instead of its own founding story, then set three contrasts from this week: the Vegas Golden Knights deliberately manufacturing traditions in season ten because they have no history to spend, the New York Philharmonic buying a brand-new identity from JKR despite having more heritage than almost any brand in America, and Dove Men coming back to the Super Bowl after 12 years framing it as a &quot;next chapter&quot; rather than a legacy claim. The argument to make: heritage is only an asset when the customer can see themselves inside it, and otherwise it is just a date on a logo. Give readers a test they can run on their own brands — can you tell your origin story with the customer as the protagonist, and if not, what are you actually celebrating? Timely because 2027 plans and anniversary calendars are being locked right now, and because the Super Bowl 61 roster is filling up with brands choosing between saying something new and reminding everyone they exist. Close on the P&amp;G-sized question: in a portfolio of brands older than most of their buyers, which ones have heritage and which ones just have age.</p>
+  </div>
+
+  <section class="structure" id="structure">
+    <div class="structure-head">
+      <h3>Article structure — a shape for today's prompt</h3>
+      <button class="deal-btn" id="dealBtn" type="button">↻ Deal me another</button>
+    </div>
+    <div class="deal-body" id="dealBody" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>SOURCES SCANNED THIS MORNING</span><span>07:00 ET</span></div>
+    <div class="row"><span>MARKETING DIVE (RSS)</span><span>2 items</span></div>
+    <div class="row"><span>ADWEEK (RSS)</span><span>9 items</span></div>
+    <div class="row"><span>BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)</span><span>2</span></div>
+    <div class="row total"><span>STORIES THAT MADE THE CUT</span><span>9</span></div>
+    <div class="row"><span>*** THANK YOU · SEE YOU TOMORROW ***</span><span></span></div>
+  </footer>
+</div>
+<script>
+  const STRUCTURES = [
+    {
+      name: "The Trend Triangulation",
+      fit: "Best when you have 3+ examples of the same play — like today.",
+      beats: [
+        ["Name the pattern", "give the trend a sticky label in the first two sentences (“the heritage defense”)."],
+        ["Exhibit A, B, C", "one tight paragraph per campaign — what they did, not everything about them."],
+        ["Why now", "the market condition all three brands are reacting to. This is the actual insight."],
+        ["Who's next", "predict the next brand or category to run the play. Be specific; you can score yourself later."],
+        ["Your verdict", "does the play work, and for whom does it backfire?"]
+      ]
+    },
+    {
+      name: "The Brief Reconstruction",
+      fit: "Best for a single standout campaign you can reverse-engineer.",
+      beats: [
+        ["The work", "describe the campaign in two sentences, like you'd pitch it to a friend."],
+        ["Reconstruct the brief", "write the one-page brief that must have produced this — objective, insight, audience, single-minded proposition."],
+        ["The tell", "one detail in the execution that reveals the strategy (casting, tagline verb, channel choice)."],
+        ["What you'd have pushed back on", "your practitioner's edge — the risk the team accepted."],
+        ["Steal this", "one transferable move a reader could use Monday morning."]
+      ]
+    },
+    {
+      name: "The Contrarian Flip",
+      fit: "Best when trade press is unanimously praising something.",
+      beats: [
+        ["The consensus", "steelman the praise — why everyone loves it."],
+        ["The crack", "the assumption the consensus rests on, stated plainly."],
+        ["The evidence", "one historical campaign where this same play aged badly."],
+        ["The condition", "under what circumstances the critics (you) turn out wrong — intellectual honesty is the moat."],
+        ["The reframe", "what you'd measure in 6 months to settle it."]
+      ]
+    },
+    {
+      name: "The Head-to-Head",
+      fit: "Best when two brands run the same play with different execution.",
+      beats: [
+        ["The matchup", "two campaigns, same strategy, framed as a bout."],
+        ["Round 1: insight", "whose consumer truth is sharper?"],
+        ["Round 2: craft", "whose execution actually delivers the insight?"],
+        ["Round 3: fit", "which brand had the right to run this play — and which is borrowing clothes?"],
+        ["Scorecard", "call a winner and say what the loser should have done instead."]
+      ]
+    },
+    {
+      name: "The Time Capsule",
+      fit: "Best for heritage brands making a move that echoes their past.",
+      beats: [
+        ["The move", "today's campaign in one paragraph."],
+        ["Rewind", "the brand's 2–3 defining positioning eras, fast — a timeline, not a history lesson."],
+        ["Continuity or break", "is the new work a return to form or a reinvention? Take a side."],
+        ["The audience shift", "who they were talking to then vs. now (often: the same people, older)."],
+        ["What it signals", "what this tells you about where the category thinks it's headed."]
+      ]
+    },
+    {
+      name: "The Practitioner's Eye",
+      fit: "Best for flexing insider credibility on any single campaign.",
+      beats: [
+        ["What civilians see", "the campaign as a normal person experiences it."],
+        ["What you see", "3 things only someone who's sat in the brand-team chair would notice."],
+        ["The invisible decision", "the hardest internal call this work implies (budget shift, agency change, killed alternative)."],
+        ["The metric that matters", "what the team is actually being graded on — rarely what the press release says."],
+        ["The lesson", "one principle, stated like you'd tell a junior brand manager."]
+      ]
+    },
+    {
+      name: "The Symptom Diagnosis",
+      fit: "Best when a campaign feels like evidence of something bigger.",
+      beats: [
+        ["The symptom", "the campaign, presented as a data point rather than the story."],
+        ["The disease", "the underlying market pressure producing it (ingredient anxiety, retail media squeeze, AI search)."],
+        ["Second opinions", "two other symptoms of the same disease from different categories."],
+        ["Prognosis", "how this pressure reshapes briefs over the next year."],
+        ["Prescription", "what you'd do if you ran a brand exposed to it."]
+      ]
+    },
+    {
+      name: "The Receipt Check",
+      fit: "Best for revisiting a campaign 3–6 months later — nobody does this.",
+      beats: [
+        ["The promise", "what the brand and its agency claimed at launch (quote the press release)."],
+        ["The receipts", "what actually happened — search interest, shelf presence, follow-up work, silence."],
+        ["Kept or broken", "your honest scoring of promise vs. outcome."],
+        ["Why the gap", "the structural reason launches over-promise (award season, CMO tenure, agency PR)."],
+        ["The watchlist", "today's fresh launch you're filing away to receipt-check next quarter."]
+      ]
+    }
+  ];
+
+  const dealBody = document.getElementById("dealBody");
+  const dealBtn = document.getElementById("dealBtn");
+  const section = document.getElementById("structure");
+  let current = -1;
+
+  function deal() {
+    let next;
+    do { next = Math.floor(Math.random() * STRUCTURES.length); } while (next === current && STRUCTURES.length > 1);
+    current = next;
+    const s = STRUCTURES[current];
+    dealBody.innerHTML =
+      '<p class="structure-name">' + s.name + '</p>' +
+      '<p class="structure-fit">' + s.fit + '</p>' +
+      '<ol class="beats">' +
+      s.beats.map(function (b) { return '<li><span><b>' + b[0] + '</b> — ' + b[1] + '</span></li>'; }).join('') +
+      '</ol>';
+    section.classList.remove("dealing");
+    void section.offsetWidth;
+    section.classList.add("dealing");
+  }
+
+  dealBtn.addEventListener("click", deal);
+  deal();
+</script>
+</body>
+</html>

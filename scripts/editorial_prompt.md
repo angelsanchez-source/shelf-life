@@ -180,7 +180,12 @@ Rules for the file:
 
 Length guides so the page stays a 6-minute read: Big One summary 60 to 110 words,
 `why_it_matters` 30 to 60 words, `take_starter` one sentence, each Fresh/Register
-summary 15 to 30 words.
+summary 15 to 30 words, `pattern.reading` one or two sentences (under 60 words),
+and `substack_prompt` 90 to 150 words.
+
+**`substack_prompt` must stay under 150 words.** It is a prompt, not the post:
+the angle and why it is timely, not an outline of every section. Going long here
+is the single most common way an edition fails validation and does not publish.
 
 ---
 
@@ -195,6 +200,7 @@ Check your own file:
 - [ ] No story repeats within the edition, and nothing repeats the previous edition.
 - [ ] Brand spellings match `known_brands` where the brand already exists there.
 - [ ] `pattern.tally` carries forward the previous tally (or is built from today on run one).
+- [ ] `substack_prompt` is under 150 words, and `pattern.reading` under 60.
 - [ ] No HTML or markdown inside any string.
 
 Then stop. Do not summarise the edition back to me, do not print the JSON, and do

@@ -40,14 +40,13 @@ MIN_CHIPS_BIG = 2
 # daily pipeline never takes this path.
 BACKFILL_SOURCE = "backfill-cloud-task"
 
-# The cloud task wrote longer closing lines than the mini does. These caps are
-# sanity bounds, not editorial rules, so they widen rather than truncate a
-# historical edition. Observed maxima in the imported set: 785 and 1251.
-BACKFILL_LIMITS = {"pattern.reading": 1500, "substack_prompt": 2000}
-
-
-def cap(field, default, backfill):
-    return BACKFILL_LIMITS.get(field, default) if backfill else default
+# Field length caps are sanity bounds against runaway output, not editorial
+# rules - length is steered by the word guidance in editorial_prompt.md. They
+# were once tighter on the daily path than the backfill path, which cost the
+# 2026-12-10 edition: substack_prompt had crept 826 -> 1013 -> 1199 -> 1234
+# against a 1200 cap, so a 34-character overrun threw away the whole day.
+# Observed maxima across all 127 editions: reading 785, substack 1251.
+SANITY_LIMITS = {"pattern.reading": 1500, "substack_prompt": 2000}
 
 
 class BuildError(Exception):
@@ -287,11 +286,11 @@ def validate(raw, day, feed, allowed, backfill=False):
         "tracks": want_str(pat_raw, "tracks", "pattern", limit=600),
         "tally": tally,
         "reading": want_str(pat_raw, "reading", "pattern",
-                            limit=cap("pattern.reading", 600, backfill)),
+                            limit=SANITY_LIMITS["pattern.reading"]),
     }
 
     substack = want_str(raw, "substack_prompt", "edition",
-                        limit=cap("substack_prompt", 1200, backfill))
+                        limit=SANITY_LIMITS["substack_prompt"])
 
     read_time = raw.get("read_time_min", 0)
     if not isinstance(read_time, int) or isinstance(read_time, bool) or not (1 <= read_time <= 30):

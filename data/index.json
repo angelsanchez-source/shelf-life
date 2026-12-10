@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-09",
- "count": 126,
+ "latest": "2026-12-10",
+ "count": 127,
  "editions": [
+  {
+   "date": "2026-12-10",
+   "edition": 128,
+   "headline": "Dove Sent the Women's Brand to Four Straight Super Bowls. Now the Men Get 30 Seconds.",
+   "chips": [
+    {
+     "label": "Repositioning",
+     "hot": false
+    },
+    {
+     "label": "Super Bowl 61",
+     "hot": false
+    },
+    {
+     "label": "Men's grooming",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "edition": 127,
@@ -2398,6 +2417,186 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "The Big One",
+   "headline": "Dove Sent the Women's Brand to Four Straight Super Bowls. Now the Men Get 30 Seconds.",
+   "summary": "Dove Men is buying a 30-second spot in Super Bowl 61, its first Super Bowl appearance in 12 years, and the ad introduces what Adweek says the brand is calling its \"next chapter.\" Two things make that worth your attention. One, the Dove house will be in the same game twice, since the women's brand already locked in its fourth consecutive year. Two, a 12-year absence is not a media decision, it is a strategy decision, and nobody ends one with a reminder ad. \"Next chapter\" is the tell. You do not announce a chapter break unless you intend to say something different than you said last time.",
+   "brands": [
+    "Dove Men+Care",
+    "Dove",
+    "Super Bowl"
+   ],
+   "chips": [
+    {
+     "label": "Repositioning",
+     "hot": false
+    },
+    {
+     "label": "Super Bowl 61",
+     "hot": false
+    },
+    {
+     "label": "Men's grooming",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "Fresh on the Shelf",
+   "headline": "Marriott Turns 100 and Hands the Microphone to the Guests",
+   "summary": "Leo New York gets the centennial campaign, built around guests' experiences over the past century rather than the company's own list of milestones.",
+   "brands": [
+    "Marriott International",
+    "Leo New York"
+   ],
+   "chips": [
+    {
+     "label": "Hand Over the Mic",
+     "hot": true
+    }
+   ],
+   "url": "https://www.adweek.com/agencies/marriott-international-chooses-leo-new-york-for-centennial-campaign/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "Fresh on the Shelf",
+   "headline": "JKR Just Redrew the New York Philharmonic",
+   "summary": "A full logo and identity overhaul, before and after, for one of the most legacy-heavy institutions in American culture. Prestige is not a design brief.",
+   "brands": [
+    "New York Philharmonic",
+    "JKR"
+   ],
+   "chips": [
+    {
+     "label": "Legacy institution refresh",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_new_york_philharmonic_by_jkr.php"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "Fresh on the Shelf",
+   "headline": "The Golden Knights Are Manufacturing Traditions on Purpose",
+   "summary": "Ten seasons in, the team is building fandom with traveling hockey clinics, theme nights, merch drops and a customized car instead of waiting for history to accumulate.",
+   "brands": [
+    "Vegas Golden Knights",
+    "NHL"
+   ],
+   "chips": [
+    {
+     "label": "Invented heritage",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/vegas-golden-knights-marketing"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "Fresh on the Shelf",
+   "headline": "Publicis Made an Entire AI Action Movie in a Week",
+   "summary": "A holiday film starring CEO Arthur Sadoun bungee jumping, plus a cheeky jab at WPP. The creative is fine. The timeline is the actual message.",
+   "brands": [
+    "Publicis",
+    "WPP"
+   ],
+   "chips": [
+    {
+     "label": "Speed as the flex",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "Fresh on the Shelf",
+   "headline": "The 2026 Blowup Reel Is Out, and It's Mostly Self-Inflicted",
+   "summary": "Adweek's ten biggest brand controversies of the year, from marketing missteps to recalls. Read it as a pre-mortem before you sign off on 2027 work.",
+   "brands": [
+    "Adweek",
+    "Neutrogena",
+    "Novig",
+    "Target"
+   ],
+   "chips": [
+    {
+     "label": "Year in receipts",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "At the Register",
+   "headline": "Lowe's Is Welding Loyalty and Retail Media Into One Machine",
+   "summary": "CMO Jen Wilson now oversees loyalty, retail media and more, all aimed at taking share of a $1 trillion U.S. home improvement market.",
+   "brands": [
+    "Lowe's"
+   ],
+   "chips": [
+    {
+     "label": "Share grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "At the Register",
+   "headline": "Lufthansa Found a New Ad Surface: Its Most Affluent Passengers",
+   "summary": "The airline is bringing more ads onboard, starting at the top of the cabin, and betting big on Starlink Wi-Fi to deliver them.",
+   "brands": [
+    "Lufthansa Group",
+    "Starlink"
+   ],
+   "chips": [
+    {
+     "label": "New ad surface",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/lufthansa-group-brings-more-ads-to-its-passengers-starting-with-the-most-affluent/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_label": "Dec 10, 2026",
+   "edition": 128,
+   "section": "At the Register",
+   "headline": "Best Buy's Ads Chief Is Out Two Years In",
+   "summary": "Lisa Valentino leaves after pushing the retailer's ad business hard for TV dollars. Retail media's land grab is hitting its leadership-churn phase.",
+   "brands": [
+    "Best Buy"
+   ],
+   "chips": [
+    {
+     "label": "Retail media churn",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/"
+  },
   {
    "date": "2026-12-09",
    "date_label": "Dec 9, 2026",
