@@ -31,6 +31,7 @@ LOCK="$ROOT/work/.lock"
 
 EDITORIAL_MODEL=opus
 EDITORIAL_TIMEOUT=900     # seconds
+EDITORIAL_ATTEMPTS=2      # the first pass plus one corrective retry
 FETCH_TIMEOUT=300
 
 /bin/mkdir -p "$LOG_DIR" "$ROOT/work"
@@ -53,6 +54,28 @@ notify() {   # title, message, priority, tags
     say "notified via ntfy topic $topic"
   else
     say "WARNING: ntfy push failed (the log below is the record of record)"
+  fi
+}
+
+CORRECTIONS_LOG="$LOG_DIR/corrections.log"
+
+# Every correction is recorded across days, not just in today's log. A field
+# that needs correcting several days running is drift heading for a failed
+# morning, and this is where that shows up before it costs an edition.
+record_correction() {   # attempt, field, detail
+  local attempt="$1" field="$2" detail="$3" since count
+  say "    CORRECTION needed: $detail"
+  printf '%s\tattempt=%s\t%s\t%s\n' \
+    "$(/bin/date '+%Y-%m-%dT%H:%M:%S')" "$attempt" "$field" "$detail" \
+    >> "$CORRECTIONS_LOG"
+
+  since="$(/bin/date -v-14d '+%Y-%m-%d' 2>/dev/null || echo '0000-00-00')"
+  count="$(/usr/bin/awk -F'\t' -v f="$field" -v s="$since" \
+    '$1 >= s && $3 == f { n++ } END { print n+0 }' "$CORRECTIONS_LOG" 2>/dev/null)"
+  if [ "${count:-0}" -ge 3 ]; then
+    say "    DRIFT WARNING: $field has needed correcting $count times in 14 days."
+    say "    That is the pattern that cost edition 128. Tighten the guidance in"
+    say "    scripts/editorial_prompt.md, or raise the cap in scripts/build.py."
   fi
 }
 
@@ -161,7 +184,7 @@ say "today is edition Nº$EDITION_NO"
 # step 2 — editorial (the only AI step; no shell, no git, no network)
 # --------------------------------------------------------------------------- #
 
-say "--- step 2: editorial pass with Claude ($EDITORIAL_MODEL)"
+say "--- step 2+3: editorial pass with Claude ($EDITORIAL_MODEL), then validate"
 
 # Security rule 2: this step must run on Angel's subscription login, not on an
 # API key. An interactive shell may export ANTHROPIC_API_KEY, which would take
@@ -172,58 +195,141 @@ if [ -n "${ANTHROPIC_API_KEY:-}" ]; then
 fi
 unset ANTHROPIC_AUTH_TOKEN ANTHROPIC_BASE_URL
 
-/usr/bin/sed -e "s/{{TODAY}}/$TODAY/g" -e "s/{{EDITION}}/$EDITION_NO/g" \
-  "$ROOT/scripts/editorial_prompt.md" > "$ROOT/work/prompt.md" \
-  || fail 2 "could not render work/prompt.md"
+TODAY_JSON="$ROOT/data/editions/$TODAY.json"
+VALIDATION_ERRORS="$ROOT/work/validation_errors.txt"
+/bin/mkdir -p "$ROOT/work/rejected"
 
-BEFORE="$(manifest)"
-/bin/rm -f "$ROOT/data/editions/$TODAY.json"
+# If the validator rejects the edition, the editorial step is told exactly what
+# was wrong and gets one more go, immediately. The validator is unchanged and
+# still has the final say: a corrected edition faces the same checks. A
+# TRIPWIRE failure is never retried - that can mean hostile content in a feed,
+# which is a reason to stop, not to try again.
+attempt=1
+published_ok=0
 
-# Lockdown, flag by flag:
-#   --restricted           drops Bash/REPL/WebFetch, ignores user+project+local
-#                          settings, and confines file tools to this directory
-#   --tools                the only built-in tools that exist this run
-#   --allowed-tools        ...and they run without prompting
-#   --permission-prompts   nobody is there to answer, so anything else is denied
-#   --strict-mcp-config    no MCP servers (none are passed in)
-#   --disable-slash-commands  no skills
-# Deliberately NOT used: --bare (needs an API key, bypasses the subscription
-# login) and --dangerously-skip-permissions (never).
-"$PERL" -e 'alarm shift; exec @ARGV' "$EDITORIAL_TIMEOUT" \
-  "$CLAUDE" -p \
-    --model "$EDITORIAL_MODEL" \
-    --restricted \
-    --tools "Read,Write,Edit,Glob,Grep" \
-    --allowed-tools "Read,Write,Edit,Glob,Grep" \
-    --permission-mode acceptEdits \
-    --permission-prompts none \
-    --strict-mcp-config \
-    --disable-slash-commands \
-    --no-session-persistence \
-    --output-format text \
-    < "$ROOT/work/prompt.md"
-claude_status=$?
-[ $claude_status -eq 0 ] || fail 2 "claude -p exited $claude_status (142 means it hit the ${EDITORIAL_TIMEOUT}s timeout)"
+while [ "$attempt" -le "$EDITORIAL_ATTEMPTS" ]; do
+  if [ "$attempt" -eq 1 ]; then
+    say "editorial attempt $attempt of $EDITORIAL_ATTEMPTS"
+  else
+    say "editorial attempt $attempt of $EDITORIAL_ATTEMPTS (correcting the previous one)"
+  fi
 
-[ -f "$ROOT/data/editions/$TODAY.json" ] \
-  || fail 2 "the editorial step wrote no data/editions/$TODAY.json"
+  /usr/bin/sed -e "s/{{TODAY}}/$TODAY/g" -e "s/{{EDITION}}/$EDITION_NO/g" \
+    "$ROOT/scripts/editorial_prompt.md" > "$ROOT/work/prompt.md" \
+    || fail 2 "could not render work/prompt.md"
 
-AFTER="$(manifest)"
-if [ "$BEFORE" != "$AFTER" ]; then
-  say "TRIPWIRE: the editorial step changed files outside its one output:"
-  /usr/bin/diff <(echo "$BEFORE") <(echo "$AFTER") | /usr/bin/sed 's/^/    /'
-  "$GIT" -C "$ROOT" checkout -- . 2>/dev/null
-  fail 2 "editorial step touched files it must not touch; reverted and published nothing"
-fi
-say "tripwire ok: only data/editions/$TODAY.json was written"
+  # On a retry, append the validator's own words plus the rejected draft, so
+  # the step repairs its work instead of writing a fresh edition from scratch.
+  if [ "$attempt" -gt 1 ]; then
+    {
+      echo
+      echo "---"
+      echo
+      echo "# CORRECTION - attempt $attempt of $EDITORIAL_ATTEMPTS"
+      echo
+      echo "Your previous attempt was **rejected by the validator and did not"
+      echo "publish**. It is saved at \`work/rejected/$TODAY.json\`."
+      echo
+      echo "Read that file, fix exactly these problems, and write the corrected"
+      echo "edition to \`data/editions/$TODAY.json\`:"
+      echo
+      /usr/bin/sed -n 's/^  - /  - /p' "$VALIDATION_ERRORS"
+      echo
+      echo "Rules for this correction:"
+      echo
+      echo "- Change only what is needed to clear the problems listed above."
+      echo "  Keep every other field exactly as it was: the same stories, the"
+      echo "  same URLs, in the same order."
+      echo "- Do not truncate mid-sentence and do not pad. Rewrite the field so"
+      echo "  it is the right length and still reads well."
+      echo "- The same validator checks your corrected file. Nothing has been"
+      echo "  relaxed, so a near miss fails again and the edition does not run."
+    } >> "$ROOT/work/prompt.md"
+  fi
 
-# --------------------------------------------------------------------------- #
-# step 3 — build
-# --------------------------------------------------------------------------- #
+  BEFORE="$(manifest)"
+  /bin/rm -f "$TODAY_JSON"
 
-say "--- step 3: validate and render"
-"$PYTHON" "$ROOT/scripts/build.py" "$TODAY" \
-  || fail 3 "build.py rejected today's edition (see the error above)"
+  # Lockdown, flag by flag:
+  #   --restricted           drops Bash/REPL/WebFetch, ignores user+project+local
+  #                          settings, and confines file tools to this directory
+  #   --tools                the only built-in tools that exist this run
+  #   --allowed-tools        ...and they run without prompting
+  #   --permission-prompts   nobody is there to answer, so anything else is denied
+  #   --strict-mcp-config    no MCP servers (none are passed in)
+  #   --disable-slash-commands  no skills
+  # Deliberately NOT used: --bare (needs an API key, bypasses the subscription
+  # login) and --dangerously-skip-permissions (never).
+  "$PERL" -e 'alarm shift; exec @ARGV' "$EDITORIAL_TIMEOUT" \
+    "$CLAUDE" -p \
+      --model "$EDITORIAL_MODEL" \
+      --restricted \
+      --tools "Read,Write,Edit,Glob,Grep" \
+      --allowed-tools "Read,Write,Edit,Glob,Grep" \
+      --permission-mode acceptEdits \
+      --permission-prompts none \
+      --strict-mcp-config \
+      --disable-slash-commands \
+      --no-session-persistence \
+      --output-format text \
+      < "$ROOT/work/prompt.md"
+  claude_status=$?
+  [ $claude_status -eq 0 ] \
+    || fail 2 "claude -p exited $claude_status (142 means it hit the ${EDITORIAL_TIMEOUT}s timeout)"
+
+  [ -f "$TODAY_JSON" ] || fail 2 "the editorial step wrote no data/editions/$TODAY.json"
+
+  # Never retried: a tripwire hit may be hostile content in a feed.
+  AFTER="$(manifest)"
+  if [ "$BEFORE" != "$AFTER" ]; then
+    say "TRIPWIRE: the editorial step changed files outside its one output:"
+    /usr/bin/diff <(echo "$BEFORE") <(echo "$AFTER") | /usr/bin/sed 's/^/    /'
+    # Restore only the files that actually changed. A blanket
+    # "git checkout -- ." would also throw away unrelated uncommitted work
+    # in the checkout, which is not this tripwire's business.
+    /usr/bin/diff <(echo "$BEFORE") <(echo "$AFTER") \
+      | /usr/bin/awk '/^[<>]/ { $1=""; sub(/^ +[0-9a-f]+ +/, ""); print }' \
+      | /usr/bin/sort -u \
+      | while IFS= read -r hit; do
+          [ -n "$hit" ] || continue
+          say "    restoring $hit"
+          "$GIT" -C "$ROOT" checkout -- "$hit" 2>/dev/null
+        done
+    fail 2 "editorial step touched files it must not touch; not retried, published nothing"
+  fi
+  say "tripwire ok: only data/editions/$TODAY.json was written"
+
+  say "--- validate and render (attempt $attempt)"
+  if "$PYTHON" "$ROOT/scripts/build.py" "$TODAY"; then
+    published_ok=1
+    [ "$attempt" -gt 1 ] && say "the corrected edition passed validation"
+    break
+  fi
+
+  # Rejected. Record every problem, then decide whether to try again.
+  if [ -s "$VALIDATION_ERRORS" ]; then
+    while IFS= read -r line; do
+      case "$line" in
+        "  - "*)
+          detail="${line#  - }"
+          field="${detail%% *}"
+          record_correction "$attempt" "$field" "$detail"
+          ;;
+      esac
+    done < "$VALIDATION_ERRORS"
+  else
+    record_correction "$attempt" "unknown" "build.py failed without naming a field"
+  fi
+
+  if [ "$attempt" -ge "$EDITORIAL_ATTEMPTS" ]; then
+    fail 3 "validation still failed after $EDITORIAL_ATTEMPTS attempts (see the problems above)"
+  fi
+
+  /bin/mv -f "$TODAY_JSON" "$ROOT/work/rejected/$TODAY.json" 2>/dev/null
+  attempt=$((attempt + 1))
+done
+
+[ "$published_ok" -eq 1 ] || fail 3 "the edition never passed validation"
 
 # --------------------------------------------------------------------------- #
 # step 4 — publish

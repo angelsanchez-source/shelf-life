@@ -53,6 +53,17 @@ class BuildError(Exception):
     pass
 
 
+# Length violations are collected rather than raised one at a time, so a single
+# corrective retry sees every problem at once instead of one per attempt.
+# Structural faults (missing field, wrong type) still raise immediately: those
+# are not something the editorial step can usefully be told to "shorten".
+_problems = []
+
+
+def problem(message):
+    _problems.append(message)
+
+
 # --------------------------------------------------------------------------- #
 # dates
 # --------------------------------------------------------------------------- #
@@ -156,7 +167,8 @@ def want_str(obj, key, where, required=True, limit=4000):
     if required and not value:
         raise BuildError("%s.%s is empty" % (where, key))
     if len(value) > limit:
-        raise BuildError("%s.%s is %d chars, over the %d limit" % (where, key, len(value), limit))
+        problem("%s.%s is %d characters; the limit is %d"
+                % (where, key, len(value), limit))
     return value
 
 
@@ -214,6 +226,7 @@ def validate(raw, day, feed, allowed, backfill=False):
     allowed=None, which skips the fetched-URL check, and widens the section
     size bounds. Escaping and every other check are unchanged.
     """
+    del _problems[:]
     if not isinstance(raw, dict):
         raise BuildError("edition JSON must be an object")
     if backfill and raw.get("source") != BACKFILL_SOURCE:
@@ -296,8 +309,10 @@ def validate(raw, day, feed, allowed, backfill=False):
     if not isinstance(read_time, int) or isinstance(read_time, bool) or not (1 <= read_time <= 30):
         raise BuildError("edition.read_time_min must be an integer 1-30, got %r" % (read_time,))
 
-    if errors:
-        raise BuildError("story URLs not traceable to step 1:\n  - " + "\n  - ".join(errors))
+    all_problems = list(_problems) + list(errors)
+    if all_problems:
+        raise BuildError("the edition did not pass validation:\n  - "
+                         + "\n  - ".join(all_problems))
 
     if backfill:
         # The old footers were worded freely, so they are carried across as
@@ -719,7 +734,15 @@ def main(argv):
             raise BuildError("%s is not valid JSON: %s" % (os.path.relpath(ed_path, ROOT), exc))
 
         feed, allowed = allowed_urls()
-        edition = validate(raw, day, feed, allowed)
+        errors_path = os.path.join(WORK, "validation_errors.txt")
+        if os.path.exists(errors_path):
+            os.remove(errors_path)
+        try:
+            edition = validate(raw, day, feed, allowed)
+        except BuildError as exc:
+            # The orchestrator feeds these back to the editorial step verbatim.
+            write(errors_path, str(exc) + "\n")
+            raise
 
         # Rewrite the source of truth in normalized form: this is what makes a
         # second run on the same day a replacement rather than a duplicate.
