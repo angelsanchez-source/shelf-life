@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-11",
+ "edition": 129,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Rebrand",
+    "hot": false
+   },
+   {
+    "label": "Super Bowl 61",
+    "hot": false
+   },
+   {
+    "label": "New Look, New Products",
+    "hot": false
+   }
+  ],
+  "headline": "Dove Men's \"Next Chapter\" Turns Out to Be a Whole New Cover",
+  "summary": "Yesterday the news was that Dove Men is buying a Super Bowl 61 spot after 12 years away to introduce its next chapter. Today Marketing Dive fills in what that chapter actually contains: the Unilever line is updating its look and rolling out new products alongside the big game buy. That reorders the whole story. The 30 seconds are not the move, they are the announcement of the move. A refresh plus new SKUs plus the most expensive media slot in America, all landing together, is a brand deciding its problem was never awareness. It was what the brand currently means.",
+  "why_it_matters": "A media buy with no product behind it is a shout. A refresh with no media behind it is a whisper. Sequencing both at once is expensive and unforgiving, because the spot has to carry the new look to shelves that have not changed yet.",
+  "take_starter": "When a brand refreshes its identity and its lineup in the same breath as a Super Bowl buy, is that confidence or a bet it could not afford to split?",
+  "url": "https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/",
+  "brands": [
+   "Dove Men+Care",
+   "Dove",
+   "Unilever",
+   "Super Bowl"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "OpenAI Goes Shopping for a Consumer Marketer, Not a Tech One",
+   "summary": "Georgie Jeffreys joins as CMO from Uber, reporting to another Uber alum. The hire says OpenAI wants a brand, not just a product.",
+   "chip": {
+    "label": "Consumer playbook import",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+   "brands": [
+    "OpenAI",
+    "Uber"
+   ]
+  },
+  {
+   "headline": "Adweek's Branded Entertainment List Is a Map of Where Ads Went to Hide",
+   "summary": "Seven 2026 projects, from microdramas to Netflix integrations, showing how far brands will go to be content instead of interrupting it.",
+   "chip": {
+    "label": "Brands as entertainment",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/7-branded-entertainment-projects-worth-watching-from-2026/",
+   "brands": [
+    "Netflix",
+    "Adweek"
+   ]
+  },
+  {
+   "headline": "Target and Goodwipes Are Trying to Make December Shoppers Stay Through February",
+   "summary": "An omnichannel pitch for converting seasonal baskets into year-round loyalty, built on unconventional touch points and consistency across them.",
+   "chip": {
+    "label": "Seasonal to loyal",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/beyond-the-holiday-rush-how-target-and-goodwipes-turn-seasonal-shopping-into-year-round-brand-loyalty/",
+   "brands": [
+    "Target",
+    "Goodwipes"
+   ]
+  },
+  {
+   "headline": "A French Banking Giant Quietly Swaps Its Face",
+   "summary": "Crédit Mutuel takes a new logo and identity from W Conran Design, landing on Brand New with the before-and-after up for judgment.",
+   "chip": {
+    "label": "Legacy rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_credit_mutuel_b_w_conran_design.php",
+   "brands": [
+    "Crédit Mutuel",
+    "W Conran Design"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Creators Rang Up $1B on TikTok Shop and Brought Birkenstock With Them",
+   "summary": "A Black Friday campaign where creators were the storefront. Sephora, Birkenstock and Stanley are among the brands that moved in this year.",
+   "chip": {
+    "label": "Hand Over the Mic",
+    "hot": true
+   },
+   "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+   "brands": [
+    "TikTok Shop",
+    "Sephora",
+    "Birkenstock",
+    "Stanley"
+   ]
+  },
+  {
+   "headline": "YouTube Ads Now Have a Checkout Button Inside Them",
+   "summary": "Google is adding UCP-powered checkout to YouTube Ads, which collapses the gap between seeing the thing and owning the thing.",
+   "chip": {
+    "label": "Funnel collapse",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/shoppers-can-now-buy-directly-within-youtube-ads/",
+   "brands": [
+    "YouTube",
+    "Google"
+   ]
+  },
+  {
+   "headline": "CMOs Think They Matter More. Their CEOs Are Not Sold.",
+   "summary": "Fewer than a third of surveyed CMOs say their budgets fit the job, and satisfaction with internal recognition fell again.",
+   "chip": {
+    "label": "Budget squeeze",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/cmos-see-marketings-business-impact-grow-ceos-arent-so-sure/876840/",
+   "brands": [
+    "Marketing Dive"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Hand Over the Mic",
+  "tracks": "Who gets to speak for a brand: real people and creators handed actual control, faces that can be licensed and generated, and characters the brand owns outright.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Dove",
+    "what": "dozens of real women in Super Bowl 61 spot"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ro",
+    "what": "gave Mindy Kaling creative control of GLP-1 campaign"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ogilvy",
+    "what": "launched AI-generated celebrity ad platform with CAA"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Publicis",
+    "what": "built a creator practice at Le Truc to elevate creators"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Comscore",
+    "what": "priced the creator gap at $50B for 2026"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Cheerios",
+    "what": "owned mascot BuzzBee fronts Super Bowl 61 ad"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Amazon",
+    "what": "multiyear Kai Cenat deal across Twitch and Prime Video"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Expedia",
+    "what": "borrowed Lily Collins and Emily in Paris to demo its tools"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Taco Bell",
+    "what": "fandom and music collaborators as the brand's voice"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Bel",
+    "what": "silent owned cow character cleared 2B+ impressions"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "AT&T",
+    "what": "building lasting ties with women's sports athletes"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Marriott International",
+    "what": "centennial campaign built on guests' experiences"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Publicis",
+    "what": "cast its own CEO in an AI holiday film"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "TikTok Shop",
+    "what": "creators drove $1B in Black Friday sales"
+   }
+  ],
+  "reading": "The mic now comes with a cash register attached: creators did not just talk about product on Black Friday, they sold a billion dollars of it. Expect 2027 creator budgets to migrate out of brand marketing and into commerce lines, where the spend defends itself."
+ },
+ "substack_prompt": "Write the post on which marketing spend comes with a receipt. Open with the gap Marketing Dive found: CMOs increasingly believe marketing drives business impact, and CEOs are not so sure, with under a third of CMOs saying their budget allocations fit the challenge. Then put two line items side by side: creators moving $1B of product on TikTok Shop over one Black Friday campaign, and Dove Men buying 30 seconds of Super Bowl 61 to introduce a refreshed look and new products. One proves itself by Monday. The other asks for patience and faith. Argue that the CEO trust gap is really a legibility gap, and that creator commerce keeps winning internal arguments because it arrives pre-attributed. Timely because budget season is closing right now. Close by asking what a brand loses when it only funds the provable half.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 4,
+   "adweek": 9,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}

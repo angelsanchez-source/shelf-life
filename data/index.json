@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-10",
- "count": 127,
+ "latest": "2026-12-11",
+ "count": 128,
  "editions": [
+  {
+   "date": "2026-12-11",
+   "edition": 129,
+   "headline": "Dove Men's \"Next Chapter\" Turns Out to Be a Whole New Cover",
+   "chips": [
+    {
+     "label": "Rebrand",
+     "hot": false
+    },
+    {
+     "label": "Super Bowl 61",
+     "hot": false
+    },
+    {
+     "label": "New Look, New Products",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "edition": 128,
@@ -2417,6 +2436,169 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "edition": 129,
+   "section": "The Big One",
+   "headline": "Dove Men's \"Next Chapter\" Turns Out to Be a Whole New Cover",
+   "summary": "Yesterday the news was that Dove Men is buying a Super Bowl 61 spot after 12 years away to introduce its next chapter. Today Marketing Dive fills in what that chapter actually contains: the Unilever line is updating its look and rolling out new products alongside the big game buy. That reorders the whole story. The 30 seconds are not the move, they are the announcement of the move. A refresh plus new SKUs plus the most expensive media slot in America, all landing together, is a brand deciding its problem was never awareness. It was what the brand currently means.",
+   "brands": [
+    "Dove Men+Care",
+    "Dove",
+    "Unilever",
+    "Super Bowl"
+   ],
+   "chips": [
+    {
+     "label": "Rebrand",
+     "hot": false
+    },
+    {
+     "label": "Super Bowl 61",
+     "hot": false
+    },
+    {
+     "label": "New Look, New Products",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/"
+  },
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "edition": 129,
+   "section": "Fresh on the Shelf",
+   "headline": "OpenAI Goes Shopping for a Consumer Marketer, Not a Tech One",
+   "summary": "Georgie Jeffreys joins as CMO from Uber, reporting to another Uber alum. The hire says OpenAI wants a brand, not just a product.",
+   "brands": [
+    "OpenAI",
+    "Uber"
+   ],
+   "chips": [
+    {
+     "label": "Consumer playbook import",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/"
+  },
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "edition": 129,
+   "section": "Fresh on the Shelf",
+   "headline": "Adweek's Branded Entertainment List Is a Map of Where Ads Went to Hide",
+   "summary": "Seven 2026 projects, from microdramas to Netflix integrations, showing how far brands will go to be content instead of interrupting it.",
+   "brands": [
+    "Netflix",
+    "Adweek"
+   ],
+   "chips": [
+    {
+     "label": "Brands as entertainment",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/creativity/7-branded-entertainment-projects-worth-watching-from-2026/"
+  },
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "edition": 129,
+   "section": "Fresh on the Shelf",
+   "headline": "Target and Goodwipes Are Trying to Make December Shoppers Stay Through February",
+   "summary": "An omnichannel pitch for converting seasonal baskets into year-round loyalty, built on unconventional touch points and consistency across them.",
+   "brands": [
+    "Target",
+    "Goodwipes"
+   ],
+   "chips": [
+    {
+     "label": "Seasonal to loyal",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/beyond-the-holiday-rush-how-target-and-goodwipes-turn-seasonal-shopping-into-year-round-brand-loyalty/"
+  },
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "edition": 129,
+   "section": "Fresh on the Shelf",
+   "headline": "A French Banking Giant Quietly Swaps Its Face",
+   "summary": "Crédit Mutuel takes a new logo and identity from W Conran Design, landing on Brand New with the before-and-after up for judgment.",
+   "brands": [
+    "Crédit Mutuel",
+    "W Conran Design"
+   ],
+   "chips": [
+    {
+     "label": "Legacy rebrand",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_credit_mutuel_b_w_conran_design.php"
+  },
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "edition": 129,
+   "section": "At the Register",
+   "headline": "Creators Rang Up $1B on TikTok Shop and Brought Birkenstock With Them",
+   "summary": "A Black Friday campaign where creators were the storefront. Sephora, Birkenstock and Stanley are among the brands that moved in this year.",
+   "brands": [
+    "TikTok Shop",
+    "Sephora",
+    "Birkenstock",
+    "Stanley"
+   ],
+   "chips": [
+    {
+     "label": "Hand Over the Mic",
+     "hot": true
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/"
+  },
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "edition": 129,
+   "section": "At the Register",
+   "headline": "YouTube Ads Now Have a Checkout Button Inside Them",
+   "summary": "Google is adding UCP-powered checkout to YouTube Ads, which collapses the gap between seeing the thing and owning the thing.",
+   "brands": [
+    "YouTube",
+    "Google"
+   ],
+   "chips": [
+    {
+     "label": "Funnel collapse",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/shoppers-can-now-buy-directly-within-youtube-ads/"
+  },
+  {
+   "date": "2026-12-11",
+   "date_label": "Dec 11, 2026",
+   "edition": 129,
+   "section": "At the Register",
+   "headline": "CMOs Think They Matter More. Their CEOs Are Not Sold.",
+   "summary": "Fewer than a third of surveyed CMOs say their budgets fit the job, and satisfaction with internal recognition fell again.",
+   "brands": [
+    "Marketing Dive"
+   ],
+   "chips": [
+    {
+     "label": "Budget squeeze",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/cmos-see-marketings-business-impact-grow-ceos-arent-so-sure/876840/"
+  },
   {
    "date": "2026-12-10",
    "date_label": "Dec 10, 2026",
