@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-11",
- "count": 128,
+ "latest": "2026-12-12",
+ "count": 129,
  "editions": [
+  {
+   "date": "2026-12-12",
+   "edition": 130,
+   "headline": "Dunkin' Brings Its Flavor Flex to an Aisle Where Nobody Can Taste the Ad",
+   "chips": [
+    {
+     "label": "Category Jump",
+     "hot": false
+    },
+    {
+     "label": "Licensed Equity",
+     "hot": false
+    },
+    {
+     "label": "Flavor as Positioning",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "edition": 129,
@@ -2436,6 +2455,166 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "edition": 130,
+   "section": "The Big One",
+   "headline": "Dunkin' Brings Its Flavor Flex to an Aisle Where Nobody Can Taste the Ad",
+   "summary": "Dunkin's at-home coffee line is not really a coffee business, it is a licensing deal: J.M. Smucker makes it, Dunkin's name sells it. The new BBH USA work leans all the way into the one thing the packaged aisle does not do, turning the line's sweet-treat flavors into actual desserts that look good enough to eat, set to a Chaka Khan tune. Packaged coffee is normally sold on roast, price and routine. Dunkin' is selling it on appetite, the same way it sells a seasonal drive-thru drink. The interesting part is the transfer. Can a flavor-novelty identity built at the window survive a shelf where nobody gets a sip first?",
+   "brands": [
+    "Dunkin'",
+    "J.M. Smucker",
+    "BBH USA"
+   ],
+   "chips": [
+    {
+     "label": "Category Jump",
+     "hot": false
+    },
+    {
+     "label": "Licensed Equity",
+     "hot": false
+    },
+    {
+     "label": "Flavor as Positioning",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/"
+  },
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "edition": 130,
+   "section": "Fresh on the Shelf",
+   "headline": "Ritual Goes Looking for the Customer the Supplement Aisle Skipped",
+   "summary": "Marketing Brew gets inside the brand's push into perimenopause products, a life stage the category has mostly marketed around rather than to.",
+   "brands": [
+    "Ritual"
+   ],
+   "chips": [
+    {
+     "label": "Life-stage expansion",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy"
+  },
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "edition": 130,
+   "section": "Fresh on the Shelf",
+   "headline": "The New York Philharmonic Hands Its Identity Over to JKR",
+   "summary": "Brand New gives the rebrand the full Reviewed treatment, before-and-after included. A legacy institution deciding it should look like it is still playing.",
+   "brands": [
+    "New York Philharmonic",
+    "JKR"
+   ],
+   "chips": [
+    {
+     "label": "Legacy rebrand",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_new_york_philharmonic_by_jkr.php"
+  },
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "edition": 130,
+   "section": "Fresh on the Shelf",
+   "headline": "Ulta Stopped Treating TikTok Shop Like a Shelf and It Started Working",
+   "summary": "Kelly Mahoney on the retailer's human-led AI strategy, and why the TikTok Shop math changed once Ulta quit calling it a distribution channel.",
+   "brands": [
+    "Ulta Beauty",
+    "TikTok Shop"
+   ],
+   "chips": [
+    {
+     "label": "Hand Over the Mic",
+     "hot": true
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/"
+  },
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "edition": 130,
+   "section": "Fresh on the Shelf",
+   "headline": "Meta Is Buying Attention for Muse and Not Getting Growth",
+   "summary": "Nearly half of Meta's Q4 ad budget so far has gone to promoting its personal AI agent. Growth has stalled anyway.",
+   "brands": [
+    "Meta"
+   ],
+   "chips": [
+    {
+     "label": "Spend-first launch",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/"
+  },
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "edition": 130,
+   "section": "At the Register",
+   "headline": "Netflix Takes the World Cup and Fox Says It Out Loud",
+   "summary": "Netflix wins World Cup rights from FIFA, and Fox Sports responds by warning that the tournament's momentum is now in jeopardy.",
+   "brands": [
+    "Netflix",
+    "FIFA",
+    "Fox",
+    "World Cup"
+   ],
+   "chips": [
+    {
+     "label": "Rights land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/convergent-tv/netflix-wins-world-cup-rights-from-fifa-drawing-fox-rebuke/"
+  },
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "edition": 130,
+   "section": "At the Register",
+   "headline": "Lowe's Wants a Billion-Dollar Ad Business Inside Its Own Store",
+   "summary": "Lowe's Media Network is set to pass $500 million this year with $1 billion as the target. Retail media is the margin now.",
+   "brands": [
+    "Lowe's"
+   ],
+   "chips": [
+    {
+     "label": "Retail media build",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/"
+  },
+  {
+   "date": "2026-12-12",
+   "date_label": "Dec 12, 2026",
+   "edition": 130,
+   "section": "At the Register",
+   "headline": "Little Caesars Renews With the NFL and Calls It a Global Platform",
+   "summary": "The multiyear deal buys the value QSR a bigger presence at the NFL's expanding international games, which is a cheap passport for a pizza chain.",
+   "brands": [
+    "Little Caesars",
+    "NFL"
+   ],
+   "chips": [
+    {
+     "label": "Sponsorship as platform",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/"
+  },
   {
    "date": "2026-12-11",
    "date_label": "Dec 11, 2026",

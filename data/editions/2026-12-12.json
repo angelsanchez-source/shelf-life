@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-12",
+ "edition": 130,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Category Jump",
+    "hot": false
+   },
+   {
+    "label": "Licensed Equity",
+    "hot": false
+   },
+   {
+    "label": "Flavor as Positioning",
+    "hot": false
+   }
+  ],
+  "headline": "Dunkin' Brings Its Flavor Flex to an Aisle Where Nobody Can Taste the Ad",
+  "summary": "Dunkin's at-home coffee line is not really a coffee business, it is a licensing deal: J.M. Smucker makes it, Dunkin's name sells it. The new BBH USA work leans all the way into the one thing the packaged aisle does not do, turning the line's sweet-treat flavors into actual desserts that look good enough to eat, set to a Chaka Khan tune. Packaged coffee is normally sold on roast, price and routine. Dunkin' is selling it on appetite, the same way it sells a seasonal drive-thru drink. The interesting part is the transfer. Can a flavor-novelty identity built at the window survive a shelf where nobody gets a sip first?",
+  "why_it_matters": "Every restaurant brand with a licensed CPG line hits the same wall: the equity was built on an experience the grocery version can only approximate. Lean hard into flavor theater and you write a promise the bag has to keep. Dunkin' is betting its hardest-working asset travels.",
+  "take_starter": "When a restaurant brand licenses its name into a grocery aisle, who actually owns the flavor promise, the brand that built it or the manufacturer that has to deliver it?",
+  "url": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/",
+  "brands": [
+   "Dunkin'",
+   "J.M. Smucker",
+   "BBH USA"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Ritual Goes Looking for the Customer the Supplement Aisle Skipped",
+   "summary": "Marketing Brew gets inside the brand's push into perimenopause products, a life stage the category has mostly marketed around rather than to.",
+   "chip": {
+    "label": "Life-stage expansion",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy",
+   "brands": [
+    "Ritual"
+   ]
+  },
+  {
+   "headline": "The New York Philharmonic Hands Its Identity Over to JKR",
+   "summary": "Brand New gives the rebrand the full Reviewed treatment, before-and-after included. A legacy institution deciding it should look like it is still playing.",
+   "chip": {
+    "label": "Legacy rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_new_york_philharmonic_by_jkr.php",
+   "brands": [
+    "New York Philharmonic",
+    "JKR"
+   ]
+  },
+  {
+   "headline": "Ulta Stopped Treating TikTok Shop Like a Shelf and It Started Working",
+   "summary": "Kelly Mahoney on the retailer's human-led AI strategy, and why the TikTok Shop math changed once Ulta quit calling it a distribution channel.",
+   "chip": {
+    "label": "Hand Over the Mic",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/",
+   "brands": [
+    "Ulta Beauty",
+    "TikTok Shop"
+   ]
+  },
+  {
+   "headline": "Meta Is Buying Attention for Muse and Not Getting Growth",
+   "summary": "Nearly half of Meta's Q4 ad budget so far has gone to promoting its personal AI agent. Growth has stalled anyway.",
+   "chip": {
+    "label": "Spend-first launch",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+   "brands": [
+    "Meta"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Netflix Takes the World Cup and Fox Says It Out Loud",
+   "summary": "Netflix wins World Cup rights from FIFA, and Fox Sports responds by warning that the tournament's momentum is now in jeopardy.",
+   "chip": {
+    "label": "Rights land grab",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/netflix-wins-world-cup-rights-from-fifa-drawing-fox-rebuke/",
+   "brands": [
+    "Netflix",
+    "FIFA",
+    "Fox",
+    "World Cup"
+   ]
+  },
+  {
+   "headline": "Lowe's Wants a Billion-Dollar Ad Business Inside Its Own Store",
+   "summary": "Lowe's Media Network is set to pass $500 million this year with $1 billion as the target. Retail media is the margin now.",
+   "chip": {
+    "label": "Retail media build",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/",
+   "brands": [
+    "Lowe's"
+   ]
+  },
+  {
+   "headline": "Little Caesars Renews With the NFL and Calls It a Global Platform",
+   "summary": "The multiyear deal buys the value QSR a bigger presence at the NFL's expanding international games, which is a cheap passport for a pizza chain.",
+   "chip": {
+    "label": "Sponsorship as platform",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/",
+   "brands": [
+    "Little Caesars",
+    "NFL"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Hand Over the Mic",
+  "tracks": "Who gets to speak for a brand: real people and creators handed actual control, faces that can be licensed and generated, and characters the brand owns outright.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Dove",
+    "what": "dozens of real women in Super Bowl 61 spot"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ro",
+    "what": "gave Mindy Kaling creative control of GLP-1 campaign"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ogilvy",
+    "what": "launched AI-generated celebrity ad platform with CAA"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Publicis",
+    "what": "built a creator practice at Le Truc to elevate creators"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Comscore",
+    "what": "priced the creator gap at $50B for 2026"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Cheerios",
+    "what": "owned mascot BuzzBee fronts Super Bowl 61 ad"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Amazon",
+    "what": "multiyear Kai Cenat deal across Twitch and Prime Video"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Expedia",
+    "what": "borrowed Lily Collins and Emily in Paris to demo its tools"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Taco Bell",
+    "what": "fandom and music collaborators as the brand's voice"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Bel",
+    "what": "silent owned cow character cleared 2B+ impressions"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "AT&T",
+    "what": "building lasting ties with women's sports athletes"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Marriott International",
+    "what": "centennial campaign built on guests' experiences"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Publicis",
+    "what": "cast its own CEO in an AI holiday film"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "TikTok Shop",
+    "what": "creators drove $1B in Black Friday sales"
+   },
+   {
+    "date": "2026-12-11",
+    "brand": "Ulta Beauty",
+    "what": "human-led AI plan, TikTok Shop as community not channel"
+   }
+  ],
+  "reading": "Ulta points at the pattern's next phase: handing over the mic only pays once you stop treating the people holding it as a distribution channel. Expect 2027 briefs to judge creator work on community signals first and conversion second, because the brands running that order backwards keep stalling out."
+ },
+ "substack_prompt": "Write the post on growth by adjacency. Three of today's moves are the same move: Dunkin' pushing its drive-thru flavor identity into the at-home coffee aisle through a J.M. Smucker license, Ritual walking into perimenopause products the supplement category markets around, and Little Caesars using an NFL renewal as the spine of a global brand platform. None of them are defending the core. All of them are renting someone else's traffic, whether that is a grocery shelf, an underserved life stage, or a league's international calendar. Your angle: adjacency is now cheaper than loyalty, and the risk has moved from awareness to delivery, because the new audience meets the brand through a product the brand does not fully control. Timely because 2027 plans are getting locked this month.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 2,
+   "adweek": 10,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}
