@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-13",
+ "edition": 131,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Category Shift",
+    "hot": false
+   },
+   {
+    "label": "Agentic Commerce",
+    "hot": false
+   },
+   {
+    "label": "Shelf Economics",
+    "hot": false
+   }
+  ],
+  "headline": "The Robot Shopper Had a Tiny Year, and 2027 Is the Whole Argument",
+  "summary": "Marketing Brew's read on agentic shopping opens with a number that should calm anyone who spent 2026 panicking about it: agents accounted for a tiny percentage of sales this year. The piece lays out a split room. Some experts are bullish on how big it gets in 2027, and plenty of obstacles to that growth are still sitting there unsolved. The interesting part is the question underneath. Every tool in a CPG marketer's kit, the shelf block, the pack design, the end cap, assumes a human eye does the choosing. Agentic shopping does not promise to kill that assumption. It promises to make it optional.",
+  "why_it_matters": "Brand equity at the shelf is a visual argument, and a visual argument only works on someone who looks. The hedge is not redesigning for robots. It is building demand that arrives at the basket already decided, because an agent rewards the brand a customer names, not the one they notice.",
+  "take_starter": "If an agent does the choosing, does packaging quietly become a cost line instead of a brand asset?",
+  "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption",
+  "brands": [
+   "Marketing Brew"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Kind Studio Hands Hatching Dragons a Whole New Face",
+   "summary": "A new logo and identity with a before-and-after that does the arguing for it. Brand New filed it under Noted, which is its own kind of compliment.",
+   "chip": {
+    "label": "Before-and-after reset",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_hatching_dragons_by_kind_studio.php",
+   "brands": [
+    "Hatching Dragons",
+    "Kind Studio"
+   ]
+  },
+  {
+   "headline": "Campus Goes Big Sans, All the Way Down to the Product",
+   "summary": "6D redid the logo, the identity and the product design, and Brand New gave the whole thing the full Reviewed treatment under the headline Big Sans on Campus.",
+   "chip": {
+    "label": "Big sans switch",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_identity_and_product_design_for_campus_by_6d.php",
+   "brands": [
+    "Campus",
+    "6D"
+   ]
+  },
+  {
+   "headline": "AREA 17's Spellbook Rebrand Is the Week's Comment-Section Event",
+   "summary": "Fifty-seven comments on a Noted post, more than anything else on Brand New this week bar one. The before-and-after is doing something to people.",
+   "chip": {
+    "label": "Comment-thread magnet",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_spellbook_by_area_17.php",
+   "brands": [
+    "Spellbook",
+    "AREA 17"
+   ]
+  },
+  {
+   "headline": "ShopMy Spends Less on Ads and More on a Room People Walk Into",
+   "summary": "The company pared down its paid media and put the effort into an experiential holiday market instead. Fewer impressions, more standing around.",
+   "chip": {
+    "label": "Paid-to-experiential swap",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market",
+   "brands": [
+    "ShopMy"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "The Voice Question Just Became an Invoice Question",
+   "summary": "Inside the push to compensate brands, creators and publishers when AI systems use their content. Whoever holds the mic now wants a payment schedule.",
+   "chip": {
+    "label": "Hand Over the Mic",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Meta Keeps Raising the Rent",
+   "summary": "Ad prices on Meta keep climbing, and Marketing Brew walks through how media buyers are reworking their plans to absorb the increase.",
+   "chip": {
+    "label": "Price inflation",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta",
+   "brands": [
+    "Meta"
+   ]
+  },
+  {
+   "headline": "More Job, Same Money: The State of the CMO",
+   "summary": "AI made marketing more important and handed the top job more expectations and responsibilities. Budgets, per the research, stayed largely flat.",
+   "chip": {
+    "label": "Flat-budget squeeze",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/the-state-of-the-cmo",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Hand Over the Mic",
+  "tracks": "Who gets to speak for a brand: real people and creators handed actual control, faces that can be licensed and generated, and characters the brand owns outright.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Dove",
+    "what": "dozens of real women in Super Bowl 61 spot"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ro",
+    "what": "gave Mindy Kaling creative control of GLP-1 campaign"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Ogilvy",
+    "what": "launched AI-generated celebrity ad platform with CAA"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Publicis",
+    "what": "built a creator practice at Le Truc to elevate creators"
+   },
+   {
+    "date": "2026-12-07",
+    "brand": "Comscore",
+    "what": "priced the creator gap at $50B for 2026"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Cheerios",
+    "what": "owned mascot BuzzBee fronts Super Bowl 61 ad"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Amazon",
+    "what": "multiyear Kai Cenat deal across Twitch and Prime Video"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Expedia",
+    "what": "borrowed Lily Collins and Emily in Paris to demo its tools"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Taco Bell",
+    "what": "fandom and music collaborators as the brand's voice"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "Bel",
+    "what": "silent owned cow character cleared 2B+ impressions"
+   },
+   {
+    "date": "2026-12-08",
+    "brand": "AT&T",
+    "what": "building lasting ties with women's sports athletes"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Marriott International",
+    "what": "centennial campaign built on guests' experiences"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Publicis",
+    "what": "cast its own CEO in an AI holiday film"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "TikTok Shop",
+    "what": "creators drove $1B in Black Friday sales"
+   },
+   {
+    "date": "2026-12-11",
+    "brand": "Ulta Beauty",
+    "what": "human-led AI plan, TikTok Shop as community not channel"
+   }
+  ],
+  "reading": "No new brand joined the tally today, but the register shows where it is heading: handing over the mic is turning into a question of who gets paid when a machine reuses the voice. Expect 2027 creator and talent contracts to treat AI-reuse clauses as standard paperwork rather than a negotiation."
+ },
+ "substack_prompt": "Write the one about what a logo is for when the shopper is a machine. Today's inputs set up the collision for you: Marketing Brew reports agentic shopping was a tiny share of 2026 sales with real obstacles still ahead, while Brand New's week is wall-to-wall identity work, with Campus, Spellbook and Hatching Dragons all turning in before-and-afters built for human eyes. Your angle: every rebrand is a bet that someone looks, and the agentic case is a bet that fewer people will. Resolve it by separating noticing from naming. Visual equity wins the scan, verbal equity wins the prompt, and most brands only budget for the first one. Timely because 2027 plans are getting locked this month, and the identity invoices are being signed in the same week the agentic-commerce slide goes into every deck.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 0,
+   "adweek": 0,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}
