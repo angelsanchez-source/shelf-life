@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-14",
+ "edition": 132,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Holiday Format",
+    "hot": false
+   },
+   {
+    "label": "Category Saturation",
+    "hot": false
+   },
+   {
+    "label": "Brand Extension",
+    "hot": false
+   }
+  ],
+  "headline": "The Advent Calendar Became a Category, and Categories Get Crowded",
+  "summary": "Marketing Brew's featured brand-strategy story asks the question every brand team quietly asked itself in November: have we hit peak branded Advent calendar, or is there still room to innovate? It is less a trend obituary than a how-not-to, with marketing experts offering tips for running an Advent campaign without becoming the next Skims. The interesting part is the format problem underneath. The Advent calendar started life as a gift and has become a media buy. Two dozen doors is a lot of surface area to fill with product, and a lot of separate chances to be the one that goes wrong.",
+  "why_it_matters": "Every holiday format eventually stops being a differentiator and starts being table stakes, and this one got there fast. Once a brand ships a calendar because its competitors shipped one, the differentiation moves from the product inside to the reveal around it, and a mediocre execution now earns more attention than a good one.",
+  "take_starter": "When a format goes from gift to expectation, is the braver December move to skip it entirely?",
+  "url": "https://www.marketingbrew.com/stories/branded-advent-calendar-strategy-innovation-skims",
+  "brands": [
+   "Skims",
+   "Marketing Brew"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Visa Gets a New Identity and an Unsettled V",
+   "summary": "Base Design reworked Visa's identity and Brand New ran the review under the headline To V or Not to V. Fifty-five comments say the question is not closed.",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_visa_by_base_design.php",
+   "brands": [
+    "Visa",
+    "Base Design"
+   ]
+  },
+  {
+   "headline": "The Philharmonic Picks Up a JKR Makeover and the Week's Loudest Thread",
+   "summary": "New logo and identity for the New York Philharmonic, filed under The Symphony that Never Sleeps. Ninety-five comments, more than anything else on Brand New this week.",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_new_york_philharmonic_by_jkr.php",
+   "brands": [
+    "New York Philharmonic",
+    "JKR"
+   ]
+  },
+  {
+   "headline": "Ritual Walks Straight Into the Life Stage Nobody Markets To",
+   "summary": "Marketing Brew goes inside Ritual's push into perimenopause products, which is a brand claiming a life stage most of the category still routes politely around.",
+   "chip": {
+    "label": "Category jump",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy",
+   "brands": [
+    "Ritual"
+   ]
+  },
+  {
+   "headline": "The Golden Knights Would Like to Manufacture Some Heritage, Please",
+   "summary": "Vegas Golden Knights marketing aims to break tradition and create new ones. A rare sports brand admitting out loud that heritage is something you build on purpose.",
+   "chip": {
+    "label": "Heritage invention",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/vegas-golden-knights-marketing",
+   "brands": [
+    "Vegas Golden Knights"
+   ]
+  },
+  {
+   "headline": "Store 260 Opens With a Pun and Thirty-Three Opinions",
+   "summary": "Hoodzpah built the logo and identity for Store 260, and Brand New filed it Noted under That Shop has Saled. The pun is doing honest work.",
+   "chip": {
+    "label": "Brand-new launch",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_store_260_by_hoodzpah.php",
+   "brands": [
+    "Store 260",
+    "Hoodzpah"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Data Centers Discover They Need to Be Liked",
+   "summary": "Ad spend on data center messaging is surging ahead of the midterms. Infrastructure now needs persuasion done on its behalf, which is a brand problem wearing a spend chart.",
+   "chip": {
+    "label": "Issue-ad surge",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/ad-spend-data-center-messaging-midterm-surge",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "A New Line Item Is Being Invented in Front of Us",
+   "summary": "Agencies are working out how to evaluate the AEO platform landscape, which is how budget categories get born: confusion first, invoices shortly after.",
+   "chip": {
+    "label": "New line item",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/agencies-evaluating-aeo-platforms",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "The Pop-Up Now Comes With an Operations Manual",
+   "summary": "Marketing Brew's deep dive on how to pull off a brand pop-up. When a stunt gets a playbook, it has officially graduated into a budget line.",
+   "chip": {
+    "label": "Experiential spend",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/how-to-pull-off-a-brand-pop-up",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The December Repaint",
+  "tracks": "Institutions and challengers shipping new logos and identities in the last weeks of the year, when the fiscal calendar, not the brand, sets the launch date.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Visa",
+    "what": "new identity by Base Design"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Campus",
+    "what": "logo, identity and product design by 6D"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Spellbook",
+    "what": "new logo and identity by AREA 17"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "New York Philharmonic",
+    "what": "new logo and identity by JKR"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "Crédit Mutuel",
+    "what": "new logo and identity by W Conran Design"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "University of Bath",
+    "what": "new logo, before-and-after filed Spotted"
+   },
+   {
+    "date": "2026-12-11",
+    "brand": "Hatching Dragons",
+    "what": "new logo and identity by Kind Studio"
+   }
+  ],
+  "reading": "Seven identities in five days, from a global payments mark to a university's logo, all shipping before the calendar flips. Rebrands cluster in December because budgets close then and the new look has to be in January's first deck. Expect a second wave in the opening weeks of January from everyone who missed the window."
+ },
+ "substack_prompt": "Write the one about December as a deadline. Two things landed in the same week: Marketing Brew asked whether the branded Advent calendar has peaked, naming Skims as the thing not to become, and Brand New shipped seven new identities in five days, Visa and the New York Philharmonic among them. Both are December behaviors. The calendar is a format brands buy because the month demands a gesture. The rebrand is a project brands finish because the fiscal year demands a finish line. Your angle: deadline-driven brand work is the most predictable work there is, which is exactly why it stops differentiating. Then ask what a brand would do in December if nobody were watching the clock. Timely because the 2027 plan gets signed this month, and a good share of it is already calendar-shaped.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 0,
+   "adweek": 0,
+   "page_scans": 2
+  },
+  "made_cut": 9
+ }
+}

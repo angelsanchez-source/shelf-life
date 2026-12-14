@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-13",
- "count": 130,
+ "latest": "2026-12-14",
+ "count": 131,
  "editions": [
+  {
+   "date": "2026-12-14",
+   "edition": 132,
+   "headline": "The Advent Calendar Became a Category, and Categories Get Crowded",
+   "chips": [
+    {
+     "label": "Holiday Format",
+     "hot": false
+    },
+    {
+     "label": "Category Saturation",
+     "hot": false
+    },
+    {
+     "label": "Brand Extension",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "edition": 131,
@@ -2474,6 +2493,180 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "The Big One",
+   "headline": "The Advent Calendar Became a Category, and Categories Get Crowded",
+   "summary": "Marketing Brew's featured brand-strategy story asks the question every brand team quietly asked itself in November: have we hit peak branded Advent calendar, or is there still room to innovate? It is less a trend obituary than a how-not-to, with marketing experts offering tips for running an Advent campaign without becoming the next Skims. The interesting part is the format problem underneath. The Advent calendar started life as a gift and has become a media buy. Two dozen doors is a lot of surface area to fill with product, and a lot of separate chances to be the one that goes wrong.",
+   "brands": [
+    "Skims",
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Holiday Format",
+     "hot": false
+    },
+    {
+     "label": "Category Saturation",
+     "hot": false
+    },
+    {
+     "label": "Brand Extension",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/branded-advent-calendar-strategy-innovation-skims"
+  },
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "Fresh on the Shelf",
+   "headline": "Visa Gets a New Identity and an Unsettled V",
+   "summary": "Base Design reworked Visa's identity and Brand New ran the review under the headline To V or Not to V. Fifty-five comments say the question is not closed.",
+   "brands": [
+    "Visa",
+    "Base Design"
+   ],
+   "chips": [
+    {
+     "label": "December repaint",
+     "hot": true
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_visa_by_base_design.php"
+  },
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "Fresh on the Shelf",
+   "headline": "The Philharmonic Picks Up a JKR Makeover and the Week's Loudest Thread",
+   "summary": "New logo and identity for the New York Philharmonic, filed under The Symphony that Never Sleeps. Ninety-five comments, more than anything else on Brand New this week.",
+   "brands": [
+    "New York Philharmonic",
+    "JKR"
+   ],
+   "chips": [
+    {
+     "label": "December repaint",
+     "hot": true
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_new_york_philharmonic_by_jkr.php"
+  },
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "Fresh on the Shelf",
+   "headline": "Ritual Walks Straight Into the Life Stage Nobody Markets To",
+   "summary": "Marketing Brew goes inside Ritual's push into perimenopause products, which is a brand claiming a life stage most of the category still routes politely around.",
+   "brands": [
+    "Ritual"
+   ],
+   "chips": [
+    {
+     "label": "Category jump",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy"
+  },
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "Fresh on the Shelf",
+   "headline": "The Golden Knights Would Like to Manufacture Some Heritage, Please",
+   "summary": "Vegas Golden Knights marketing aims to break tradition and create new ones. A rare sports brand admitting out loud that heritage is something you build on purpose.",
+   "brands": [
+    "Vegas Golden Knights"
+   ],
+   "chips": [
+    {
+     "label": "Heritage invention",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/vegas-golden-knights-marketing"
+  },
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "Fresh on the Shelf",
+   "headline": "Store 260 Opens With a Pun and Thirty-Three Opinions",
+   "summary": "Hoodzpah built the logo and identity for Store 260, and Brand New filed it Noted under That Shop has Saled. The pun is doing honest work.",
+   "brands": [
+    "Store 260",
+    "Hoodzpah"
+   ],
+   "chips": [
+    {
+     "label": "Brand-new launch",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_store_260_by_hoodzpah.php"
+  },
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "At the Register",
+   "headline": "Data Centers Discover They Need to Be Liked",
+   "summary": "Ad spend on data center messaging is surging ahead of the midterms. Infrastructure now needs persuasion done on its behalf, which is a brand problem wearing a spend chart.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Issue-ad surge",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ad-spend-data-center-messaging-midterm-surge"
+  },
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "At the Register",
+   "headline": "A New Line Item Is Being Invented in Front of Us",
+   "summary": "Agencies are working out how to evaluate the AEO platform landscape, which is how budget categories get born: confusion first, invoices shortly after.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "New line item",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/agencies-evaluating-aeo-platforms"
+  },
+  {
+   "date": "2026-12-14",
+   "date_label": "Dec 14, 2026",
+   "edition": 132,
+   "section": "At the Register",
+   "headline": "The Pop-Up Now Comes With an Operations Manual",
+   "summary": "Marketing Brew's deep dive on how to pull off a brand pop-up. When a stunt gets a playbook, it has officially graduated into a budget line.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Experiential spend",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/how-to-pull-off-a-brand-pop-up"
+  },
   {
    "date": "2026-12-13",
    "date_label": "Dec 13, 2026",
