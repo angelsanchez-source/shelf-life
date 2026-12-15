@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-15",
+ "edition": 133,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Category Jump",
+    "hot": false
+   },
+   {
+    "label": "Fandom as Asset",
+    "hot": false
+   },
+   {
+    "label": "Repositioning",
+    "hot": false
+   }
+  ],
+  "headline": "Mattel Would Like to Stop Being Judged by the Toy Aisle",
+  "summary": "Chief Commercial Officer Sanjay Luthra is describing Mattel as an entertainment company that happens to make toys, and the hinge of the argument is fandom. The strategy is brand-centric on purpose: as commerce and content converge, the thing you are managing is not a product line but an audience with feelings about it. That reframe changes who Mattel competes with, who it partners with, and what a good year even looks like. A toymaker counts shipments. An entertainment company counts attachment, and attachment is the thing you can extend into formats a shelf cannot hold.",
+  "why_it_matters": "Every legacy manufacturer is staring at the same math: product margin is flat, IP margin is not. Calling yourself an entertainment company is cheap. Rebuilding commercial strategy around fandom is expensive, and Mattel is doing the expensive one. That puts quiet pressure on every heritage brand still selling the object instead of the allegiance.",
+  "take_starter": "If your brand's real asset is the fandom rather than the product, what line in your P&L has to change first?",
+  "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/",
+  "brands": [
+   "Mattel"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Prada Picks a Boring Name on Purpose",
+   "summary": "Adweek reads Prada's rebrand as the Meta and Tapestry move: give the parent a neutral corporate name so the house brand stays untouched and the company keeps room to grow.",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/pradas-rebrand-shows-why-boring-corporate-names-work/",
+   "brands": [
+    "Prada",
+    "Meta",
+    "Tapestry"
+   ]
+  },
+  {
+   "headline": "State Farm's Talking Stanchion Pad Clocks Back In",
+   "summary": "Stan, who previously shared a spot with Caitlin Clark, returns for basketball season as State Farm ties its in-stadium assets directly to its advertising.",
+   "chip": {
+    "label": "Brand character revival",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/state-farms-talking-stanchion-pad-returns-to-support-basketball-marketing/877203/",
+   "brands": [
+    "State Farm"
+   ]
+  },
+  {
+   "headline": "Mariah Carey and Santa Finally Get a Night Off",
+   "summary": "Uber Courier's holiday spot sits Mariah Carey and Santa Claus down to spill the tea, which is two seasonal workloads outsourced in a single ad.",
+   "chip": {
+    "label": "Holiday cameo",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/mariah-carey-and-santa-spill-the-tea-in-uber-couriers-holiday-ad/",
+   "brands": [
+    "Uber"
+   ]
+  },
+  {
+   "headline": "Modelo Follows the Fans From the Field to the Floor",
+   "summary": "Modelo is doubling down on college basketball, extending a sponsorship it already built rather than buying a brand-new audience from scratch.",
+   "chip": {
+    "label": "Sponsorship extension",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/modelo-college-football-basketball-ncaa",
+   "brands": [
+    "Modelo"
+   ]
+  },
+  {
+   "headline": "Basel Tourism Gets Repainted Before the Year Runs Out",
+   "summary": "MADE Identity's new logo and identity for Basel Tourism landed Monday as a Brand New review, headlined When it Rhines it Pours. The before-and-after does the arguing.",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_basel_tourism_by_made_identity.php",
+   "brands": [
+    "Basel Tourism",
+    "MADE Identity"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "A Tea Brand's Best New Salesperson Works Inside Meta",
+   "summary": "Art of Tea logged nearly 2,500 organic conversions from Meta's Muse in November, about 1,000 more from paid, and its first 15 in-agent purchases. ChatGPT drove 267.",
+   "chip": {
+    "label": "New channel",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/",
+   "brands": [
+    "Art of Tea",
+    "Meta",
+    "ChatGPT"
+   ]
+  },
+  {
+   "headline": "Somebody Has to Pay for What the Robots Are Eating",
+   "summary": "Marketing Brew goes inside the push for content compensation in the AI era, which is the fight over who gets paid when brands, creators and publishers become the raw material.",
+   "chip": {
+    "label": "New line item",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Creator Budgets Are Asked to Grow Up in 2027",
+   "summary": "The IAB says next year's unlock is senior leadership buy-in and one unified approach to measurement, which is how a test budget turns into a real one.",
+   "chip": {
+    "label": "Budget maturation",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-marketers-can-optimize-their-creator-marketing-strategies-in-2027/876967/",
+   "brands": [
+    "IAB"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The December Repaint",
+  "tracks": "Institutions and challengers shipping new logos and identities in the last weeks of the year, when the fiscal calendar, not the brand, sets the launch date.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Visa",
+    "what": "new identity by Base Design"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Campus",
+    "what": "logo, identity and product design by 6D"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Spellbook",
+    "what": "new logo and identity by AREA 17"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "New York Philharmonic",
+    "what": "new logo and identity by JKR"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "Crédit Mutuel",
+    "what": "new logo and identity by W Conran Design"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "University of Bath",
+    "what": "new logo, before-and-after filed Spotted"
+   },
+   {
+    "date": "2026-12-11",
+    "brand": "Hatching Dragons",
+    "what": "new logo and identity by Kind Studio"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Basel Tourism",
+    "what": "new logo and identity by MADE Identity"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Definely",
+    "what": "new logo and identity by Studio DRAMA"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "SuperPlane",
+    "what": "new logo and identity by Metabrand"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Prada",
+    "what": "rebrand toward a neutral corporate name"
+   }
+  ],
+  "reading": "Eleven marks in eight days, and now a luxury house renaming its parent. The repaint is not a creative cycle, it is a fiscal one: finish before the books close, launch before January's first deck. Expect the overflow in the opening weeks of the new year."
+ },
+ "substack_prompt": "Write the one about room to grow. Two stories landed on the same day: Mattel's chief commercial officer repositioning a toymaker as an entertainment company built on fandom, and Adweek arguing that Prada's rebrand works because boring parent-company names leave room to grow, the way Meta and Tapestry did. Both are the same maneuver from opposite ends. Mattel is widening what the brand is allowed to mean. Prada is building a container neutral enough to hold whatever comes next. Your angle: optionality is a brand design brief now, not a corporate-structure footnote. Timely because 2027 plans are signed this month, and most of them quietly assume the category you are in today is the category you will be in next year.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 6,
+   "adweek": 9,
+   "page_scans": 2
+  },
+  "made_cut": 9
+ }
+}
