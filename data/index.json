@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-15",
- "count": 132,
+ "latest": "2026-12-16",
+ "count": 133,
  "editions": [
+  {
+   "date": "2026-12-16",
+   "edition": 134,
+   "headline": "Corona's Nonalcoholic Play Is a Mailing List Made of Actual Mail",
+   "chips": [
+    {
+     "label": "Category Expansion",
+     "hot": false
+    },
+    {
+     "label": "Offline Channel",
+     "hot": false
+    },
+    {
+     "label": "Dry January Land Grab",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "edition": 133,
@@ -2512,6 +2531,165 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "edition": 134,
+   "section": "The Big One",
+   "headline": "Corona's Nonalcoholic Play Is a Mailing List Made of Actual Mail",
+   "summary": "Corona is building a club around its nonalcoholic brand, and the club runs on paper. Dry-ish Dispatch sends members a weekly mailer stuffed with items meant to get them away from screens for the length of Dry January. Look at the construction: the product is the zero-proof beer, the brand asset is the ritual around it, and the media is a mailbox. Corona is not renting attention in January, it is booking a standing weekly appointment with the exact people who are reconsidering alcohol right now, in the one channel nobody else is fighting over.",
+   "brands": [
+    "Corona"
+   ],
+   "chips": [
+    {
+     "label": "Category Expansion",
+     "hot": false
+    },
+    {
+     "label": "Offline Channel",
+     "hot": false
+    },
+    {
+     "label": "Dry January Land Grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/corona-boosts-non-alcoholic-brand-with-dry-january-snail-mail-club/877277/"
+  },
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "edition": 134,
+   "section": "Fresh on the Shelf",
+   "headline": "Netflix Would Like to Widen the Definition of Holiday Movie",
+   "summary": "Kieran Culkin fronts a campaign arguing what counts as a holiday film, backed by a content hub, New York pop-ups and a social series with Cardi B, Romy Mars and Julia Fox.",
+   "brands": [
+    "Netflix"
+   ],
+   "chips": [
+    {
+     "label": "Category redefinition",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/netflix-taps-kieran-culkin-to-redefine-what-counts-as-a-holiday-film/877185/"
+  },
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "edition": 134,
+   "section": "Fresh on the Shelf",
+   "headline": "OpenAI Shoots ChatGPT on Film Like It's a Prestige Drama",
+   "summary": "One ordinary day cut as a movie trailer, shot on 35mm with real actors on location. The AI company's answer to AI slop is expensive analog craft.",
+   "brands": [
+    "OpenAI",
+    "ChatGPT"
+   ],
+   "chips": [
+    {
+     "label": "Craft flex",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/creativity/openais-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-chatgpt/"
+  },
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "edition": 134,
+   "section": "Fresh on the Shelf",
+   "headline": "Guaba Gets a Wave With Words",
+   "summary": "Constança Soromenho Studio's new logo and identity for Guaba landed Tuesday as a Brand New review, headlined A Wave with Words.",
+   "brands": [
+    "Guaba",
+    "Constança Soromenho Studio"
+   ],
+   "chips": [
+    {
+     "label": "December repaint",
+     "hot": true
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_guaba_by_constanca_soromenho_studio.php"
+  },
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "edition": 134,
+   "section": "Fresh on the Shelf",
+   "headline": "Starforge Files Its Identity Under May the Forge Be With You",
+   "summary": "Studio zur Strassen's new logo and identity for Starforge posted Tuesday under Noted, which is Brand New's way of saying worth your two minutes.",
+   "brands": [
+    "Starforge",
+    "Studio zur Strassen"
+   ],
+   "chips": [
+    {
+     "label": "December repaint",
+     "hot": true
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_starforge_by_studio_zur_strassen.php"
+  },
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "edition": 134,
+   "section": "At the Register",
+   "headline": "Glow Recipe Trades Twelve Years of Scarcity for 1,000 Doors",
+   "summary": "The fruit-and-actives brand goes wide with Ulta Beauty after 12 years, betting that shoppers who want skincare science now want it within driving distance.",
+   "brands": [
+    "Glow Recipe",
+    "Ulta Beauty"
+   ],
+   "chips": [
+    {
+     "label": "Distribution jump",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/glow-recipe-goes-wide-with-ulta-as-shoppers-demand-skincare-science/"
+  },
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "edition": 134,
+   "section": "At the Register",
+   "headline": "Dollar General Starts Selling the Sidewalk",
+   "summary": "Its media network teamed with Big Happy to put 3D digital out-of-home campaigns on screens near 21,000-plus stores. Retail media just stepped outside the store.",
+   "brands": [
+    "Dollar General",
+    "Big Happy"
+   ],
+   "chips": [
+    {
+     "label": "Retail media land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/dollar-general-brings-ads-to-screens-near-its-stores/"
+  },
+  {
+   "date": "2026-12-16",
+   "date_label": "Dec 16, 2026",
+   "edition": 134,
+   "section": "At the Register",
+   "headline": "Livestream Shopping's Buyer Is Older and Slower Than the Pitch",
+   "summary": "Whatnot, TikTok Shop and QVC are converting, but one agency chief says the typical buyer is over 35 and the first purchase can take months.",
+   "brands": [
+    "Whatnot",
+    "TikTok Shop",
+    "QVC"
+   ],
+   "chips": [
+    {
+     "label": "Myth correction",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/how-whatnot-tiktok-shop-and-qvc-are-turning-livestreams-into-sales/"
+  },
   {
    "date": "2026-12-15",
    "date_label": "Dec 15, 2026",

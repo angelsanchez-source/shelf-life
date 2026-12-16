@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-16",
+ "edition": 134,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Category Expansion",
+    "hot": false
+   },
+   {
+    "label": "Offline Channel",
+    "hot": false
+   },
+   {
+    "label": "Dry January Land Grab",
+    "hot": false
+   }
+  ],
+  "headline": "Corona's Nonalcoholic Play Is a Mailing List Made of Actual Mail",
+  "summary": "Corona is building a club around its nonalcoholic brand, and the club runs on paper. Dry-ish Dispatch sends members a weekly mailer stuffed with items meant to get them away from screens for the length of Dry January. Look at the construction: the product is the zero-proof beer, the brand asset is the ritual around it, and the media is a mailbox. Corona is not renting attention in January, it is booking a standing weekly appointment with the exact people who are reconsidering alcohol right now, in the one channel nobody else is fighting over.",
+  "why_it_matters": "Dry January used to be a month brands endured. It is now the largest trial window a nonalcoholic brand gets, and trial has to become habit before February. Mail is slow, expensive and impossible to scroll past, which is the opposite of the feed, which is the whole argument when your pitch is time off the screen.",
+  "take_starter": "If your brand's message is put the phone down, what does that cost you in reach, and does the credibility earn it back?",
+  "url": "https://www.marketingdive.com/news/corona-boosts-non-alcoholic-brand-with-dry-january-snail-mail-club/877277/",
+  "brands": [
+   "Corona"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Netflix Would Like to Widen the Definition of Holiday Movie",
+   "summary": "Kieran Culkin fronts a campaign arguing what counts as a holiday film, backed by a content hub, New York pop-ups and a social series with Cardi B, Romy Mars and Julia Fox.",
+   "chip": {
+    "label": "Category redefinition",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/netflix-taps-kieran-culkin-to-redefine-what-counts-as-a-holiday-film/877185/",
+   "brands": [
+    "Netflix"
+   ]
+  },
+  {
+   "headline": "OpenAI Shoots ChatGPT on Film Like It's a Prestige Drama",
+   "summary": "One ordinary day cut as a movie trailer, shot on 35mm with real actors on location. The AI company's answer to AI slop is expensive analog craft.",
+   "chip": {
+    "label": "Craft flex",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/openais-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-chatgpt/",
+   "brands": [
+    "OpenAI",
+    "ChatGPT"
+   ]
+  },
+  {
+   "headline": "Guaba Gets a Wave With Words",
+   "summary": "Constança Soromenho Studio's new logo and identity for Guaba landed Tuesday as a Brand New review, headlined A Wave with Words.",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_guaba_by_constanca_soromenho_studio.php",
+   "brands": [
+    "Guaba",
+    "Constança Soromenho Studio"
+   ]
+  },
+  {
+   "headline": "Starforge Files Its Identity Under May the Forge Be With You",
+   "summary": "Studio zur Strassen's new logo and identity for Starforge posted Tuesday under Noted, which is Brand New's way of saying worth your two minutes.",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_starforge_by_studio_zur_strassen.php",
+   "brands": [
+    "Starforge",
+    "Studio zur Strassen"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Glow Recipe Trades Twelve Years of Scarcity for 1,000 Doors",
+   "summary": "The fruit-and-actives brand goes wide with Ulta Beauty after 12 years, betting that shoppers who want skincare science now want it within driving distance.",
+   "chip": {
+    "label": "Distribution jump",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/glow-recipe-goes-wide-with-ulta-as-shoppers-demand-skincare-science/",
+   "brands": [
+    "Glow Recipe",
+    "Ulta Beauty"
+   ]
+  },
+  {
+   "headline": "Dollar General Starts Selling the Sidewalk",
+   "summary": "Its media network teamed with Big Happy to put 3D digital out-of-home campaigns on screens near 21,000-plus stores. Retail media just stepped outside the store.",
+   "chip": {
+    "label": "Retail media land grab",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/dollar-general-brings-ads-to-screens-near-its-stores/",
+   "brands": [
+    "Dollar General",
+    "Big Happy"
+   ]
+  },
+  {
+   "headline": "Livestream Shopping's Buyer Is Older and Slower Than the Pitch",
+   "summary": "Whatnot, TikTok Shop and QVC are converting, but one agency chief says the typical buyer is over 35 and the first purchase can take months.",
+   "chip": {
+    "label": "Myth correction",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/how-whatnot-tiktok-shop-and-qvc-are-turning-livestreams-into-sales/",
+   "brands": [
+    "Whatnot",
+    "TikTok Shop",
+    "QVC"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The December Repaint",
+  "tracks": "Institutions and challengers shipping new logos and identities in the last weeks of the year, when the fiscal calendar, not the brand, sets the launch date.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Visa",
+    "what": "new identity by Base Design"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Campus",
+    "what": "logo, identity and product design by 6D"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Spellbook",
+    "what": "new logo and identity by AREA 17"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "New York Philharmonic",
+    "what": "new logo and identity by JKR"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "Crédit Mutuel",
+    "what": "new logo and identity by W Conran Design"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "University of Bath",
+    "what": "new logo, before-and-after filed Spotted"
+   },
+   {
+    "date": "2026-12-11",
+    "brand": "Hatching Dragons",
+    "what": "new logo and identity by Kind Studio"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Basel Tourism",
+    "what": "new logo and identity by MADE Identity"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Definely",
+    "what": "new logo and identity by Studio DRAMA"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "SuperPlane",
+    "what": "new logo and identity by Metabrand"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Prada",
+    "what": "rebrand toward a neutral corporate name"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Guaba",
+    "what": "new logo and identity by Constança Soromenho Studio"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Starforge",
+    "what": "new logo and identity by Studio zur Strassen"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Mont Sutton",
+    "what": "new logo and identity by Agence Oasis"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "BGRE",
+    "what": "new logo and identity by Noë & Associates"
+   }
+  ],
+  "reading": "Fifteen marks in nine days, four of them in a single Tuesday. This is a fiscal cycle wearing a creative costume: ship it before the books close, or explain the invoice in January. Expect the stragglers to pile up in the first two weeks of the new year."
+ },
+ "substack_prompt": "Write the one about analog as proof. Two items landed today from opposite ends of the market: Corona mailing Dry January members a weekly paper package of things to do away from screens, and OpenAI shooting its new ChatGPT campaign on 35mm film with real actors on location. Neither brand is being nostalgic. Both are using physical, expensive, un-fakeable craft as evidence of a claim the feed cannot carry, whether the claim is step away from your phone or this technology belongs in a human life. Your angle: analog has quietly become a trust signal, priced accordingly. Timely because January plans are locking now, and the cheapest thing in every one of those decks is AI-generated content that looks exactly like everybody else's.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 3,
+   "adweek": 10,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}
