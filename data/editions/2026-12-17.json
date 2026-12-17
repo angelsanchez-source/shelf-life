@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-17",
+ "edition": 135,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Brand Character",
+    "hot": false
+   },
+   {
+    "label": "Heritage Defense",
+    "hot": false
+   },
+   {
+    "label": "Co-Branding",
+    "hot": false
+   }
+  ],
+  "headline": "Coca-Cola Lends Out Santa, and the Rental Fee Is a Shared Birthday",
+  "summary": "Coca-Cola owns the most valuable character in advertising that it never had to invent from scratch: the modern Santa it has been drawing for the better part of a century. In \"Holiday Cheers\" it hands him the keys to the new Mercedes-Benz CLA, and Saint Nick sips a bottle of Coke once the drive is done. The excuse is arithmetic. Both companies hit their 140th anniversary this year, which gives two brands with nothing obvious in common a legitimate reason to stand in the same frame. Coke brings the character, Mercedes brings the metal, and the birthday does the work of explaining why either of them is in the other's ad.",
+  "why_it_matters": "Most co-branding trades audiences. This one trades proof. Both brands are selling longevity to consumers who assume every company has a ten-minute history, and a shared 140 is more credible than either brand claiming heritage on its own. The cost is quieter: Santa belongs to Coke, and every loan thins him slightly.",
+  "take_starter": "When your brand outright owns a character, what is the real price of lending it to a partner, and who should be setting that price?",
+  "url": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/",
+  "brands": [
+   "Coca-Cola",
+   "Mercedes-Benz"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Everybody Wants a Piece of Arrakis",
+   "summary": "CeraVe, KFC and Glamnetic are among the brands collaborating with Dune: Part Three. For some of them, playing the fantasy all the way straight is the whole point.",
+   "chip": {
+    "label": "Franchise rental",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic",
+   "brands": [
+    "Dune",
+    "CeraVe",
+    "KFC",
+    "Glamnetic"
+   ]
+  },
+  {
+   "headline": "Abercrombie Casts the Couple Instead of the Lookalikes",
+   "summary": "The retailer got the real-life couple behind \"Off Campus\" to play themselves in its new holiday spot. Cheaper than fiction, harder to fake.",
+   "chip": {
+    "label": "Influencer inversion",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/abercrombie-and-fitch-off-campus-couple-holiday-campaign",
+   "brands": [
+    "Abercrombie & Fitch"
+   ]
+  },
+  {
+   "headline": "Jennifer Lawrence Made a Beauty Brand. The Hard Part Starts Now.",
+   "summary": "Mes is out, and Marketing Brew asks the question every celebrity line eventually has to answer out loud: now what?",
+   "chip": {
+    "label": "Celebrity brand launch",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/jennifer-lawrence-mes-celeb-beauty-brand-steps-to-success",
+   "brands": [
+    "Mes"
+   ]
+  },
+  {
+   "headline": "Eurovision's Asia Spin-Off Gets Its Own Heart",
+   "summary": "A new identity for Eurovision Song Contest Asia landed on Brand New under Noted, filed with the headline \"Wherefore Heart thou?\"",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_eurovision_song_contest_asia_by_not_wiedenkennedy.php",
+   "brands": [
+    "Eurovision Song Contest Asia",
+    "NOT Wieden+Kennedy"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Sam's Club Puts the Ad Next to the Thing",
+   "summary": "New in-store displays pair physical products with digital ad units, and Meta retargeting means the shelf follows you home.",
+   "chip": {
+    "label": "Retail media land grab",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/",
+   "brands": [
+    "Sam's Club",
+    "Meta"
+   ]
+  },
+  {
+   "headline": "AppLovin Bids $1.5B for Criteo's Rolodex, Not Its Code",
+   "summary": "Analysts say the target is Criteo's data and market access rather than its legacy tech. Adtech's clearance sale keeps ringing up.",
+   "chip": {
+    "label": "Adtech clearance sale",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/in-applovins-15b-criteo-bid-adtechs-clearance-sale-continues/",
+   "brands": [
+    "AppLovin",
+    "Criteo"
+   ]
+  },
+  {
+   "headline": "A Year After the Merger, the Other CEO Leaves",
+   "summary": "Philippe Krakowsky has resigned as co-president and co-COO of Omnicom, twelve months after it acquired the agency group he ran.",
+   "chip": {
+    "label": "Merger aftershock",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/philippe-krakowsky-resigns-from-omnicom-1-year-after-ipg-acquisition/",
+   "brands": [
+    "Omnicom",
+    "IPG"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The December Repaint",
+  "tracks": "Institutions and challengers shipping new logos and identities in the last weeks of the year, when the fiscal calendar, not the brand, sets the launch date.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Visa",
+    "what": "new identity by Base Design"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Campus",
+    "what": "logo, identity and product design by 6D"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Spellbook",
+    "what": "new logo and identity by AREA 17"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "New York Philharmonic",
+    "what": "new logo and identity by JKR"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "Crédit Mutuel",
+    "what": "new logo and identity by W Conran Design"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "University of Bath",
+    "what": "new logo, before-and-after filed Spotted"
+   },
+   {
+    "date": "2026-12-11",
+    "brand": "Hatching Dragons",
+    "what": "new logo and identity by Kind Studio"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Basel Tourism",
+    "what": "new logo and identity by MADE Identity"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Definely",
+    "what": "new logo and identity by Studio DRAMA"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "SuperPlane",
+    "what": "new logo and identity by Metabrand"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Prada",
+    "what": "rebrand toward a neutral corporate name"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Guaba",
+    "what": "new logo and identity by Constança Soromenho Studio"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Starforge",
+    "what": "new logo and identity by Studio zur Strassen"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Mont Sutton",
+    "what": "new logo and identity by Agence Oasis"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "BGRE",
+    "what": "new logo and identity by Noë & Associates"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Red River Park",
+    "what": "new logo and identity by A Studio That Works"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Eurovision Song Contest Asia",
+    "what": "new identity by NOT Wieden+Kennedy"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Sphere",
+    "what": "new logo and identity by Together"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "E-BIOM",
+    "what": "new logo and identity by Nemesis"
+   }
+  ],
+  "reading": "Nineteen marks in ten days, four of them on Wednesday alone. The calendar is still making the call: ship before the books close or defend the invoice in January. Expect the stragglers to land in the first two weeks of the new year, rebadged as fresh starts."
+ },
+ "substack_prompt": "Write the one about rented icons. Two items today sit on opposite sides of the same trade. Coca-Cola lent Santa, a character it has effectively owned for generations, to a Mercedes-Benz CLA spot, justified by a shared 140th birthday. Meanwhile CeraVe, KFC and Glamnetic are queuing up to borrow Dune: Part Three, a world none of them built, for a few weeks of fantasy. One side is monetizing owned equity, the other is renting someone else's, and the asymmetry is the post: lenders get paid once and give up a sliver of ownership every time, renters get heat and keep nothing when the movie leaves theaters. Timely because Q1 partnership slates are being signed right now. Ask which side of that table your brand is sitting on, and whether anyone actually chose to sit there.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 3,
+   "adweek": 10,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}

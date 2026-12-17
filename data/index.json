@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-16",
- "count": 133,
+ "latest": "2026-12-17",
+ "count": 134,
  "editions": [
+  {
+   "date": "2026-12-17",
+   "edition": 135,
+   "headline": "Coca-Cola Lends Out Santa, and the Rental Fee Is a Shared Birthday",
+   "chips": [
+    {
+     "label": "Brand Character",
+     "hot": false
+    },
+    {
+     "label": "Heritage Defense",
+     "hot": false
+    },
+    {
+     "label": "Co-Branding",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "edition": 134,
@@ -2531,6 +2550,166 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "edition": 135,
+   "section": "The Big One",
+   "headline": "Coca-Cola Lends Out Santa, and the Rental Fee Is a Shared Birthday",
+   "summary": "Coca-Cola owns the most valuable character in advertising that it never had to invent from scratch: the modern Santa it has been drawing for the better part of a century. In \"Holiday Cheers\" it hands him the keys to the new Mercedes-Benz CLA, and Saint Nick sips a bottle of Coke once the drive is done. The excuse is arithmetic. Both companies hit their 140th anniversary this year, which gives two brands with nothing obvious in common a legitimate reason to stand in the same frame. Coke brings the character, Mercedes brings the metal, and the birthday does the work of explaining why either of them is in the other's ad.",
+   "brands": [
+    "Coca-Cola",
+    "Mercedes-Benz"
+   ],
+   "chips": [
+    {
+     "label": "Brand Character",
+     "hot": false
+    },
+    {
+     "label": "Heritage Defense",
+     "hot": false
+    },
+    {
+     "label": "Co-Branding",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/"
+  },
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "edition": 135,
+   "section": "Fresh on the Shelf",
+   "headline": "Everybody Wants a Piece of Arrakis",
+   "summary": "CeraVe, KFC and Glamnetic are among the brands collaborating with Dune: Part Three. For some of them, playing the fantasy all the way straight is the whole point.",
+   "brands": [
+    "Dune",
+    "CeraVe",
+    "KFC",
+    "Glamnetic"
+   ],
+   "chips": [
+    {
+     "label": "Franchise rental",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic"
+  },
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "edition": 135,
+   "section": "Fresh on the Shelf",
+   "headline": "Abercrombie Casts the Couple Instead of the Lookalikes",
+   "summary": "The retailer got the real-life couple behind \"Off Campus\" to play themselves in its new holiday spot. Cheaper than fiction, harder to fake.",
+   "brands": [
+    "Abercrombie & Fitch"
+   ],
+   "chips": [
+    {
+     "label": "Influencer inversion",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/abercrombie-and-fitch-off-campus-couple-holiday-campaign"
+  },
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "edition": 135,
+   "section": "Fresh on the Shelf",
+   "headline": "Jennifer Lawrence Made a Beauty Brand. The Hard Part Starts Now.",
+   "summary": "Mes is out, and Marketing Brew asks the question every celebrity line eventually has to answer out loud: now what?",
+   "brands": [
+    "Mes"
+   ],
+   "chips": [
+    {
+     "label": "Celebrity brand launch",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/jennifer-lawrence-mes-celeb-beauty-brand-steps-to-success"
+  },
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "edition": 135,
+   "section": "Fresh on the Shelf",
+   "headline": "Eurovision's Asia Spin-Off Gets Its Own Heart",
+   "summary": "A new identity for Eurovision Song Contest Asia landed on Brand New under Noted, filed with the headline \"Wherefore Heart thou?\"",
+   "brands": [
+    "Eurovision Song Contest Asia",
+    "NOT Wieden+Kennedy"
+   ],
+   "chips": [
+    {
+     "label": "December repaint",
+     "hot": true
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_eurovision_song_contest_asia_by_not_wiedenkennedy.php"
+  },
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "edition": 135,
+   "section": "At the Register",
+   "headline": "Sam's Club Puts the Ad Next to the Thing",
+   "summary": "New in-store displays pair physical products with digital ad units, and Meta retargeting means the shelf follows you home.",
+   "brands": [
+    "Sam's Club",
+    "Meta"
+   ],
+   "chips": [
+    {
+     "label": "Retail media land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/"
+  },
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "edition": 135,
+   "section": "At the Register",
+   "headline": "AppLovin Bids $1.5B for Criteo's Rolodex, Not Its Code",
+   "summary": "Analysts say the target is Criteo's data and market access rather than its legacy tech. Adtech's clearance sale keeps ringing up.",
+   "brands": [
+    "AppLovin",
+    "Criteo"
+   ],
+   "chips": [
+    {
+     "label": "Adtech clearance sale",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/media/in-applovins-15b-criteo-bid-adtechs-clearance-sale-continues/"
+  },
+  {
+   "date": "2026-12-17",
+   "date_label": "Dec 17, 2026",
+   "edition": 135,
+   "section": "At the Register",
+   "headline": "A Year After the Merger, the Other CEO Leaves",
+   "summary": "Philippe Krakowsky has resigned as co-president and co-COO of Omnicom, twelve months after it acquired the agency group he ran.",
+   "brands": [
+    "Omnicom",
+    "IPG"
+   ],
+   "chips": [
+    {
+     "label": "Merger aftershock",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/agencies/philippe-krakowsky-resigns-from-omnicom-1-year-after-ipg-acquisition/"
+  },
   {
    "date": "2026-12-16",
    "date_label": "Dec 16, 2026",

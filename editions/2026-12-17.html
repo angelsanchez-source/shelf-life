@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shelf Life — Morning Brand Briefing</title>
+<style>
+  :root {
+    --paper: #FBF9F4;
+    --card: #FFFFFF;
+    --ink-strong: #0E0D0A;
+    --ink: #23211C;
+    --ink-soft: #6B675C;
+    --line: #E4E0D4;
+    --tag-red: #C93A2B;
+    --tag-red-ink: #FFFFFF;
+    --leaf: #3E6B4F;
+    --leaf-soft: #E8EFE7;
+    --note: #FFF6D8;
+    --note-edge: #E8D89A;
+    --chip-bg: #F1EEE4;
+  }
+
+  html { background: var(--paper); }
+  body {
+    font-family: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    margin: 0;
+    padding: 0 20px 64px;
+  }
+  .sheet { max-width: 680px; margin: 0 auto; }
+
+  header { padding: 40px 0 20px; border-bottom: 3px solid var(--ink); }
+  .demo-band {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--tag-red);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: "Futura", "Avenir Next Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+    line-height: 1;
+    color: var(--ink-strong);
+  }
+  h1 .accent { color: var(--tag-red); }
+  .tagline { font-size: 15px; color: var(--ink-soft); font-style: italic; margin: 0; }
+  .dateline {
+    display: flex; flex-wrap: wrap; gap: 6px 18px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 12px; color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  .shelf-tag {
+    display: inline-flex; align-items: stretch;
+    margin: 44px 0 16px;
+    border: 1.5px solid var(--ink);
+    background: var(--card);
+  }
+  .shelf-tag .price {
+    background: var(--tag-red); color: var(--tag-red-ink);
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; padding: 6px 10px;
+    letter-spacing: 0.06em;
+  }
+  .shelf-tag .name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    display: flex; align-items: center; padding: 6px 12px;
+    color: var(--ink-strong);
+  }
+  .shelf-tag .barcode {
+    width: 34px; margin: 5px 8px 5px 0;
+    background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px);
+  }
+
+  .big {
+    background: var(--card); border: 1.5px solid var(--ink);
+    padding: 26px 28px 24px;
+    box-shadow: 5px 5px 0 var(--line);
+  }
+  .big h2 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 26px; line-height: 1.15;
+    margin: 10px 0 12px; text-wrap: balance;
+    color: var(--ink-strong);
+  }
+  .big p { margin: 0 0 12px; font-size: 15.5px; }
+  .kicker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--chip-bg); color: var(--ink-soft);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .chip.hot { background: var(--tag-red); color: var(--tag-red-ink); }
+  .chip.leaf { background: var(--leaf-soft); color: var(--leaf); }
+  .why {
+    border-left: 3px solid var(--tag-red);
+    padding: 2px 0 2px 14px; margin: 16px 0 0;
+    font-size: 14.5px;
+  }
+  .why b { color: var(--tag-red); font-family: "Futura", sans-serif; letter-spacing: 0.08em; font-size: 12px; text-transform: uppercase; }
+
+  .hit { padding: 18px 2px; border-bottom: 1px solid var(--line); }
+  .hit:last-of-type { border-bottom: none; }
+  .hit h3 { font-size: 16.5px; margin: 0 0 5px; font-weight: 700; line-height: 1.3; color: var(--ink-strong); }
+  .hit p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-soft); }
+  .hit .src {
+    font-family: "SF Mono", Menlo, monospace; font-size: 11px;
+    color: var(--leaf); text-decoration: none;
+  }
+  .hit .src:hover, .hit .src:focus-visible { text-decoration: underline; }
+
+  .pattern {
+    background: var(--leaf-soft); border: 1.5px solid var(--leaf);
+    padding: 20px 24px;
+  }
+  .pattern h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 14px;
+    color: var(--leaf); margin: 0 0 8px;
+  }
+  .pattern p { margin: 0 0 10px; font-size: 14.5px; }
+  .tally {
+    font-family: "SF Mono", Menlo, monospace; font-size: 12.5px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .tally li { padding: 3px 0; }
+  .tally .d { color: var(--ink-soft); }
+
+  .note-card {
+    background: var(--note); border: 1px solid var(--note-edge);
+    padding: 20px 24px; transform: rotate(-0.4deg);
+  }
+  .note-card h3 {
+    font-family: "Futura", sans-serif; text-transform: uppercase;
+    letter-spacing: 0.1em; font-size: 13px; margin: 0 0 8px;
+    color: var(--ink-strong);
+  }
+  .note-card p { margin: 0; font-size: 15px; font-style: italic; }
+
+  .structure {
+    margin-top: 14px;
+    background: var(--card); border: 1.5px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--line);
+    padding: 20px 24px;
+  }
+  .structure-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 4px;
+  }
+  .structure-head h3 {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; margin: 0;
+    color: var(--ink-strong);
+  }
+  .deal-btn {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 600; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--tag-red); color: var(--tag-red-ink);
+    border: 1.5px solid var(--ink);
+    padding: 7px 14px; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .deal-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--line); }
+  .deal-btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--line); }
+  .deal-btn:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+  .structure-name {
+    font-family: "Futura", "Avenir Next Condensed", sans-serif;
+    font-weight: 700; font-size: 21px; margin: 12px 0 2px; color: var(--ink-strong);
+  }
+  .structure-fit { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0 0 12px; }
+  .beats { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
+  .beats li {
+    counter-increment: beat;
+    display: flex; gap: 12px; align-items: baseline;
+    padding: 7px 0; border-top: 1px dashed var(--line);
+    font-size: 14.5px;
+  }
+  .beats li::before {
+    content: counter(beat, decimal-leading-zero);
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11px; color: var(--tag-red); flex: 0 0 auto;
+  }
+  .beats b { color: var(--ink-strong); }
+  @media (prefers-reduced-motion: no-preference) {
+    .structure.dealing .deal-body { animation: deal 0.28s ease; }
+    @keyframes deal {
+      from { opacity: 0; transform: translateY(6px) rotate(-0.5deg); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  footer {
+    margin-top: 52px;
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 11.5px; color: var(--ink-soft);
+    border-top: 2px dashed var(--line);
+    padding-top: 18px;
+  }
+  footer .row { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  footer .total { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; color: var(--ink); }
+  a { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) { .note-card { transform: none; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="demo-band">▸ Compiled from live trade feeds · refreshed every morning</div>
+    <h1>Shelf<span class="accent">/</span>Life</h1>
+    <p class="tagline">Your morning walk down the aisle — brand moves, the day they happen.</p>
+    <div class="dateline">
+      <span>THURSDAY · DEC 17 · 2026</span>
+      <span>EDITION Nº 135</span>
+      <span>READ TIME ≈ 6 MIN</span>
+    </div>
+    <nav class="dateline" style="margin-top:12px" aria-label="Editions"><a href="2026-12-16.html">← DEC 16</a>
+      <a href="../archive.html">Archive</a>
+      <span>Next →</span></nav>
+  </header>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№1</span><span class="name">The Big One</span><span class="barcode"></span></div>
+
+  <article class="big">
+    <div class="kicker-row">
+      <span class="chip">Brand Character</span>
+      <span class="chip">Heritage Defense</span>
+      <span class="chip">Co-Branding</span>
+    </div>
+    <h2>Coca-Cola Lends Out Santa, and the Rental Fee Is a Shared Birthday</h2>
+    <p>Coca-Cola owns the most valuable character in advertising that it never had to invent from scratch: the modern Santa it has been drawing for the better part of a century. In &quot;Holiday Cheers&quot; it hands him the keys to the new Mercedes-Benz CLA, and Saint Nick sips a bottle of Coke once the drive is done. The excuse is arithmetic. Both companies hit their 140th anniversary this year, which gives two brands with nothing obvious in common a legitimate reason to stand in the same frame. Coke brings the character, Mercedes brings the metal, and the birthday does the work of explaining why either of them is in the other&#x27;s ad.</p>
+    <div class="why">
+      <b>Why it matters</b> — Most co-branding trades audiences. This one trades proof. Both brands are selling longevity to consumers who assume every company has a ten-minute history, and a shared 140 is more credible than either brand claiming heritage on its own. The cost is quieter: Santa belongs to Coke, and every loan thins him slightly.
+    </div>
+    <div class="why" style="border-left-color: var(--leaf); margin-top:10px;">
+      <b style="color:var(--leaf)">Your take starter</b> — When your brand outright owns a character, what is the real price of lending it to a partner, and who should be setting that price?
+    </div>
+    <p style="margin:18px 0 0"><a class="src" style="font-family:'SF Mono',Menlo,monospace;font-size:11px;color:var(--leaf);text-decoration:none" href="https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/" rel="noopener nofollow">marketingdive.com ↗</a></p>
+  </article>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№2</span><span class="name">Fresh on the Shelf</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Everybody Wants a Piece of Arrakis</h3>
+    <p>CeraVe, KFC and Glamnetic are among the brands collaborating with Dune: Part Three. For some of them, playing the fantasy all the way straight is the whole point.</p>
+    <span class="chip">Franchise rental</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic" rel="noopener nofollow">marketingbrew.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Abercrombie Casts the Couple Instead of the Lookalikes</h3>
+    <p>The retailer got the real-life couple behind &quot;Off Campus&quot; to play themselves in its new holiday spot. Cheaper than fiction, harder to fake.</p>
+    <span class="chip">Influencer inversion</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/abercrombie-and-fitch-off-campus-couple-holiday-campaign" rel="noopener nofollow">marketingbrew.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Jennifer Lawrence Made a Beauty Brand. The Hard Part Starts Now.</h3>
+    <p>Mes is out, and Marketing Brew asks the question every celebrity line eventually has to answer out loud: now what?</p>
+    <span class="chip">Celebrity brand launch</span> &nbsp;<a class="src" href="https://www.marketingbrew.com/stories/jennifer-lawrence-mes-celeb-beauty-brand-steps-to-success" rel="noopener nofollow">marketingbrew.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>Eurovision&#x27;s Asia Spin-Off Gets Its Own Heart</h3>
+    <p>A new identity for Eurovision Song Contest Asia landed on Brand New under Noted, filed with the headline &quot;Wherefore Heart thou?&quot;</p>
+    <span class="chip hot">December repaint</span> &nbsp;<a class="src" href="https://www.underconsideration.com/brandnew/archives/new_identity_for_eurovision_song_contest_asia_by_not_wiedenkennedy.php" rel="noopener nofollow">underconsideration.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№3</span><span class="name">At the Register</span><span class="barcode"></span></div>
+
+  <div class="hit">
+    <h3>Sam&#x27;s Club Puts the Ad Next to the Thing</h3>
+    <p>New in-store displays pair physical products with digital ad units, and Meta retargeting means the shelf follows you home.</p>
+    <span class="chip">Retail media land grab</span> &nbsp;<a class="src" href="https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>AppLovin Bids $1.5B for Criteo&#x27;s Rolodex, Not Its Code</h3>
+    <p>Analysts say the target is Criteo&#x27;s data and market access rather than its legacy tech. Adtech&#x27;s clearance sale keeps ringing up.</p>
+    <span class="chip">Adtech clearance sale</span> &nbsp;<a class="src" href="https://www.adweek.com/media/in-applovins-15b-criteo-bid-adtechs-clearance-sale-continues/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+  <div class="hit">
+    <h3>A Year After the Merger, the Other CEO Leaves</h3>
+    <p>Philippe Krakowsky has resigned as co-president and co-COO of Omnicom, twelve months after it acquired the agency group he ran.</p>
+    <span class="chip">Merger aftershock</span> &nbsp;<a class="src" href="https://www.adweek.com/agencies/philippe-krakowsky-resigns-from-omnicom-1-year-after-ipg-acquisition/" rel="noopener nofollow">adweek.com ↗</a>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№4</span><span class="name">Pattern Watch</span><span class="barcode"></span></div>
+
+  <div class="pattern">
+    <h3>Running tally: The December Repaint</h3>
+    <p>Institutions and challengers shipping new logos and identities in the last weeks of the year, when the fiscal calendar, not the brand, sets the launch date.</p>
+    <ul class="tally">
+      <li>DEC 07 — Visa · <span class="d">new identity by Base Design</span></li>
+      <li>DEC 09 — Campus · <span class="d">logo, identity and product design by 6D</span></li>
+      <li>DEC 09 — Spellbook · <span class="d">new logo and identity by AREA 17</span></li>
+      <li>DEC 10 — New York Philharmonic · <span class="d">new logo and identity by JKR</span></li>
+      <li>DEC 10 — Crédit Mutuel · <span class="d">new logo and identity by W Conran Design</span></li>
+      <li>DEC 10 — University of Bath · <span class="d">new logo, before-and-after filed Spotted</span></li>
+      <li>DEC 11 — Hatching Dragons · <span class="d">new logo and identity by Kind Studio</span></li>
+      <li>DEC 14 — Basel Tourism · <span class="d">new logo and identity by MADE Identity</span></li>
+      <li>DEC 14 — Definely · <span class="d">new logo and identity by Studio DRAMA</span></li>
+      <li>DEC 14 — SuperPlane · <span class="d">new logo and identity by Metabrand</span></li>
+      <li>DEC 14 — Prada · <span class="d">rebrand toward a neutral corporate name</span></li>
+      <li>DEC 15 — Guaba · <span class="d">new logo and identity by Constança Soromenho Studio</span></li>
+      <li>DEC 15 — Starforge · <span class="d">new logo and identity by Studio zur Strassen</span></li>
+      <li>DEC 15 — Mont Sutton · <span class="d">new logo and identity by Agence Oasis</span></li>
+      <li>DEC 15 — BGRE · <span class="d">new logo and identity by Noë &amp; Associates</span></li>
+      <li>DEC 16 — Red River Park · <span class="d">new logo and identity by A Studio That Works</span></li>
+      <li>DEC 16 — Eurovision Song Contest Asia · <span class="d">new identity by NOT Wieden+Kennedy</span></li>
+      <li>DEC 16 — Sphere · <span class="d">new logo and identity by Together</span></li>
+      <li>DEC 16 — E-BIOM · <span class="d">new logo and identity by Nemesis</span></li>
+    </ul>
+    <p style="margin-top:10px"><b>Reading:</b> Nineteen marks in ten days, four of them on Wednesday alone. The calendar is still making the call: ship before the books close or defend the invoice in January. Expect the stragglers to land in the first two weeks of the new year, rebadged as fresh starts.</p>
+  </div>
+
+  <div class="shelf-tag" aria-hidden="true"><span class="price">№5</span><span class="name">Write This Down</span><span class="barcode"></span></div>
+
+  <div class="note-card">
+    <h3>Today's Substack prompt</h3>
+    <p>Write the one about rented icons. Two items today sit on opposite sides of the same trade. Coca-Cola lent Santa, a character it has effectively owned for generations, to a Mercedes-Benz CLA spot, justified by a shared 140th birthday. Meanwhile CeraVe, KFC and Glamnetic are queuing up to borrow Dune: Part Three, a world none of them built, for a few weeks of fantasy. One side is monetizing owned equity, the other is renting someone else&#x27;s, and the asymmetry is the post: lenders get paid once and give up a sliver of ownership every time, renters get heat and keep nothing when the movie leaves theaters. Timely because Q1 partnership slates are being signed right now. Ask which side of that table your brand is sitting on, and whether anyone actually chose to sit there.</p>
+  </div>
+
+  <section class="structure" id="structure">
+    <div class="structure-head">
+      <h3>Article structure — a shape for today's prompt</h3>
+      <button class="deal-btn" id="dealBtn" type="button">↻ Deal me another</button>
+    </div>
+    <div class="deal-body" id="dealBody" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>SOURCES SCANNED THIS MORNING</span><span>05:00 ET</span></div>
+    <div class="row"><span>MARKETING DIVE (RSS)</span><span>3 items</span></div>
+    <div class="row"><span>ADWEEK (RSS)</span><span>10 items</span></div>
+    <div class="row"><span>BRAND NEW · MARKETING BREW · AD AGE · THE DRUM (page scan)</span><span>2</span></div>
+    <div class="row total"><span>STORIES THAT MADE THE CUT</span><span>8</span></div>
+    <div class="row"><span>*** THANK YOU · SEE YOU TOMORROW ***</span><span></span></div>
+  </footer>
+</div>
+<script>
+  const STRUCTURES = [
+    {
+      name: "The Trend Triangulation",
+      fit: "Best when you have 3+ examples of the same play — like today.",
+      beats: [
+        ["Name the pattern", "give the trend a sticky label in the first two sentences (“the heritage defense”)."],
+        ["Exhibit A, B, C", "one tight paragraph per campaign — what they did, not everything about them."],
+        ["Why now", "the market condition all three brands are reacting to. This is the actual insight."],
+        ["Who's next", "predict the next brand or category to run the play. Be specific; you can score yourself later."],
+        ["Your verdict", "does the play work, and for whom does it backfire?"]
+      ]
+    },
+    {
+      name: "The Brief Reconstruction",
+      fit: "Best for a single standout campaign you can reverse-engineer.",
+      beats: [
+        ["The work", "describe the campaign in two sentences, like you'd pitch it to a friend."],
+        ["Reconstruct the brief", "write the one-page brief that must have produced this — objective, insight, audience, single-minded proposition."],
+        ["The tell", "one detail in the execution that reveals the strategy (casting, tagline verb, channel choice)."],
+        ["What you'd have pushed back on", "your practitioner's edge — the risk the team accepted."],
+        ["Steal this", "one transferable move a reader could use Monday morning."]
+      ]
+    },
+    {
+      name: "The Contrarian Flip",
+      fit: "Best when trade press is unanimously praising something.",
+      beats: [
+        ["The consensus", "steelman the praise — why everyone loves it."],
+        ["The crack", "the assumption the consensus rests on, stated plainly."],
+        ["The evidence", "one historical campaign where this same play aged badly."],
+        ["The condition", "under what circumstances the critics (you) turn out wrong — intellectual honesty is the moat."],
+        ["The reframe", "what you'd measure in 6 months to settle it."]
+      ]
+    },
+    {
+      name: "The Head-to-Head",
+      fit: "Best when two brands run the same play with different execution.",
+      beats: [
+        ["The matchup", "two campaigns, same strategy, framed as a bout."],
+        ["Round 1: insight", "whose consumer truth is sharper?"],
+        ["Round 2: craft", "whose execution actually delivers the insight?"],
+        ["Round 3: fit", "which brand had the right to run this play — and which is borrowing clothes?"],
+        ["Scorecard", "call a winner and say what the loser should have done instead."]
+      ]
+    },
+    {
+      name: "The Time Capsule",
+      fit: "Best for heritage brands making a move that echoes their past.",
+      beats: [
+        ["The move", "today's campaign in one paragraph."],
+        ["Rewind", "the brand's 2–3 defining positioning eras, fast — a timeline, not a history lesson."],
+        ["Continuity or break", "is the new work a return to form or a reinvention? Take a side."],
+        ["The audience shift", "who they were talking to then vs. now (often: the same people, older)."],
+        ["What it signals", "what this tells you about where the category thinks it's headed."]
+      ]
+    },
+    {
+      name: "The Practitioner's Eye",
+      fit: "Best for flexing insider credibility on any single campaign.",
+      beats: [
+        ["What civilians see", "the campaign as a normal person experiences it."],
+        ["What you see", "3 things only someone who's sat in the brand-team chair would notice."],
+        ["The invisible decision", "the hardest internal call this work implies (budget shift, agency change, killed alternative)."],
+        ["The metric that matters", "what the team is actually being graded on — rarely what the press release says."],
+        ["The lesson", "one principle, stated like you'd tell a junior brand manager."]
+      ]
+    },
+    {
+      name: "The Symptom Diagnosis",
+      fit: "Best when a campaign feels like evidence of something bigger.",
+      beats: [
+        ["The symptom", "the campaign, presented as a data point rather than the story."],
+        ["The disease", "the underlying market pressure producing it (ingredient anxiety, retail media squeeze, AI search)."],
+        ["Second opinions", "two other symptoms of the same disease from different categories."],
+        ["Prognosis", "how this pressure reshapes briefs over the next year."],
+        ["Prescription", "what you'd do if you ran a brand exposed to it."]
+      ]
+    },
+    {
+      name: "The Receipt Check",
+      fit: "Best for revisiting a campaign 3–6 months later — nobody does this.",
+      beats: [
+        ["The promise", "what the brand and its agency claimed at launch (quote the press release)."],
+        ["The receipts", "what actually happened — search interest, shelf presence, follow-up work, silence."],
+        ["Kept or broken", "your honest scoring of promise vs. outcome."],
+        ["Why the gap", "the structural reason launches over-promise (award season, CMO tenure, agency PR)."],
+        ["The watchlist", "today's fresh launch you're filing away to receipt-check next quarter."]
+      ]
+    }
+  ];
+
+  const dealBody = document.getElementById("dealBody");
+  const dealBtn = document.getElementById("dealBtn");
+  const section = document.getElementById("structure");
+  let current = -1;
+
+  function deal() {
+    let next;
+    do { next = Math.floor(Math.random() * STRUCTURES.length); } while (next === current && STRUCTURES.length > 1);
+    current = next;
+    const s = STRUCTURES[current];
+    dealBody.innerHTML =
+      '<p class="structure-name">' + s.name + '</p>' +
+      '<p class="structure-fit">' + s.fit + '</p>' +
+      '<ol class="beats">' +
+      s.beats.map(function (b) { return '<li><span><b>' + b[0] + '</b> — ' + b[1] + '</span></li>'; }).join('') +
+      '</ol>';
+    section.classList.remove("dealing");
+    void section.offsetWidth;
+    section.classList.add("dealing");
+  }
+
+  dealBtn.addEventListener("click", deal);
+  deal();
+</script>
+</body>
+</html>
