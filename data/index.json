@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-17",
- "count": 134,
+ "latest": "2026-12-18",
+ "count": 135,
  "editions": [
+  {
+   "date": "2026-12-18",
+   "edition": 136,
+   "headline": "ChatGPT Stops Explaining Itself and Starts Selling a Feeling",
+   "chips": [
+    {
+     "label": "Positioning Shift",
+     "hot": false
+    },
+    {
+     "label": "Brand Campaign",
+     "hot": false
+    },
+    {
+     "label": "Utility Goes Mass",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "edition": 135,
@@ -2550,6 +2569,172 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "edition": 136,
+   "section": "The Big One",
+   "headline": "ChatGPT Stops Explaining Itself and Starts Selling a Feeling",
+   "summary": "OpenAI has quit the demo. \"Make a Day Do Anything\" is two spots built like movie trailers, positioning ChatGPT as a personal helper and openly angling for a bigger role in consumers' everyday lives. That is brand advertising in the oldest sense, the kind P&G has been running for a century, and it is a real switch for a company that has mostly sold capability. The trailer format is the tell. Trailers do not teach you anything; they promise a feeling and a date. OpenAI is buying want rather than comprehension, which is what you do when you think awareness is no longer the problem.",
+   "brands": [
+    "ChatGPT",
+    "OpenAI"
+   ],
+   "chips": [
+    {
+     "label": "Positioning Shift",
+     "hot": false
+    },
+    {
+     "label": "Brand Campaign",
+     "hot": false
+    },
+    {
+     "label": "Utility Goes Mass",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/"
+  },
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "edition": 136,
+   "section": "Fresh on the Shelf",
+   "headline": "Chipotle Finally Replies to a 2013 Post",
+   "summary": "\"You Can See Every Gift Card\" riffs on Nathan Fielder's documentary and makes good on a social media ask he filed thirteen years ago.",
+   "brands": [
+    "Chipotle"
+   ],
+   "chips": [
+    {
+     "label": "Long-memory reply",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/"
+  },
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "edition": 136,
+   "section": "Fresh on the Shelf",
+   "headline": "Dunkin', Jeep and an Arcade Chain Walk Into a Multiverse",
+   "summary": "Dunkin', Dave & Buster's and Jeep doubled down on cross-channel tie-ins with Disney's \"Avengers: Doomsday.\" Franchise rental is a full program now, not a poster.",
+   "brands": [
+    "Disney",
+    "Dunkin'",
+    "Dave & Buster's",
+    "Jeep"
+   ],
+   "chips": [
+    {
+     "label": "Franchise rental",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/how-disneys-avengers-doomsday-assembled-the-worlds-mightiest-brands/886085/"
+  },
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "edition": 136,
+   "section": "Fresh on the Shelf",
+   "headline": "AWS Changes Its Logo in the Deadest Week of the Year",
+   "summary": "Koto's new identity for AWS landed on Brand New as Reviewed, filed \"Head in the Cloud.\" The month's biggest repaint, shipped when nobody is watching.",
+   "brands": [
+    "AWS",
+    "Koto"
+   ],
+   "chips": [
+    {
+     "label": "December repaint",
+     "hot": true
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_aws_by_koto.php"
+  },
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "edition": 136,
+   "section": "Fresh on the Shelf",
+   "headline": "The Needle Drop Is Doing the Positioning",
+   "summary": "Marketing Brew goes inside the campaign for \"The Body,\" where nostalgia and song choice carry the work a tagline used to do.",
+   "brands": [
+    "Netflix"
+   ],
+   "chips": [
+    {
+     "label": "Nostalgia play",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music"
+  },
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "edition": 136,
+   "section": "At the Register",
+   "headline": "Walmart Turns Creator Posts Into Ad Inventory, With P&G Holding the Door",
+   "summary": "Walmart Creator for Advertisers pipes creator social content into Connect as ads. P&G is a pilot partner, which tells you how seriously to take it.",
+   "brands": [
+    "Walmart",
+    "Walmart Connect",
+    "P&G"
+   ],
+   "chips": [
+    {
+     "label": "Creator economy land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886143/"
+  },
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "edition": 136,
+   "section": "At the Register",
+   "headline": "Blueland Is Nearly a $200 Million Thorn in Unilever's Side",
+   "summary": "CEO Sarah Paiji Yoo on carving out room against Clorox and Unilever as the cleaning challenger closes in on $200 million in revenue this year.",
+   "brands": [
+    "Blueland",
+    "Unilever",
+    "Clorox"
+   ],
+   "chips": [
+    {
+     "label": "Challenger scale-up",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/"
+  },
+  {
+   "date": "2026-12-18",
+   "date_label": "Dec 18, 2026",
+   "edition": 136,
+   "section": "At the Register",
+   "headline": "2026's Big Deals Were All Markdowns",
+   "summary": "Fewer deals, deeper discounts, a public-market exodus. Even the headline buys — Fox-Roku, Nielsen-DoubleVerify, Publicis-LiveRamp — went at bargain prices.",
+   "brands": [
+    "Fox",
+    "Roku",
+    "Nielsen",
+    "DoubleVerify",
+    "Publicis",
+    "LiveRamp"
+   ],
+   "chips": [
+    {
+     "label": "Adtech clearance sale",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/media/adtechs-bargain-year-fewer-deals-deeper-discounts-and-a-public-market-exodus/"
+  },
   {
    "date": "2026-12-17",
    "date_label": "Dec 17, 2026",

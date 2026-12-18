@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-18",
+ "edition": 136,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Positioning Shift",
+    "hot": false
+   },
+   {
+    "label": "Brand Campaign",
+    "hot": false
+   },
+   {
+    "label": "Utility Goes Mass",
+    "hot": false
+   }
+  ],
+  "headline": "ChatGPT Stops Explaining Itself and Starts Selling a Feeling",
+  "summary": "OpenAI has quit the demo. \"Make a Day Do Anything\" is two spots built like movie trailers, positioning ChatGPT as a personal helper and openly angling for a bigger role in consumers' everyday lives. That is brand advertising in the oldest sense, the kind P&G has been running for a century, and it is a real switch for a company that has mostly sold capability. The trailer format is the tell. Trailers do not teach you anything; they promise a feeling and a date. OpenAI is buying want rather than comprehension, which is what you do when you think awareness is no longer the problem.",
+  "why_it_matters": "Every AI product has the same gap: enormous awareness, shallow habit. Feature ads win over the people already paying attention. Habit gets won by showing up inside a life. When the category leader starts buying emotion instead of explanation, the land grab has moved from trial to routine, and everyone else has to follow it there.",
+  "take_starter": "What is an AI brand actually promising once it stops promising features?",
+  "url": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/",
+  "brands": [
+   "ChatGPT",
+   "OpenAI"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Chipotle Finally Replies to a 2013 Post",
+   "summary": "\"You Can See Every Gift Card\" riffs on Nathan Fielder's documentary and makes good on a social media ask he filed thirteen years ago.",
+   "chip": {
+    "label": "Long-memory reply",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
+   "brands": [
+    "Chipotle"
+   ]
+  },
+  {
+   "headline": "Dunkin', Jeep and an Arcade Chain Walk Into a Multiverse",
+   "summary": "Dunkin', Dave & Buster's and Jeep doubled down on cross-channel tie-ins with Disney's \"Avengers: Doomsday.\" Franchise rental is a full program now, not a poster.",
+   "chip": {
+    "label": "Franchise rental",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-disneys-avengers-doomsday-assembled-the-worlds-mightiest-brands/886085/",
+   "brands": [
+    "Disney",
+    "Dunkin'",
+    "Dave & Buster's",
+    "Jeep"
+   ]
+  },
+  {
+   "headline": "AWS Changes Its Logo in the Deadest Week of the Year",
+   "summary": "Koto's new identity for AWS landed on Brand New as Reviewed, filed \"Head in the Cloud.\" The month's biggest repaint, shipped when nobody is watching.",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_aws_by_koto.php",
+   "brands": [
+    "AWS",
+    "Koto"
+   ]
+  },
+  {
+   "headline": "The Needle Drop Is Doing the Positioning",
+   "summary": "Marketing Brew goes inside the campaign for \"The Body,\" where nostalgia and song choice carry the work a tagline used to do.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music",
+   "brands": [
+    "Netflix"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Walmart Turns Creator Posts Into Ad Inventory, With P&G Holding the Door",
+   "summary": "Walmart Creator for Advertisers pipes creator social content into Connect as ads. P&G is a pilot partner, which tells you how seriously to take it.",
+   "chip": {
+    "label": "Creator economy land grab",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886143/",
+   "brands": [
+    "Walmart",
+    "Walmart Connect",
+    "P&G"
+   ]
+  },
+  {
+   "headline": "Blueland Is Nearly a $200 Million Thorn in Unilever's Side",
+   "summary": "CEO Sarah Paiji Yoo on carving out room against Clorox and Unilever as the cleaning challenger closes in on $200 million in revenue this year.",
+   "chip": {
+    "label": "Challenger scale-up",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/",
+   "brands": [
+    "Blueland",
+    "Unilever",
+    "Clorox"
+   ]
+  },
+  {
+   "headline": "2026's Big Deals Were All Markdowns",
+   "summary": "Fewer deals, deeper discounts, a public-market exodus. Even the headline buys — Fox-Roku, Nielsen-DoubleVerify, Publicis-LiveRamp — went at bargain prices.",
+   "chip": {
+    "label": "Adtech clearance sale",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/adtechs-bargain-year-fewer-deals-deeper-discounts-and-a-public-market-exodus/",
+   "brands": [
+    "Fox",
+    "Roku",
+    "Nielsen",
+    "DoubleVerify",
+    "Publicis",
+    "LiveRamp"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The December Repaint",
+  "tracks": "Institutions and challengers shipping new logos and identities in the last weeks of the year, when the fiscal calendar, not the brand, sets the launch date.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Visa",
+    "what": "new identity by Base Design"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Campus",
+    "what": "logo, identity and product design by 6D"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Spellbook",
+    "what": "new logo and identity by AREA 17"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "New York Philharmonic",
+    "what": "new logo and identity by JKR"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "Crédit Mutuel",
+    "what": "new logo and identity by W Conran Design"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "University of Bath",
+    "what": "new logo, before-and-after filed Spotted"
+   },
+   {
+    "date": "2026-12-11",
+    "brand": "Hatching Dragons",
+    "what": "new logo and identity by Kind Studio"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Basel Tourism",
+    "what": "new logo and identity by MADE Identity"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Definely",
+    "what": "new logo and identity by Studio DRAMA"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "SuperPlane",
+    "what": "new logo and identity by Metabrand"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Prada",
+    "what": "rebrand toward a neutral corporate name"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Guaba",
+    "what": "new logo and identity by Constança Soromenho Studio"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Starforge",
+    "what": "new logo and identity by Studio zur Strassen"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Mont Sutton",
+    "what": "new logo and identity by Agence Oasis"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "BGRE",
+    "what": "new logo and identity by Noë & Associates"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Red River Park",
+    "what": "new logo and identity by A Studio That Works"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Eurovision Song Contest Asia",
+    "what": "new identity by NOT Wieden+Kennedy"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Sphere",
+    "what": "new logo and identity by Together"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "E-BIOM",
+    "what": "new logo and identity by Nemesis"
+   },
+   {
+    "date": "2026-12-17",
+    "brand": "AWS",
+    "what": "new logo and identity by Koto"
+   },
+   {
+    "date": "2026-12-17",
+    "brand": "KRAFTON",
+    "what": "new logo and identity by Further"
+   },
+   {
+    "date": "2026-12-17",
+    "brand": "American Optical",
+    "what": "new logo and identity by Helms Workshop"
+   },
+   {
+    "date": "2026-12-17",
+    "brand": "Docker",
+    "what": "new logo by Motto"
+   }
+  ],
+  "reading": "Twenty-three marks in eleven days, and the newest batch includes AWS, which could have waited for January and chose not to. Shipping before the books close is now the default. Expect the stragglers to land in the first two weeks of the year, rebadged as fresh starts."
+ },
+ "substack_prompt": "Write the one about what happens when a tool decides to become a brand. ChatGPT's \"Make a Day Do Anything\" uses movie-trailer spots to sell a feeling instead of a feature set, which is exactly the move a CPG brand makes once the product stops being novel. Put it next to Chipotle answering a thirteen-year-old social media request: one brand buying want at scale, the other buying it one bit at a time. The question is when a product earns the right to stop explaining itself, and what the tell is that it has crossed over. Timely because Q1 brand budgets are being signed now and OpenAI just handed the whole category a template to copy. Argue for the threshold you think actually matters: awareness, habit, or the moment a competitor's ad could run with your logo dropped in.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 6,
+   "adweek": 9,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}
