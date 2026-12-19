@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-19",
+ "edition": 137,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Brand Character",
+    "hot": false
+   },
+   {
+    "label": "Franchise Rental",
+    "hot": false
+   },
+   {
+    "label": "New Brand Canvas",
+    "hot": false
+   }
+  ],
+  "headline": "Uber Hands Its Map Over to an Owl",
+  "summary": "Uber is testing a way for brands to take over more of its in-app experience, and the first tenant is Harry Potter: Hedwig the owl flying across your Uber map while you wait. Not a banner stapled to the screen, the map itself. The thing you stare at because you want to know where the car is. That is the most attended surface Uber owns, and it just put a franchise character on it. A brand character doing a cameo inside a utility, in the one place a user cannot scroll past.",
+  "why_it_matters": "Media keeps getting more expensive and less watched, while utility apps sit on attention nobody has to buy twice. If the interface itself becomes rentable, the next franchise tie-in is not a spot or a poster, it is five seconds of someone's commute. Expect every delivery and transit app to price that surface.",
+  "take_starter": "What does a brand character do differently when it shows up inside a tool someone is actively using instead of inside an ad they are waiting out?",
+  "url": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/",
+  "brands": [
+   "Uber",
+   "Harry Potter"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "2026 Was the Year Brands Paid Extra for Fingerprints",
+   "summary": "Marketing Brew's read on the year: claymation, stop-motion and animation everywhere, aimed squarely at nostalgia and a growing allergy to anything that looks generated.",
+   "chip": {
+    "label": "Anti-AI craft",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Papa Johns Asked for 30,000 Pizza Photos and Got a QA Department",
+   "summary": "A promo that collected customer pizza pics is now feeding the chain's push to make pies more consistent. Cheap research dressed up as a giveaway.",
+   "chip": {
+    "label": "UGC as quality control",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/",
+   "brands": [
+    "Papa Johns"
+   ]
+  },
+  {
+   "headline": "Target Makes an Ad for People Who Haven't Started Yet",
+   "summary": "A new spot starring \"Hacks\" writer Pat Regan courts last-minute shoppers with humor instead of guilt, which is the smarter read on the week before Christmas.",
+   "chip": {
+    "label": "Procrastinator targeting",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/",
+   "brands": [
+    "Target"
+   ]
+  },
+  {
+   "headline": "The Repaints Keep Coming, Lawyers Included",
+   "summary": "BCL Solicitors landed a new identity from SomeOne on Brand New's Friday run, filed \"Grow a Spine,\" alongside a new Seattle Torrent logo from Flower Shop.",
+   "chip": {
+    "label": "December repaint",
+    "hot": true
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_bcl_solicitors_by_someone.php",
+   "brands": [
+    "BCL Solicitors",
+    "SomeOne",
+    "Seattle Torrent",
+    "Flower Shop"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "OpenAI Would Like a Desk in Your Marketing Department",
+   "summary": "ChatGPT for Marketing pitches the chatbot as the place campaigns get planned, wiring into dozens of tools marketers already pay for.",
+   "chip": {
+    "label": "Budget land grab",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+   "brands": [
+    "OpenAI",
+    "ChatGPT"
+   ]
+  },
+  {
+   "headline": "Brands Spent 2026 Hiring Someone to Own the AI",
+   "summary": "Adweek's roundup of the year's biggest AI appointments spans e.l.f., Target and Yum Brands, which means the org chart moved before the work did.",
+   "chip": {
+    "label": "New C-suite seat",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/",
+   "brands": [
+    "e.l.f.",
+    "Target",
+    "Yum Brands"
+   ]
+  },
+  {
+   "headline": "The AI Premium Shows Up in the Offer Letter",
+   "summary": "Robert Half research has AI skills, smaller talent pools and specialization pushing marketing offers higher. The AI hire is a budget line before it is a strategy.",
+   "chip": {
+    "label": "Talent pricing",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/",
+   "brands": [
+    "Robert Half"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The December Repaint",
+  "tracks": "Institutions and challengers shipping new logos and identities in the last weeks of the year, when the fiscal calendar, not the brand, sets the launch date.",
+  "tally": [
+   {
+    "date": "2026-12-07",
+    "brand": "Visa",
+    "what": "new identity by Base Design"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Campus",
+    "what": "logo, identity and product design by 6D"
+   },
+   {
+    "date": "2026-12-09",
+    "brand": "Spellbook",
+    "what": "new logo and identity by AREA 17"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "New York Philharmonic",
+    "what": "new logo and identity by JKR"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "Crédit Mutuel",
+    "what": "new logo and identity by W Conran Design"
+   },
+   {
+    "date": "2026-12-10",
+    "brand": "University of Bath",
+    "what": "new logo, before-and-after filed Spotted"
+   },
+   {
+    "date": "2026-12-11",
+    "brand": "Hatching Dragons",
+    "what": "new logo and identity by Kind Studio"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Basel Tourism",
+    "what": "new logo and identity by MADE Identity"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Definely",
+    "what": "new logo and identity by Studio DRAMA"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "SuperPlane",
+    "what": "new logo and identity by Metabrand"
+   },
+   {
+    "date": "2026-12-14",
+    "brand": "Prada",
+    "what": "rebrand toward a neutral corporate name"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Guaba",
+    "what": "new logo and identity by Constança Soromenho Studio"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Starforge",
+    "what": "new logo and identity by Studio zur Strassen"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "Mont Sutton",
+    "what": "new logo and identity by Agence Oasis"
+   },
+   {
+    "date": "2026-12-15",
+    "brand": "BGRE",
+    "what": "new logo and identity by Noë & Associates"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Red River Park",
+    "what": "new logo and identity by A Studio That Works"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Eurovision Song Contest Asia",
+    "what": "new identity by NOT Wieden+Kennedy"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "Sphere",
+    "what": "new logo and identity by Together"
+   },
+   {
+    "date": "2026-12-16",
+    "brand": "E-BIOM",
+    "what": "new logo and identity by Nemesis"
+   },
+   {
+    "date": "2026-12-17",
+    "brand": "AWS",
+    "what": "new logo and identity by Koto"
+   },
+   {
+    "date": "2026-12-17",
+    "brand": "KRAFTON",
+    "what": "new logo and identity by Further"
+   },
+   {
+    "date": "2026-12-17",
+    "brand": "American Optical",
+    "what": "new logo and identity by Helms Workshop"
+   },
+   {
+    "date": "2026-12-17",
+    "brand": "Docker",
+    "what": "new logo by Motto"
+   },
+   {
+    "date": "2026-12-18",
+    "brand": "BCL Solicitors",
+    "what": "new logo and identity by SomeOne"
+   },
+   {
+    "date": "2026-12-18",
+    "brand": "Seattle Torrent",
+    "what": "new logo by Flower Shop"
+   }
+  ],
+  "reading": "Twenty-five marks in twelve days, and the Friday batch includes a law firm. Once solicitors are repainting in the same week as AWS, the fiscal calendar is making the decision, not the brand. Expect a thin January, then a second wave once new budgets open."
+ },
+ "substack_prompt": "Write the handmade-ad post, but argue the other side. Marketing Brew says 2026 was the year of claymation, stop-motion and animation, nostalgia plus an allergy to anything that looks generated. Then put it next to today's other news: OpenAI selling ChatGPT as the place campaigns get planned, and a year of brands hiring an AI lead at e.l.f., Target and Yum Brands. Same companies, two opposite signals. The thesis worth testing: craft is becoming the visible layer precisely because the invisible layers are automating, and the fingerprint is the proof-of-humanity badge brands will pay for. Timely because Q1 production budgets are being locked now, and the clay-versus-prompt call is being made quietly in the same rooms as the AI hires. End with what you would actually commission in January.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 2,
+   "adweek": 10,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}

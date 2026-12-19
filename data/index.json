@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-18",
- "count": 135,
+ "latest": "2026-12-19",
+ "count": 136,
  "editions": [
+  {
+   "date": "2026-12-19",
+   "edition": 137,
+   "headline": "Uber Hands Its Map Over to an Owl",
+   "chips": [
+    {
+     "label": "Brand Character",
+     "hot": false
+    },
+    {
+     "label": "Franchise Rental",
+     "hot": false
+    },
+    {
+     "label": "New Brand Canvas",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "edition": 136,
@@ -2569,6 +2588,165 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-19",
+   "date_label": "Dec 19, 2026",
+   "edition": 137,
+   "section": "The Big One",
+   "headline": "Uber Hands Its Map Over to an Owl",
+   "summary": "Uber is testing a way for brands to take over more of its in-app experience, and the first tenant is Harry Potter: Hedwig the owl flying across your Uber map while you wait. Not a banner stapled to the screen, the map itself. The thing you stare at because you want to know where the car is. That is the most attended surface Uber owns, and it just put a franchise character on it. A brand character doing a cameo inside a utility, in the one place a user cannot scroll past.",
+   "brands": [
+    "Uber",
+    "Harry Potter"
+   ],
+   "chips": [
+    {
+     "label": "Brand Character",
+     "hot": false
+    },
+    {
+     "label": "Franchise Rental",
+     "hot": false
+    },
+    {
+     "label": "New Brand Canvas",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/"
+  },
+  {
+   "date": "2026-12-19",
+   "date_label": "Dec 19, 2026",
+   "edition": 137,
+   "section": "Fresh on the Shelf",
+   "headline": "2026 Was the Year Brands Paid Extra for Fingerprints",
+   "summary": "Marketing Brew's read on the year: claymation, stop-motion and animation everywhere, aimed squarely at nostalgia and a growing allergy to anything that looks generated.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Anti-AI craft",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad"
+  },
+  {
+   "date": "2026-12-19",
+   "date_label": "Dec 19, 2026",
+   "edition": 137,
+   "section": "Fresh on the Shelf",
+   "headline": "Papa Johns Asked for 30,000 Pizza Photos and Got a QA Department",
+   "summary": "A promo that collected customer pizza pics is now feeding the chain's push to make pies more consistent. Cheap research dressed up as a giveaway.",
+   "brands": [
+    "Papa Johns"
+   ],
+   "chips": [
+    {
+     "label": "UGC as quality control",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/"
+  },
+  {
+   "date": "2026-12-19",
+   "date_label": "Dec 19, 2026",
+   "edition": 137,
+   "section": "Fresh on the Shelf",
+   "headline": "Target Makes an Ad for People Who Haven't Started Yet",
+   "summary": "A new spot starring \"Hacks\" writer Pat Regan courts last-minute shoppers with humor instead of guilt, which is the smarter read on the week before Christmas.",
+   "brands": [
+    "Target"
+   ],
+   "chips": [
+    {
+     "label": "Procrastinator targeting",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/"
+  },
+  {
+   "date": "2026-12-19",
+   "date_label": "Dec 19, 2026",
+   "edition": 137,
+   "section": "Fresh on the Shelf",
+   "headline": "The Repaints Keep Coming, Lawyers Included",
+   "summary": "BCL Solicitors landed a new identity from SomeOne on Brand New's Friday run, filed \"Grow a Spine,\" alongside a new Seattle Torrent logo from Flower Shop.",
+   "brands": [
+    "BCL Solicitors",
+    "SomeOne",
+    "Seattle Torrent",
+    "Flower Shop"
+   ],
+   "chips": [
+    {
+     "label": "December repaint",
+     "hot": true
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_bcl_solicitors_by_someone.php"
+  },
+  {
+   "date": "2026-12-19",
+   "date_label": "Dec 19, 2026",
+   "edition": 137,
+   "section": "At the Register",
+   "headline": "OpenAI Would Like a Desk in Your Marketing Department",
+   "summary": "ChatGPT for Marketing pitches the chatbot as the place campaigns get planned, wiring into dozens of tools marketers already pay for.",
+   "brands": [
+    "OpenAI",
+    "ChatGPT"
+   ],
+   "chips": [
+    {
+     "label": "Budget land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/"
+  },
+  {
+   "date": "2026-12-19",
+   "date_label": "Dec 19, 2026",
+   "edition": 137,
+   "section": "At the Register",
+   "headline": "Brands Spent 2026 Hiring Someone to Own the AI",
+   "summary": "Adweek's roundup of the year's biggest AI appointments spans e.l.f., Target and Yum Brands, which means the org chart moved before the work did.",
+   "brands": [
+    "e.l.f.",
+    "Target",
+    "Yum Brands"
+   ],
+   "chips": [
+    {
+     "label": "New C-suite seat",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/"
+  },
+  {
+   "date": "2026-12-19",
+   "date_label": "Dec 19, 2026",
+   "edition": 137,
+   "section": "At the Register",
+   "headline": "The AI Premium Shows Up in the Offer Letter",
+   "summary": "Robert Half research has AI skills, smaller talent pools and specialization pushing marketing offers higher. The AI hire is a budget line before it is a strategy.",
+   "brands": [
+    "Robert Half"
+   ],
+   "chips": [
+    {
+     "label": "Talent pricing",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/"
+  },
   {
    "date": "2026-12-18",
    "date_label": "Dec 18, 2026",
