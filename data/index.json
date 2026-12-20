@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-19",
- "count": 136,
+ "latest": "2026-12-20",
+ "count": 137,
  "editions": [
+  {
+   "date": "2026-12-20",
+   "edition": 138,
+   "headline": "Dune Sold the Desert to Everyone Before Selling a Ticket",
+   "chips": [
+    {
+     "label": "Franchise Rental",
+     "hot": false
+    },
+    {
+     "label": "Co-Branding",
+     "hot": false
+    },
+    {
+     "label": "Calendar Play",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "edition": 137,
@@ -2588,6 +2607,183 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "The Big One",
+   "headline": "Dune Sold the Desert to Everyone Before Selling a Ticket",
+   "summary": "Marketing Brew's read on the year in co-branding: 'Dune: Part Three' is shaping up to be 2026's biggest blockbuster brand partner, with CeraVe, KFC and Glamnetic among the brands buying into Arrakis. Look at that list. A dermatologist-coded skincare line, a fried chicken chain and a press-on nail brand, all borrowing the same sand. There is no category logic connecting them, which is the actual story: the franchise is not a cultural fit, it is a shared calendar. Everyone launches the week the movie does, and the movie supplies the one thing no brand can manufacture alone, which is a date the whole audience already has.",
+   "brands": [
+    "Dune",
+    "CeraVe",
+    "KFC",
+    "Glamnetic"
+   ],
+   "chips": [
+    {
+     "label": "Franchise Rental",
+     "hot": false
+    },
+    {
+     "label": "Co-Branding",
+     "hot": false
+    },
+    {
+     "label": "Calendar Play",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic"
+  },
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "Fresh on the Shelf",
+   "headline": "Netflix Marketed a Show With the Needle Drop Button",
+   "summary": "Marketing Brew goes inside the campaign for 'The Body,' where nostalgia and well-chosen music are doing the positioning work.",
+   "brands": [
+    "Netflix"
+   ],
+   "chips": [
+    {
+     "label": "Nostalgia play",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music"
+  },
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "Fresh on the Shelf",
+   "headline": "Executives Name the 2026 Plays They Want Dead",
+   "summary": "Fake content and jumping on the brandwagon top the overhyped list, which is a polite way of saying the trend-reply account had a bad year.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Trend autopsy",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026"
+  },
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "Fresh on the Shelf",
+   "headline": "The Most Underrated Strategy Was Talking to People",
+   "summary": "Same executives, opposite list: talking to customers and embracing imperfection were the most overlooked plays of the year.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Back to basics",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/overlooked-marketing-trends-2026"
+  },
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "Fresh on the Shelf",
+   "headline": "Marketers Drew the Line at Punchlines",
+   "summary": "Asked what AI should not touch, executives named jokes, slide decks and human connection. Two of those are a creative brief, one is a consulting invoice.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Human-only work",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/AI-least-useful-to-marketers-in-2026"
+  },
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "Fresh on the Shelf",
+   "headline": "The Repaint Wave Takes the Weekend Off",
+   "summary": "Nothing new on Brand New since Friday's batch, which closed with Friday Likes 598 and work from Unbound, Onfire Design and Blow.",
+   "brands": [
+    "Unbound",
+    "Onfire Design",
+    "Blow"
+   ],
+   "chips": [
+    {
+     "label": "December repaint",
+     "hot": true
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/friday_likes_598.php"
+  },
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "At the Register",
+   "headline": "NBCU Wants to Sell You the Seat Next to the Viral Moment",
+   "summary": "The company is pitching advertisers a ride-along when its moments pop on YouTube and TikTok, packaged as contextual targeting.",
+   "brands": [
+    "NBCUniversal",
+    "YouTube",
+    "TikTok"
+   ],
+   "chips": [
+    {
+     "label": "Attention arbitrage",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/nbcuniversal-viral-moments-youtube-tiktok-contextual-targeting"
+  },
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "At the Register",
+   "headline": "Meta Got More Expensive and Buyers Are Rerouting",
+   "summary": "How media buyers are handling higher ad prices on Meta, which is the quiet tax on every brand that built its whole plan there.",
+   "brands": [
+    "Meta"
+   ],
+   "chips": [
+    {
+     "label": "Price squeeze",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta"
+  },
+  {
+   "date": "2026-12-20",
+   "date_label": "Dec 20, 2026",
+   "edition": 138,
+   "section": "At the Register",
+   "headline": "Data Centers Discovered They Have Public Opinion",
+   "summary": "Ad spend on data center messaging is surging ahead of the midterms. The server farm now has a reputation to defend, and a budget to defend it with.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Reputation defense",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ad-spend-data-center-messaging-midterm-surge"
+  },
   {
    "date": "2026-12-19",
    "date_label": "Dec 19, 2026",
