@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-21",
+ "edition": 139,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Rented memory",
+    "hot": true
+   },
+   {
+    "label": "Licensed IP",
+    "hot": false
+   },
+   {
+    "label": "Holiday ads",
+    "hot": false
+   }
+  ],
+  "headline": "Nobody Wrote Christmas This Year, They Cleared It",
+  "summary": "Marketing Brew pulls apart how a holiday ad that leans on an old show or movie actually gets made, and the roll call for this season is telling: \"The Muppet Christmas Carol,\" \"Friends\" and \"Ferris Bueller's Day Off\" all turn up in this year's batch. Three different decades, three different fandoms, one identical instinct. The piece is ostensibly about process, which is the interesting part, because process is where the strategy hides. A reference ad is not a script someone wrote and then protected. It is a rights conversation that becomes a script. The idea arrives after the clearance does, and by then the brand is renting a feeling it had no hand in building.",
+  "why_it_matters": "December is the one month where every brand needs instant warmth and has no time to earn it. Licensed IP sells that warmth off the shelf, pre-tested and pre-loved. The risk is structural: when the borrowed asset does the emotional work, the brand is a logo at the end of someone else's memory.",
+  "take_starter": "If the holiday spot only works because the audience already loves the thing you licensed, what exactly did your brand contribute?",
+  "url": "https://www.marketingbrew.com/stories/nostalgic-ip-holiday-ads-strategy-walmart-quince-home-away",
+  "brands": [
+   "Walmart",
+   "Quince",
+   "Marketing Brew"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "2026 Was the Year the Ad Looked Handmade on Purpose",
+   "summary": "Marketing Brew's year-ender argues the handmade ad was the defining craft move of 2026. Imperfection became a signal you can't fake with a render.",
+   "chip": {
+    "label": "Anti-polish craft",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "AI Earned Its Keep Backstage, Not On Camera",
+   "summary": "Marketers told Marketing Brew that AI was most useful for dynamic personalization and pressure-testing ideas. Useful in the room, not in the spot.",
+   "chip": {
+    "label": "Backstage AI",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/ai-usefulness-to-marketers-in-2026",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "A Day in the Job You Actually Have",
+   "summary": "The Coworking column sits down with Tiffany Lynch Kimicata, which is the closest thing the trades run to an honest workflow audit.",
+   "chip": {
+    "label": "Operator POV",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/coworking-with-tiffany-lynch-kimicata",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Agentic Shopping Is a Rounding Error With a Roadmap",
+   "summary": "It accounted for a tiny slice of 2026 sales. Marketing Brew asks how big it gets in 2027, which is the number every commerce deck is guessing at.",
+   "chip": {
+    "label": "Channel in waiting",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Somebody Has to Pay for the Content the Machines Eat",
+   "summary": "Inside the push to compensate creators and publishers in the AI era. The pipes got built first and the invoices are arriving second.",
+   "chip": {
+    "label": "Licensing fight",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "More Job, Same Budget",
+   "summary": "Marketing Brew's State of the CMO finds expanding expectations stacked on largely flat budgets. The AI era arrived without a line item.",
+   "chip": {
+    "label": "Flat budgets",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/the-state-of-the-cmo",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The Rented Memory",
+  "tracks": "Brands borrowing affection they did not build: licensed screen IP, loaned-out characters, and needle drops standing in for brand assets of their own.",
+  "tally": [
+   {
+    "date": "2026-12-17",
+    "brand": "Coca-Cola",
+    "what": "lends Santa out to a co-branded partner"
+   },
+   {
+    "date": "2026-12-18",
+    "brand": "Netflix",
+    "what": "'The Body' campaign built on nostalgia and needle drops"
+   },
+   {
+    "date": "2026-12-20",
+    "brand": "Dune",
+    "what": "CeraVe, KFC and Glamnetic buy into Arrakis"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Walmart",
+    "what": "holiday ads referencing 'Friends' and 'Ferris Bueller'"
+   }
+  ],
+  "reading": "Five days, four rentals, zero new characters. Clearance is simply faster than character-building, and December has no patience. Expect January briefs that open with a list of available IP windows, and expect licensing fees to climb before the creative does."
+ },
+ "substack_prompt": "Write the post about December's rental market for feelings. Start with Marketing Brew's piece on how nostalgic holiday ads get made, where 'The Muppet Christmas Carol,' 'Friends' and 'Ferris Bueller's Day Off' all show up in one season, and make the structural point: in a reference ad, the clearance comes before the idea. Then set it against the same outlet's argument that 2026 was the year of the handmade ad. Two opposite answers to the same problem, authenticity: one buys a memory, one builds a texture. Ask which one a brand still owns in five years. Timely because Q1 briefs and 2027 IP windows are being negotiated right now, and because a flat CMO budget makes licensed warmth look cheaper than it is. Close with the test you would apply before approving a reference ad.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 0,
+   "adweek": 0,
+   "page_scans": 2
+  },
+  "made_cut": 7
+ }
+}

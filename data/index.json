@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-20",
- "count": 137,
+ "latest": "2026-12-21",
+ "count": 138,
  "editions": [
+  {
+   "date": "2026-12-21",
+   "edition": 139,
+   "headline": "Nobody Wrote Christmas This Year, They Cleared It",
+   "chips": [
+    {
+     "label": "Rented memory",
+     "hot": true
+    },
+    {
+     "label": "Licensed IP",
+     "hot": false
+    },
+    {
+     "label": "Holiday ads",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "edition": 138,
@@ -2607,6 +2626,142 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "edition": 139,
+   "section": "The Big One",
+   "headline": "Nobody Wrote Christmas This Year, They Cleared It",
+   "summary": "Marketing Brew pulls apart how a holiday ad that leans on an old show or movie actually gets made, and the roll call for this season is telling: \"The Muppet Christmas Carol,\" \"Friends\" and \"Ferris Bueller's Day Off\" all turn up in this year's batch. Three different decades, three different fandoms, one identical instinct. The piece is ostensibly about process, which is the interesting part, because process is where the strategy hides. A reference ad is not a script someone wrote and then protected. It is a rights conversation that becomes a script. The idea arrives after the clearance does, and by then the brand is renting a feeling it had no hand in building.",
+   "brands": [
+    "Walmart",
+    "Quince",
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Rented memory",
+     "hot": true
+    },
+    {
+     "label": "Licensed IP",
+     "hot": false
+    },
+    {
+     "label": "Holiday ads",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/nostalgic-ip-holiday-ads-strategy-walmart-quince-home-away"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "edition": 139,
+   "section": "Fresh on the Shelf",
+   "headline": "2026 Was the Year the Ad Looked Handmade on Purpose",
+   "summary": "Marketing Brew's year-ender argues the handmade ad was the defining craft move of 2026. Imperfection became a signal you can't fake with a render.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Anti-polish craft",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "edition": 139,
+   "section": "Fresh on the Shelf",
+   "headline": "AI Earned Its Keep Backstage, Not On Camera",
+   "summary": "Marketers told Marketing Brew that AI was most useful for dynamic personalization and pressure-testing ideas. Useful in the room, not in the spot.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Backstage AI",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ai-usefulness-to-marketers-in-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "edition": 139,
+   "section": "Fresh on the Shelf",
+   "headline": "A Day in the Job You Actually Have",
+   "summary": "The Coworking column sits down with Tiffany Lynch Kimicata, which is the closest thing the trades run to an honest workflow audit.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Operator POV",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/coworking-with-tiffany-lynch-kimicata"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "edition": 139,
+   "section": "At the Register",
+   "headline": "Agentic Shopping Is a Rounding Error With a Roadmap",
+   "summary": "It accounted for a tiny slice of 2026 sales. Marketing Brew asks how big it gets in 2027, which is the number every commerce deck is guessing at.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Channel in waiting",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "edition": 139,
+   "section": "At the Register",
+   "headline": "Somebody Has to Pay for the Content the Machines Eat",
+   "summary": "Inside the push to compensate creators and publishers in the AI era. The pipes got built first and the invoices are arriving second.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Licensing fight",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers"
+  },
+  {
+   "date": "2026-12-21",
+   "date_label": "Dec 21, 2026",
+   "edition": 139,
+   "section": "At the Register",
+   "headline": "More Job, Same Budget",
+   "summary": "Marketing Brew's State of the CMO finds expanding expectations stacked on largely flat budgets. The AI era arrived without a line item.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Flat budgets",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/the-state-of-the-cmo"
+  },
   {
    "date": "2026-12-20",
    "date_label": "Dec 20, 2026",
