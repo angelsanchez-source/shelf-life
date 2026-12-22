@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-22",
+ "edition": 140,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Pull inward",
+    "hot": true
+   },
+   {
+    "label": "Budget retreat",
+    "hot": false
+   },
+   {
+    "label": "Local over global",
+    "hot": false
+   }
+  ],
+  "headline": "Nike Cuts Brand Marketing, Which Is the One Thing Nike Is For",
+  "summary": "Revenues for Nike's most recent quarter came in down 11%, and the response is to slash brand marketing investment and push spend down to the local level as part of the company's \"Full Stride Ahead\" plan. Read that twice. The company that taught the entire category that brand marketing is the moat is reallocating away from the moat, betting money works harder in a city than in a global campaign. Local is not nothing. It is closer to the run club, the store, the actual sweat. It is also cheaper, faster to measure, and much easier to defend in a quarter where the top line is sliding.",
+  "why_it_matters": "When the most brand-led company in sport trims brand investment during a revenue dip, it hands every CFO in CPG a precedent. Local activation shows up in next quarter's numbers. Brand equity shows up in five years. Nike has just made the short-term case look like strategy.",
+  "take_starter": "If Nike cannot defend its brand marketing line in a down quarter, which brand can?",
+  "url": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/",
+  "brands": [
+   "Nike"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "General Mills Owns Its Nostalgia Instead of Renting It",
+   "summary": "The Pillsbury Bake-Off gets dragged into the present with deeper consumer insight and media experimentation. Heritage you already own beats heritage you have to clear.",
+   "chip": {
+    "label": "Heritage defense",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/",
+   "brands": [
+    "General Mills",
+    "Pillsbury"
+   ]
+  },
+  {
+   "headline": "CVS Finally Laughs at the Receipt",
+   "summary": "After years as the internet's favorite length joke, CVS is embracing the meme rather than quietly fixing it. The audience wrote this brand character for free.",
+   "chip": {
+    "label": "Meme adoption",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes",
+   "brands": [
+    "CVS"
+   ]
+  },
+  {
+   "headline": "Citi Hires the Sapphire Playbook",
+   "summary": "Kristin Faucher arrives from Chase to run a 100-plus-person team spanning advertising, events, social and an in-house agency. Credit cards would like to be culture.",
+   "chip": {
+    "label": "Pull inward",
+    "hot": true
+   },
+   "url": "https://www.adweek.com/brand-marketing/citi-taps-ex-jpmorgan-chase-exec-kristin-faucher-to-push-its-cards-deeper-into-culture/",
+   "brands": [
+    "Citi",
+    "Chase"
+   ]
+  },
+  {
+   "headline": "The Rebrand Scorecard Starts Dropping",
+   "summary": "Brand New opens a 10-part 2026 year in review with the most notable identities of the year. Useful calibration before anyone signs off on Q1 design work.",
+   "chip": {
+    "label": "Year-ender",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_1_the_most_notable_2026.php",
+   "brands": [
+    "Brand New"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Sam's Club Turns the Free Sample Into an Ad Unit",
+   "summary": "In-Club Showcase Media productizes the demo table, while offsite retargeting on Facebook and Instagram chases members down after they leave the building.",
+   "chip": {
+    "label": "Retail media land grab",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
+   "brands": [
+    "Sam's Club",
+    "Facebook",
+    "Instagram"
+   ]
+  },
+  {
+   "headline": "Netflix Paywalled the World Cup and Forrester Shrugged",
+   "summary": "Forrester predicts the paywall limits advertiser reach without delivering a meaningful gain in paid subscribers. A trophy asset playing to a smaller room.",
+   "chip": {
+    "label": "Paywalled reach",
+    "hot": false
+   },
+   "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/",
+   "brands": [
+    "Netflix",
+    "World Cup",
+    "Forrester"
+   ]
+  },
+  {
+   "headline": "Telemundo Rode the Tournament to No. 1",
+   "summary": "The World Cup made it the top Spanish-language network, with over 100 new advertising clients in 2026 and more than half of them buying cross-platform.",
+   "chip": {
+    "label": "Event dividend",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/convergent-tv/fifa-world-cup-2026-helps-telemundo-become-no1-spanish-language-network/",
+   "brands": [
+    "Telemundo",
+    "FIFA",
+    "World Cup"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The Pull Inward",
+  "tracks": "Brands moving budget and capability closer to themselves: in-house agencies, self-built data stacks, local-level spend, and the holding companies absorbing the shortfall.",
+  "tally": [
+   {
+    "date": "2026-12-21",
+    "brand": "Nike",
+    "what": "cuts brand marketing, shifts spend local"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Citi",
+    "what": "100-plus-person team with in-house agency"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Nestlé",
+    "what": "built its consumer data hub itself"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Dentsu",
+    "what": "cuts 200-plus jobs in the Americas"
+   }
+  ],
+  "reading": "Four moves, one direction: capability sliding toward the brand's own org chart. Nike trusts its cities, Citi trusts its own floor, Nestlé trusts its own engineers, and Dentsu eats the difference. Expect 2027 scopes to shrink to the pieces a brand genuinely cannot staff itself."
+ },
+ "substack_prompt": "Write the post about where marketing capability is moving. Anchor it in Nike slashing brand marketing investment and pushing spend to the local level while revenue fell 11 percent, then stack Citi handing a new hire a 100-plus-person team with its own in-house agency and Nestlé building its consumer data hub itself. Three different companies deciding the work is safer inside the house. Set it against Dentsu cutting more than 200 jobs in the Americas on the same day. The angle: in-housing gets sold as efficiency, but these are control decisions, and control is what you want when you no longer trust the forecast. Timely because 2027 scopes and agency rosters are being signed in January. Close with the question of what a brand loses when nobody outside the building argues with the brief.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 6,
+   "adweek": 10,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}

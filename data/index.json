@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-21",
- "count": 138,
+ "latest": "2026-12-22",
+ "count": 139,
  "editions": [
+  {
+   "date": "2026-12-22",
+   "edition": 140,
+   "headline": "Nike Cuts Brand Marketing, Which Is the One Thing Nike Is For",
+   "chips": [
+    {
+     "label": "Pull inward",
+     "hot": true
+    },
+    {
+     "label": "Budget retreat",
+     "hot": false
+    },
+    {
+     "label": "Local over global",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "edition": 139,
@@ -2626,6 +2645,166 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "edition": 140,
+   "section": "The Big One",
+   "headline": "Nike Cuts Brand Marketing, Which Is the One Thing Nike Is For",
+   "summary": "Revenues for Nike's most recent quarter came in down 11%, and the response is to slash brand marketing investment and push spend down to the local level as part of the company's \"Full Stride Ahead\" plan. Read that twice. The company that taught the entire category that brand marketing is the moat is reallocating away from the moat, betting money works harder in a city than in a global campaign. Local is not nothing. It is closer to the run club, the store, the actual sweat. It is also cheaper, faster to measure, and much easier to defend in a quarter where the top line is sliding.",
+   "brands": [
+    "Nike"
+   ],
+   "chips": [
+    {
+     "label": "Pull inward",
+     "hot": true
+    },
+    {
+     "label": "Budget retreat",
+     "hot": false
+    },
+    {
+     "label": "Local over global",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/"
+  },
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "edition": 140,
+   "section": "Fresh on the Shelf",
+   "headline": "General Mills Owns Its Nostalgia Instead of Renting It",
+   "summary": "The Pillsbury Bake-Off gets dragged into the present with deeper consumer insight and media experimentation. Heritage you already own beats heritage you have to clear.",
+   "brands": [
+    "General Mills",
+    "Pillsbury"
+   ],
+   "chips": [
+    {
+     "label": "Heritage defense",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/"
+  },
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "edition": 140,
+   "section": "Fresh on the Shelf",
+   "headline": "CVS Finally Laughs at the Receipt",
+   "summary": "After years as the internet's favorite length joke, CVS is embracing the meme rather than quietly fixing it. The audience wrote this brand character for free.",
+   "brands": [
+    "CVS"
+   ],
+   "chips": [
+    {
+     "label": "Meme adoption",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes"
+  },
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "edition": 140,
+   "section": "Fresh on the Shelf",
+   "headline": "Citi Hires the Sapphire Playbook",
+   "summary": "Kristin Faucher arrives from Chase to run a 100-plus-person team spanning advertising, events, social and an in-house agency. Credit cards would like to be culture.",
+   "brands": [
+    "Citi",
+    "Chase"
+   ],
+   "chips": [
+    {
+     "label": "Pull inward",
+     "hot": true
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/citi-taps-ex-jpmorgan-chase-exec-kristin-faucher-to-push-its-cards-deeper-into-culture/"
+  },
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "edition": 140,
+   "section": "Fresh on the Shelf",
+   "headline": "The Rebrand Scorecard Starts Dropping",
+   "summary": "Brand New opens a 10-part 2026 year in review with the most notable identities of the year. Useful calibration before anyone signs off on Q1 design work.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Year-ender",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_1_the_most_notable_2026.php"
+  },
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "edition": 140,
+   "section": "At the Register",
+   "headline": "Sam's Club Turns the Free Sample Into an Ad Unit",
+   "summary": "In-Club Showcase Media productizes the demo table, while offsite retargeting on Facebook and Instagram chases members down after they leave the building.",
+   "brands": [
+    "Sam's Club",
+    "Facebook",
+    "Instagram"
+   ],
+   "chips": [
+    {
+     "label": "Retail media land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/"
+  },
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "edition": 140,
+   "section": "At the Register",
+   "headline": "Netflix Paywalled the World Cup and Forrester Shrugged",
+   "summary": "Forrester predicts the paywall limits advertiser reach without delivering a meaningful gain in paid subscribers. A trophy asset playing to a smaller room.",
+   "brands": [
+    "Netflix",
+    "World Cup",
+    "Forrester"
+   ],
+   "chips": [
+    {
+     "label": "Paywalled reach",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/"
+  },
+  {
+   "date": "2026-12-22",
+   "date_label": "Dec 22, 2026",
+   "edition": 140,
+   "section": "At the Register",
+   "headline": "Telemundo Rode the Tournament to No. 1",
+   "summary": "The World Cup made it the top Spanish-language network, with over 100 new advertising clients in 2026 and more than half of them buying cross-platform.",
+   "brands": [
+    "Telemundo",
+    "FIFA",
+    "World Cup"
+   ],
+   "chips": [
+    {
+     "label": "Event dividend",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/convergent-tv/fifa-world-cup-2026-helps-telemundo-become-no1-spanish-language-network/"
+  },
   {
    "date": "2026-12-21",
    "date_label": "Dec 21, 2026",
