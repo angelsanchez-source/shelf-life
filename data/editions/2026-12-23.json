@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-23",
+ "edition": 141,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Pull inward",
+    "hot": true
+   },
+   {
+    "label": "Agentic AI",
+    "hot": false
+   },
+   {
+    "label": "Operating model",
+    "hot": false
+   }
+  ],
+  "headline": "P&G Stops Writing Briefs and Starts Writing an Operating System",
+  "summary": "At its investor day, Chief Brand Officer Marc Pritchard and other executives laid out a new brand operating system built to scale marketing with agentic AI, part of the pitch to become \"the CPG company of the future.\" Notice what is being redesigned here. Not a product, not a logo, not a positioning line. The way the work gets made. Most companies bolt AI onto an existing workflow and call it transformation. P&G is describing the workflow itself as the asset, with agents doing the scaling. Coming from the company that invented brand management, a change to the operating model is a change to the category's default setting.",
+  "why_it_matters": "P&G wrote the playbook every other CPG copied. When it rewrites the machine instead of the message, every marketing org inherits an uncomfortable audit: which parts of your brand team are an actual system, and which parts were just people performing a system by hand on flat budgets?",
+  "take_starter": "If every CPG eventually runs the same agentic brand operating system, where does distinctiveness come from?",
+  "url": "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/",
+  "brands": [
+   "P&G"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Hershey Buys a Seat in the Wizarding World",
+   "summary": "The Hershey Co. signs on as co-marketing partner for HBO's Harry Potter and the Philosopher's Stone. A candy brand renting the one franchise with its own confectionery trolley.",
+   "chip": {
+    "label": "Borrowed universe",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/hersheys-serves-as-co-marketing-partner-for-hbos-harry-potter-series/",
+   "brands": [
+    "Hershey",
+    "Harry Potter"
+   ]
+  },
+  {
+   "headline": "Fetch Traded the Super Bowl for a Microdrama",
+   "summary": "Its holiday microdrama pulled more than twice the impressions of its last Super Bowl campaign at one-eighth the cost. Now it is rethinking big-ticket ads entirely.",
+   "chip": {
+    "label": "Format swap",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/creativity/fetchs-microdrama-success-has-it-rethinking-big-ticket-ads/",
+   "brands": [
+    "Fetch",
+    "Super Bowl"
+   ]
+  },
+  {
+   "headline": "2026 Was the Year Brands Showed Their Hands",
+   "summary": "Marketing Brew calls it the year of the handmade ad. When anything can be generated, visible human effort stops being craft and starts being the message.",
+   "chip": {
+    "label": "Craft signal",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Your Next Focus Group Might Not Be Alive",
+   "summary": "Pew's AI twins flunked, and synthetic research is coming for a bigger share of insight work anyway. Cheap beats accurate right up until it doesn't.",
+   "chip": {
+    "label": "Research swap",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/marketers-synthetic-data-is-coming-for-more-of-your-research/",
+   "brands": [
+    "Pew Research Center"
+   ]
+  },
+  {
+   "headline": "Now Brand New Names the Ones That Missed",
+   "summary": "Part three of the year in review turns to the most not great identities of 2026. Worth a read before anyone signs off on Q1 design work.",
+   "chip": {
+    "label": "Year-ender",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_3_the_most_not_great_2026.php",
+   "brands": [
+    "Brand New"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "The Amazon Specialist Shop Is Going Extinct",
+   "summary": "Adweek's 2027 commerce media M&A watch list reads one way: goodbye single-platform specialists, hello all-in-one agencies that can sell the whole shelf.",
+   "chip": {
+    "label": "Consolidation watch",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/the-commerce-media-ma-deals-to-watch-in-2027/",
+   "brands": [
+    "Amazon",
+    "Adweek"
+   ]
+  },
+  {
+   "headline": "Retail Media Spent 2026 Becoming Something Else",
+   "summary": "Six trends, from AI to streaming, that redefined the channel this year. The shelf-adjacent ad network now wants to be a media company.",
+   "chip": {
+    "label": "Retail media reset",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/the-6-retail-media-trends-that-shaped-2026/",
+   "brands": [
+    "Adweek"
+   ]
+  },
+  {
+   "headline": "The Year Creator Deals Became Acquisitions",
+   "summary": "More than a dozen executives name the eight acquisitions and partnerships that reshaped creator marketing in 2026. Talent is being bought, not booked.",
+   "chip": {
+    "label": "Creator M&A",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/creator-deals-defined-2026/",
+   "brands": [
+    "Adweek"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The Pull Inward",
+  "tracks": "Brands moving budget and capability closer to themselves: in-house agencies, self-built data stacks, local-level spend, and the holding companies absorbing the shortfall.",
+  "tally": [
+   {
+    "date": "2026-12-21",
+    "brand": "Nike",
+    "what": "cuts brand marketing, shifts spend local"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Citi",
+    "what": "100-plus-person team with in-house agency"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Nestlé",
+    "what": "built its consumer data hub itself"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Dentsu",
+    "what": "cuts 200-plus jobs in the Americas"
+   },
+   {
+    "date": "2026-12-22",
+    "brand": "P&G",
+    "what": "builds its own agentic brand operating system"
+   }
+  ],
+  "reading": "Five moves, one direction, and now the company that invented brand management is wiring the house itself. P&G is not buying a system, it is becoming one. Expect 2027 scopes to be judged on the short list of things a brand genuinely cannot build inside by March."
+ },
+ "substack_prompt": "Write the post about the brand team as a machine. Anchor it in P&G laying out a new brand operating system built to scale marketing with agentic AI at its investor day, pitched as becoming the CPG company of the future. Then set two cheaper facts beside it: synthetic data taking a bigger share of research work even after Pew's AI twins flunked, and Fetch getting more than twice its Super Bowl impressions from a holiday microdrama at one-eighth the cost. Three signals that the expensive, human, outsourced parts of brand building are quietly being rebuilt in software. The angle: an operating system is really a point of view about which decisions still deserve a person. Timely because January is when 2027 operating models and budgets get locked. Close by asking which part of your own job is already a workflow.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 2,
+   "adweek": 10,
+   "page_scans": 2
+  },
+  "made_cut": 9
+ }
+}
