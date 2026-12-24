@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-24",
+ "edition": 142,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Turnaround",
+    "hot": false
+   },
+   {
+    "label": "CMO hire",
+    "hot": false
+   },
+   {
+    "label": "Pull inward",
+    "hot": true
+   }
+  ],
+  "headline": "Crumbl Is Fixing Itself in Public, During the Rush",
+  "summary": "Crumbl's new CMO is Nitya Madhavan, most recently a Cava executive, and she is not waiting for January. Marketing Dive reports she is using the holidays to jump-start a turnaround at a bakery chain that has already been through store closures and layoffs. The timing is the interesting part. The conventional move is to go quiet, rebuild positioning in Q1, and relaunch in spring when nobody is watching the damage. Crumbl is doing the opposite: starting the fix in the one stretch of the year when the category already has traffic, and letting real holiday demand be the test instead of a deck.",
+  "why_it_matters": "Hyper-growth food brands keep arriving at the same cliff: novelty buys scale, and then there is nothing underneath it. Closures and layoffs are what that looks like. Pulling a senior operator out of Cava, rather than briefing the problem out, suggests Crumbl thinks the fix is positioning and discipline, not another promotion.",
+  "take_starter": "When a brand's growth came from novelty, what do you actually reposition it around?",
+  "url": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/",
+  "brands": [
+   "Crumbl",
+   "Cava"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "This Year's Holiday Ads Were Written in 1986",
+   "summary": "Marketing Brew gets into how nostalgic-IP holiday spots actually get built, with The Muppet Christmas Carol, Friends and Ferris Bueller's Day Off all turning up this season.",
+   "chip": {
+    "label": "Nostalgia play",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/nostalgic-ip-holiday-ads-strategy-walmart-quince-home-away",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "CVS Stopped Fighting the Receipt Joke",
+   "summary": "After years as the punchline for its much-memed receipt, CVS is leaning into the bit instead of quietly shortening it. The joke was free distribution all along.",
+   "chip": {
+    "label": "Meme adoption",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes",
+   "brands": [
+    "CVS"
+   ]
+  },
+  {
+   "headline": "The Soundtrack Was the Strategy",
+   "summary": "Marketing Brew goes inside the campaign for 'The Body,' where nostalgia and needle drops did the positioning work. Music supervision is a brand job now.",
+   "chip": {
+    "label": "Borrowed mood",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Five Things CMOs Learned the Hard Way",
+   "summary": "The CMO Podcast and Marketing Vanguard look back at the year through the world's leading CMOs, and at what they are bracing for in 2027.",
+   "chip": {
+    "label": "Year-ender",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/2026-in-review-5-lessons-from-the-worlds-leading-cmos/",
+   "brands": [
+    "Adweek"
+   ]
+  },
+  {
+   "headline": "The Cheapest Play of 2026 Was Asking People Things",
+   "summary": "Executives name talking to customers and embracing imperfection as the year's most overlooked strategies. Both are free. Both require somebody to be brave.",
+   "chip": {
+    "label": "Back to basics",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/overlooked-marketing-trends-2026",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "The Shelf Now Has a Chatbot Standing In Front of It",
+   "summary": "More than half of global consumers now use AI to shop, a McKinsey survey found, and Adweek lists the seven moves that built that front door in 2026.",
+   "chip": {
+    "label": "New shelf",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/commerce/7-moves-that-shaped-agentic-shopping-in-2026/",
+   "brands": [
+    "Adweek"
+   ]
+  },
+  {
+   "headline": "Brands Spent the Year Buying Their Way Into the Answer",
+   "summary": "From ChatGPT's first ads to YouTube overtaking Reddit in AI citations, Adweek maps how marketing moved inside the chat window this year.",
+   "chip": {
+    "label": "Paid visibility",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/",
+   "brands": [
+    "ChatGPT",
+    "YouTube",
+    "Reddit"
+   ]
+  },
+  {
+   "headline": "Somebody Has to Pay for What the Machine Eats",
+   "summary": "Marketing Brew is inside the push for content compensation in the AI era: who gets paid when brands, creators and publishers feed the models.",
+   "chip": {
+    "label": "Who gets paid",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The Pull Inward",
+  "tracks": "Brands moving budget and capability closer to themselves: in-house agencies, self-built data stacks, local-level spend, and the holding companies absorbing the shortfall.",
+  "tally": [
+   {
+    "date": "2026-12-21",
+    "brand": "Nike",
+    "what": "cuts brand marketing, shifts spend local"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Citi",
+    "what": "100-plus-person team with in-house agency"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Nestlé",
+    "what": "built its consumer data hub itself"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Dentsu",
+    "what": "cuts 200-plus jobs in the Americas"
+   },
+   {
+    "date": "2026-12-22",
+    "brand": "P&G",
+    "what": "builds its own agentic brand operating system"
+   },
+   {
+    "date": "2026-12-23",
+    "brand": "Crumbl",
+    "what": "hires a Cava operator as CMO mid-turnaround"
+   }
+  ],
+  "reading": "Six moves, and the newest one is about people rather than platforms. When a brand in trouble buys a senior operator instead of a campaign, it is betting the missing piece was judgment it did not own. Expect January to be a hiring story as much as a budget story."
+ },
+ "substack_prompt": "Write the post about fixing a brand in public. Anchor it in Crumbl's new CMO, former Cava executive Nitya Madhavan, using the holidays to jump-start a turnaround at a chain that has already been through store closures and layoffs, rather than going dark and relaunching in Q1. Set two things next to it: CVS deciding to embrace the receipt meme it spent years being mocked for, and Marketing Brew's look at how this season's nostalgic-IP holiday ads get made. Three brands choosing borrowed or existing attention over a clean slate. The angle: repositioning no longer begins with silence, because silence is the one thing nobody can afford. Timely because every 2027 brand plan being signed off in January still assumes a quiet build and a loud launch. Ask whether that sequence is dead.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 1,
+   "adweek": 6,
+   "page_scans": 2
+  },
+  "made_cut": 9
+ }
+}

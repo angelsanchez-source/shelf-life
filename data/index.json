@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-23",
- "count": 140,
+ "latest": "2026-12-24",
+ "count": 141,
  "editions": [
+  {
+   "date": "2026-12-24",
+   "edition": 142,
+   "headline": "Crumbl Is Fixing Itself in Public, During the Rush",
+   "chips": [
+    {
+     "label": "Turnaround",
+     "hot": false
+    },
+    {
+     "label": "CMO hire",
+     "hot": false
+    },
+    {
+     "label": "Pull inward",
+     "hot": true
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "edition": 141,
@@ -2664,6 +2683,179 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "The Big One",
+   "headline": "Crumbl Is Fixing Itself in Public, During the Rush",
+   "summary": "Crumbl's new CMO is Nitya Madhavan, most recently a Cava executive, and she is not waiting for January. Marketing Dive reports she is using the holidays to jump-start a turnaround at a bakery chain that has already been through store closures and layoffs. The timing is the interesting part. The conventional move is to go quiet, rebuild positioning in Q1, and relaunch in spring when nobody is watching the damage. Crumbl is doing the opposite: starting the fix in the one stretch of the year when the category already has traffic, and letting real holiday demand be the test instead of a deck.",
+   "brands": [
+    "Crumbl",
+    "Cava"
+   ],
+   "chips": [
+    {
+     "label": "Turnaround",
+     "hot": false
+    },
+    {
+     "label": "CMO hire",
+     "hot": false
+    },
+    {
+     "label": "Pull inward",
+     "hot": true
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/"
+  },
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "Fresh on the Shelf",
+   "headline": "This Year's Holiday Ads Were Written in 1986",
+   "summary": "Marketing Brew gets into how nostalgic-IP holiday spots actually get built, with The Muppet Christmas Carol, Friends and Ferris Bueller's Day Off all turning up this season.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Nostalgia play",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/nostalgic-ip-holiday-ads-strategy-walmart-quince-home-away"
+  },
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "Fresh on the Shelf",
+   "headline": "CVS Stopped Fighting the Receipt Joke",
+   "summary": "After years as the punchline for its much-memed receipt, CVS is leaning into the bit instead of quietly shortening it. The joke was free distribution all along.",
+   "brands": [
+    "CVS"
+   ],
+   "chips": [
+    {
+     "label": "Meme adoption",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes"
+  },
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "Fresh on the Shelf",
+   "headline": "The Soundtrack Was the Strategy",
+   "summary": "Marketing Brew goes inside the campaign for 'The Body,' where nostalgia and needle drops did the positioning work. Music supervision is a brand job now.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Borrowed mood",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music"
+  },
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "Fresh on the Shelf",
+   "headline": "Five Things CMOs Learned the Hard Way",
+   "summary": "The CMO Podcast and Marketing Vanguard look back at the year through the world's leading CMOs, and at what they are bracing for in 2027.",
+   "brands": [
+    "Adweek"
+   ],
+   "chips": [
+    {
+     "label": "Year-ender",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/2026-in-review-5-lessons-from-the-worlds-leading-cmos/"
+  },
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "Fresh on the Shelf",
+   "headline": "The Cheapest Play of 2026 Was Asking People Things",
+   "summary": "Executives name talking to customers and embracing imperfection as the year's most overlooked strategies. Both are free. Both require somebody to be brave.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Back to basics",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/overlooked-marketing-trends-2026"
+  },
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "At the Register",
+   "headline": "The Shelf Now Has a Chatbot Standing In Front of It",
+   "summary": "More than half of global consumers now use AI to shop, a McKinsey survey found, and Adweek lists the seven moves that built that front door in 2026.",
+   "brands": [
+    "Adweek"
+   ],
+   "chips": [
+    {
+     "label": "New shelf",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/commerce/7-moves-that-shaped-agentic-shopping-in-2026/"
+  },
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "At the Register",
+   "headline": "Brands Spent the Year Buying Their Way Into the Answer",
+   "summary": "From ChatGPT's first ads to YouTube overtaking Reddit in AI citations, Adweek maps how marketing moved inside the chat window this year.",
+   "brands": [
+    "ChatGPT",
+    "YouTube",
+    "Reddit"
+   ],
+   "chips": [
+    {
+     "label": "Paid visibility",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/"
+  },
+  {
+   "date": "2026-12-24",
+   "date_label": "Dec 24, 2026",
+   "edition": 142,
+   "section": "At the Register",
+   "headline": "Somebody Has to Pay for What the Machine Eats",
+   "summary": "Marketing Brew is inside the push for content compensation in the AI era: who gets paid when brands, creators and publishers feed the models.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Who gets paid",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers"
+  },
   {
    "date": "2026-12-23",
    "date_label": "Dec 23, 2026",
