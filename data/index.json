@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-24",
- "count": 141,
+ "latest": "2026-12-25",
+ "count": 142,
  "editions": [
+  {
+   "date": "2026-12-25",
+   "edition": 143,
+   "headline": "The Year Brands Paid Extra to Look Handmade",
+   "chips": [
+    {
+     "label": "Craft turn",
+     "hot": false
+    },
+    {
+     "label": "Anti-AI signal",
+     "hot": false
+    },
+    {
+     "label": "Pull inward",
+     "hot": true
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "edition": 142,
@@ -2683,6 +2702,159 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-25",
+   "date_label": "Dec 25, 2026",
+   "edition": 143,
+   "section": "The Big One",
+   "headline": "The Year Brands Paid Extra to Look Handmade",
+   "summary": "Marketing Brew's year-end brand strategy read lands on one phrase: 2026 was the year of the handmade ad. Stop-motion, visible brush strokes, props that obviously took a person a week. Which is a strange verdict for the year everything else in marketing got automated, and that is exactly why it is the interesting one. When output became free and infinite, the expensive signal flipped. Polish stopped proving anything, because polish is now a default setting. Effort became the one thing a brand could put in frame that a prompt could not fake. Craft quietly moved out of the production budget and into positioning.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Craft turn",
+     "hot": false
+    },
+    {
+     "label": "Anti-AI signal",
+     "hot": false
+    },
+    {
+     "label": "Pull inward",
+     "hot": true
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad"
+  },
+  {
+   "date": "2026-12-25",
+   "date_label": "Dec 25, 2026",
+   "edition": 143,
+   "section": "Fresh on the Shelf",
+   "headline": "Punchlines, Decks, and the Other Things AI Kept Fumbling",
+   "summary": "Marketing Brew's panel of marketers names what they would not hand to the machine this year: jokes, slide decks, human connection. Note that two of those are the job.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Human override",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/AI-least-useful-to-marketers-in-2026"
+  },
+  {
+   "date": "2026-12-25",
+   "date_label": "Dec 25, 2026",
+   "edition": 143,
+   "section": "Fresh on the Shelf",
+   "headline": "2026's Most Overhyped Play Was Pretending",
+   "summary": "Executives put fake content and jumping on the brandwagon at the top of the overhyped list. Both are what you do when you have no point of view.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Brandwagon jump",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026"
+  },
+  {
+   "date": "2026-12-25",
+   "date_label": "Dec 25, 2026",
+   "edition": 143,
+   "section": "Fresh on the Shelf",
+   "headline": "Brand New Grades Its Own Year of Trends",
+   "summary": "Part two of Brand New's ten-part year in review is the recurring-trends audit: which identity moves showed up over and over in 2026, by name.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Trend audit",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_2_recurring_trends_2026.php#respond"
+  },
+  {
+   "date": "2026-12-25",
+   "date_label": "Dec 25, 2026",
+   "edition": 143,
+   "section": "Fresh on the Shelf",
+   "headline": "KRAFTON Swaps Its Mark Before the New Year",
+   "summary": "New logo and identity for the gaming company from Further, before-and-after and all. A quiet late-December rebrand drop, which is its own kind of confidence.",
+   "brands": [
+    "KRAFTON",
+    "Further"
+   ],
+   "chips": [
+    {
+     "label": "Rebrand",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_krafton_by_further.php"
+  },
+  {
+   "date": "2026-12-25",
+   "date_label": "Dec 25, 2026",
+   "edition": 143,
+   "section": "At the Register",
+   "headline": "Agentic Shopping Was Tiny. Everyone Budgeted Like It Wasn't.",
+   "summary": "Marketing Brew puts a number on it: bots bought almost nothing in 2026. The 2027 question is whether the curve bends or the hype just gets re-dated.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Hype vs receipts",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption"
+  },
+  {
+   "date": "2026-12-25",
+   "date_label": "Dec 25, 2026",
+   "edition": 143,
+   "section": "At the Register",
+   "headline": "Meta Got More Expensive and Nobody Left",
+   "summary": "Media buyers are working around higher ad prices on Meta rather than moving money off it, which tells you exactly how much leverage they have.",
+   "brands": [
+    "Meta"
+   ],
+   "chips": [
+    {
+     "label": "Price squeeze",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta"
+  },
+  {
+   "date": "2026-12-25",
+   "date_label": "Dec 25, 2026",
+   "edition": 143,
+   "section": "At the Register",
+   "headline": "More Job, Same Money",
+   "summary": "Marketing Brew's State of the CMO: AI made marketing more important, expectations and responsibilities grew, and budgets stayed largely flat. Guess what gets squeezed.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Flat budgets",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/the-state-of-the-cmo"
+  },
   {
    "date": "2026-12-24",
    "date_label": "Dec 24, 2026",

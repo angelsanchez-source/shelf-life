@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-25",
+ "edition": 143,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Craft turn",
+    "hot": false
+   },
+   {
+    "label": "Anti-AI signal",
+    "hot": false
+   },
+   {
+    "label": "Pull inward",
+    "hot": true
+   }
+  ],
+  "headline": "The Year Brands Paid Extra to Look Handmade",
+  "summary": "Marketing Brew's year-end brand strategy read lands on one phrase: 2026 was the year of the handmade ad. Stop-motion, visible brush strokes, props that obviously took a person a week. Which is a strange verdict for the year everything else in marketing got automated, and that is exactly why it is the interesting one. When output became free and infinite, the expensive signal flipped. Polish stopped proving anything, because polish is now a default setting. Effort became the one thing a brand could put in frame that a prompt could not fake. Craft quietly moved out of the production budget and into positioning.",
+  "why_it_matters": "Competence got commodified in every category at once, so the differentiator is no longer whether the work is good. It is whether anyone bothered. Handmade says a person made this for you without spending a tagline on it. It also rhymes with the year's bigger move: brands pulling the work that defines them back under their own roof.",
+  "take_starter": "If visible effort is now the message, what is the smallest handmade detail your brand could own before every competitor buys the same stop-motion look?",
+  "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad",
+  "brands": [
+   "Marketing Brew"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Punchlines, Decks, and the Other Things AI Kept Fumbling",
+   "summary": "Marketing Brew's panel of marketers names what they would not hand to the machine this year: jokes, slide decks, human connection. Note that two of those are the job.",
+   "chip": {
+    "label": "Human override",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/AI-least-useful-to-marketers-in-2026",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "2026's Most Overhyped Play Was Pretending",
+   "summary": "Executives put fake content and jumping on the brandwagon at the top of the overhyped list. Both are what you do when you have no point of view.",
+   "chip": {
+    "label": "Brandwagon jump",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Brand New Grades Its Own Year of Trends",
+   "summary": "Part two of Brand New's ten-part year in review is the recurring-trends audit: which identity moves showed up over and over in 2026, by name.",
+   "chip": {
+    "label": "Trend audit",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_2_recurring_trends_2026.php#respond",
+   "brands": [
+    "Brand New"
+   ]
+  },
+  {
+   "headline": "KRAFTON Swaps Its Mark Before the New Year",
+   "summary": "New logo and identity for the gaming company from Further, before-and-after and all. A quiet late-December rebrand drop, which is its own kind of confidence.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_krafton_by_further.php",
+   "brands": [
+    "KRAFTON",
+    "Further"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Agentic Shopping Was Tiny. Everyone Budgeted Like It Wasn't.",
+   "summary": "Marketing Brew puts a number on it: bots bought almost nothing in 2026. The 2027 question is whether the curve bends or the hype just gets re-dated.",
+   "chip": {
+    "label": "Hype vs receipts",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Meta Got More Expensive and Nobody Left",
+   "summary": "Media buyers are working around higher ad prices on Meta rather than moving money off it, which tells you exactly how much leverage they have.",
+   "chip": {
+    "label": "Price squeeze",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta",
+   "brands": [
+    "Meta"
+   ]
+  },
+  {
+   "headline": "More Job, Same Money",
+   "summary": "Marketing Brew's State of the CMO: AI made marketing more important, expectations and responsibilities grew, and budgets stayed largely flat. Guess what gets squeezed.",
+   "chip": {
+    "label": "Flat budgets",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/the-state-of-the-cmo",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "The Pull Inward",
+  "tracks": "Brands moving budget and capability closer to themselves: in-house agencies, self-built data stacks, local-level spend, and the holding companies absorbing the shortfall.",
+  "tally": [
+   {
+    "date": "2026-12-21",
+    "brand": "Nike",
+    "what": "cuts brand marketing, shifts spend local"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Citi",
+    "what": "100-plus-person team with in-house agency"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Nestlé",
+    "what": "built its consumer data hub itself"
+   },
+   {
+    "date": "2026-12-21",
+    "brand": "Dentsu",
+    "what": "cuts 200-plus jobs in the Americas"
+   },
+   {
+    "date": "2026-12-22",
+    "brand": "P&G",
+    "what": "builds its own agentic brand operating system"
+   },
+   {
+    "date": "2026-12-23",
+    "brand": "Crumbl",
+    "what": "hires a Cava operator as CMO mid-turnaround"
+   }
+  ],
+  "reading": "Nobody moved today, because the industry is shut. But six rows in, the pattern reads less like cost-cutting and more like brands deciding the capability that defines them should not sit in someone else's building. January turns the talk into job postings."
+ },
+ "substack_prompt": "Write the post about effort as positioning. Anchor it in Marketing Brew naming 2026 the year of the handmade ad, then set it next to the same outlet's panel of marketers listing what they would not hand to AI this year: punchlines, slide decks, human connection. The angle: once generated output became free and infinite, visible human effort became the premium signal, and craft moved out of the production budget and into brand strategy. Then complicate it. Handmade is a look, and looks get copied. By spring, stop-motion and hand-lettering are a preset. Ask what is left when the aesthetic of effort is available to anyone who can write a prompt. Timely because 2027 plans get signed in two weeks, and make it feel human is about to be the most over-briefed line in every deck.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 0,
+   "adweek": 0,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}
