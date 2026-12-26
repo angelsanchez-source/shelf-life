@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-25",
- "count": 142,
+ "latest": "2026-12-26",
+ "count": 143,
  "editions": [
+  {
+   "date": "2026-12-26",
+   "edition": 144,
+   "headline": "Chase Bought a Celebration, Not an Athlete",
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Name-twin casting",
+     "hot": false
+    },
+    {
+     "label": "Finals rematch tie-in",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "edition": 143,
@@ -2702,6 +2721,145 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-26",
+   "date_label": "Dec 26, 2026",
+   "edition": 144,
+   "section": "The Big One",
+   "headline": "Chase Bought a Celebration, Not an Athlete",
+   "summary": "Chase Freedom's new campaign, debuting around the NBA Finals rematch, has Quinta Brunson doing her own version of Jalen Brunson's three-point celebration. No shared management, no shared sport, just a shared surname and a gesture the Knicks star already made famous. That is the whole idea, and it is a smarter buy than it looks. The asset here is not a celebrity face, it is a piece of choreography the audience can already recognize at a glance, muted, in three frames. Chase did not have to build the recognition or explain the joke. It only had to recast it, and the comedian does the rest.",
+   "brands": [
+    "Chase",
+    "NBA",
+    "Knicks"
+   ],
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Name-twin casting",
+     "hot": false
+    },
+    {
+     "label": "Finals rematch tie-in",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/"
+  },
+  {
+   "date": "2026-12-26",
+   "date_label": "Dec 26, 2026",
+   "edition": 144,
+   "section": "Fresh on the Shelf",
+   "headline": "AWS Finally Got a Logo Someone Drew on Purpose",
+   "summary": "Brand New's review of the new AWS identity from Koto, before and after, and it pulled 139 comments, which for a cloud wordmark is a riot.",
+   "brands": [
+    "AWS",
+    "Koto"
+   ],
+   "chips": [
+    {
+     "label": "Rebrand",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_aws_by_koto.php"
+  },
+  {
+   "date": "2026-12-26",
+   "date_label": "Dec 26, 2026",
+   "edition": 144,
+   "section": "Fresh on the Shelf",
+   "headline": "The Year's Best Mascots, Graded",
+   "summary": "Part five of Brand New's year in review is the one for character people: the best icons, monograms, wordmarks and mascots of 2026, named.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Mascot audit",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_5_the_best_in_icons_monograms_wordmarks_and_mascots_2026.php"
+  },
+  {
+   "date": "2026-12-26",
+   "date_label": "Dec 26, 2026",
+   "edition": 144,
+   "section": "Fresh on the Shelf",
+   "headline": "A Law Firm With an Actual Point of View",
+   "summary": "SomeOne's rebrand of BCL Solicitors, filed under the headline Grow a Spine, in a category that usually settles for a serif and a skyline.",
+   "brands": [
+    "BCL Solicitors",
+    "SomeOne"
+   ],
+   "chips": [
+    {
+     "label": "Category defiance",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_bcl_solicitors_by_someone.php"
+  },
+  {
+   "date": "2026-12-26",
+   "date_label": "Dec 26, 2026",
+   "edition": 144,
+   "section": "Fresh on the Shelf",
+   "headline": "Seattle Torrent Gets Its Mark",
+   "summary": "Flower Shop built the new logo for Seattle Torrent, spotted by Brand New as a from-scratch identity rather than a refresh. Naming a team after weather is a commitment.",
+   "brands": [
+    "Seattle Torrent",
+    "Flower Shop"
+   ],
+   "chips": [
+    {
+     "label": "New team mark",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_for_seattle_torrent_by_flower_shop.php"
+  },
+  {
+   "date": "2026-12-26",
+   "date_label": "Dec 26, 2026",
+   "edition": 144,
+   "section": "At the Register",
+   "headline": "Agencies Are Shopping for Answer-Engine Tools",
+   "summary": "Marketing Brew on how agencies are evaluating the AEO platform landscape, which is a polite way of saying nobody knows which vendor is real yet.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Budget land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/agencies-evaluating-aeo-platforms"
+  },
+  {
+   "date": "2026-12-26",
+   "date_label": "Dec 26, 2026",
+   "edition": 144,
+   "section": "At the Register",
+   "headline": "The Pop-Up Is a Distribution Line Item Now",
+   "summary": "Marketing Brew's deep dive on pulling off a brand pop-up, filed as a how-to, which tells you it has stopped being a stunt and started being a channel.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Owned retail",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/how-to-pull-off-a-brand-pop-up"
+  },
   {
    "date": "2026-12-25",
    "date_label": "Dec 25, 2026",

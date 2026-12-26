@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-26",
+ "edition": 144,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Borrowed equity",
+    "hot": true
+   },
+   {
+    "label": "Name-twin casting",
+    "hot": false
+   },
+   {
+    "label": "Finals rematch tie-in",
+    "hot": false
+   }
+  ],
+  "headline": "Chase Bought a Celebration, Not an Athlete",
+  "summary": "Chase Freedom's new campaign, debuting around the NBA Finals rematch, has Quinta Brunson doing her own version of Jalen Brunson's three-point celebration. No shared management, no shared sport, just a shared surname and a gesture the Knicks star already made famous. That is the whole idea, and it is a smarter buy than it looks. The asset here is not a celebrity face, it is a piece of choreography the audience can already recognize at a glance, muted, in three frames. Chase did not have to build the recognition or explain the joke. It only had to recast it, and the comedian does the rest.",
+  "why_it_matters": "Card brands are stuck selling a commodity, so the fight is over cultural shorthand. A celebration is cheaper to borrow than a stadium, carries its own meaning, and travels in clips. But shorthand gets crowded fast: once every finance brand rents a gesture, the gesture stops saying anything about the brand that rented it.",
+  "take_starter": "What does your brand actually own in the three frames before anyone reads the logo?",
+  "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
+  "brands": [
+   "Chase",
+   "NBA",
+   "Knicks"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "AWS Finally Got a Logo Someone Drew on Purpose",
+   "summary": "Brand New's review of the new AWS identity from Koto, before and after, and it pulled 139 comments, which for a cloud wordmark is a riot.",
+   "chip": {
+    "label": "Rebrand",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_aws_by_koto.php",
+   "brands": [
+    "AWS",
+    "Koto"
+   ]
+  },
+  {
+   "headline": "The Year's Best Mascots, Graded",
+   "summary": "Part five of Brand New's year in review is the one for character people: the best icons, monograms, wordmarks and mascots of 2026, named.",
+   "chip": {
+    "label": "Mascot audit",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_5_the_best_in_icons_monograms_wordmarks_and_mascots_2026.php",
+   "brands": [
+    "Brand New"
+   ]
+  },
+  {
+   "headline": "A Law Firm With an Actual Point of View",
+   "summary": "SomeOne's rebrand of BCL Solicitors, filed under the headline Grow a Spine, in a category that usually settles for a serif and a skyline.",
+   "chip": {
+    "label": "Category defiance",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_bcl_solicitors_by_someone.php",
+   "brands": [
+    "BCL Solicitors",
+    "SomeOne"
+   ]
+  },
+  {
+   "headline": "Seattle Torrent Gets Its Mark",
+   "summary": "Flower Shop built the new logo for Seattle Torrent, spotted by Brand New as a from-scratch identity rather than a refresh. Naming a team after weather is a commitment.",
+   "chip": {
+    "label": "New team mark",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_for_seattle_torrent_by_flower_shop.php",
+   "brands": [
+    "Seattle Torrent",
+    "Flower Shop"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Agencies Are Shopping for Answer-Engine Tools",
+   "summary": "Marketing Brew on how agencies are evaluating the AEO platform landscape, which is a polite way of saying nobody knows which vendor is real yet.",
+   "chip": {
+    "label": "Budget land grab",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/agencies-evaluating-aeo-platforms",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "The Pop-Up Is a Distribution Line Item Now",
+   "summary": "Marketing Brew's deep dive on pulling off a brand pop-up, filed as a how-to, which tells you it has stopped being a stunt and started being a channel.",
+   "chip": {
+    "label": "Owned retail",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/how-to-pull-off-a-brand-pop-up",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Borrowed Equity",
+  "tracks": "Brands renting affection somebody else built: licensed universes, old IP, memes made about them, an athlete's gesture. The move is recasting recognition rather than creating it.",
+  "tally": [
+   {
+    "date": "2026-12-22",
+    "brand": "General Mills",
+    "what": "keeping nostalgic marketing fresh"
+   },
+   {
+    "date": "2026-12-22",
+    "brand": "CVS",
+    "what": "adopts the receipt meme made about it"
+   },
+   {
+    "date": "2026-12-23",
+    "brand": "Hershey",
+    "what": "co-markets HBO's Harry Potter series"
+   },
+   {
+    "date": "2026-12-25",
+    "brand": "Chase",
+    "what": "recasts Jalen Brunson's celebration"
+   }
+  ],
+  "reading": "Four brands in four days, and not one of them built the thing it borrowed. Rented equity works because someone else already proved it. Expect Q1 briefs to fight over the same short list of IP and memes, and expect the brand that passes to look unusually sure of itself."
+ },
+ "substack_prompt": "Write the borrowed-equity post. Open with Chase Freedom handing Jalen Brunson's three-point celebration to Quinta Brunson, then widen out: in four days, CVS adopted the meme made about its receipt, Hershey bought into HBO's Harry Potter universe, and General Mills worked out how to keep nostalgic marketing fresh. Nobody built new affection this month. Everybody rented it. The angle: borrowing is cheap, fast and pre-tested, which is exactly why it stops differentiating the moment a whole category does it. Ask what a brand owns at the end of a year spent borrowing, and which of these moves could only have been made by that specific brand. Timely because 2027 plans get signed in two weeks, and find an IP is about to be the laziest line in every deck.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 0,
+   "adweek": 1,
+   "page_scans": 2
+  },
+  "made_cut": 7
+ }
+}
