@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-27",
+ "edition": 145,
+ "read_time_min": 5,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Heritage defense",
+    "hot": false
+   },
+   {
+    "label": "Borrowed equity",
+    "hot": true
+   },
+   {
+    "label": "Before and after",
+    "hot": false
+   }
+  ],
+  "headline": "American Optical Redraws the One Thing It Already Owns",
+  "summary": "Helms Workshop's new logo and identity for American Optical landed on Brand New as a Spotted post: before, after, thirteen comments, no fanfare. Which is roughly the point. December's loudest brand moves were all rentals -- a meme adopted, a wizard franchise co-marketed, somebody else's three-point celebration recast -- and here is a heritage eyewear name quietly sharpening a mark it already has. Nobody licensed anything. Nobody cast a comedian. It pulled a fraction of the attention last week's big cloud rebrand did, and it is the more useful case study, because this is the version of the job most brands actually have.",
+  "why_it_matters": "Borrowed equity is cheap and pre-tested, which is why four brands reached for it in four days. The bill arrives later: nothing you rented is still yours in Q2. Redrawing a mark you own is the opposite trade, slow and unglamorous, and the only asset a competitor cannot also license.",
+  "take_starter": "Which asset in your brand's archive deserves a redraw rather than a relaunch?",
+  "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_american_optical_by_helms_workshop.php",
+  "brands": [
+   "American Optical",
+   "Helms Workshop"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Red River Park Swings at a From-Scratch Identity",
+   "summary": "A Studio That Works got the full Reviewed treatment for Red River Park, tagged New rather than a refresh, filed under Sweet Home Run Alabama.",
+   "chip": {
+    "label": "Ground-up identity",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_red_river_park_by_a_studio_that_works.php",
+   "brands": [
+    "Red River Park",
+    "A Studio That Works"
+   ]
+  },
+  {
+   "headline": "The Fox of Wall Street Reports for Duty",
+   "summary": "WeWantMore's identity for YES, or Young Early Starters, went up under Noted with that headline, which sets a high bar for whatever is in the mark.",
+   "chip": {
+    "label": "New brand character",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_yes_young_early_starters_by_wewantmore.php",
+   "brands": [
+    "Young Early Starters",
+    "WeWantMore"
+   ]
+  },
+  {
+   "headline": "The Best Friday Likes of 2026, Collected",
+   "summary": "Part four of Brand New's year-end series rounds up the Friday Likes, which is where the small-studio work that never gets a press release lives.",
+   "chip": {
+    "label": "Year-end audit",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_4_the_best_friday_likes_2026.php#respond",
+   "brands": [
+    "Brand New"
+   ]
+  },
+  {
+   "headline": "Mont Sutton Gets a Quiet Redraw",
+   "summary": "Agence Oasis's before-and-after for Mont Sutton slipped in as a Spotted with two comments, which is about what a careful refresh earns.",
+   "chip": {
+    "label": "Destination refresh",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_mont_sutton_by_agence_oasis.php",
+   "brands": [
+    "Mont Sutton",
+    "Agence Oasis"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Giphy Pays to Argue the GIF Still Counts",
+   "summary": "A sponsored white paper on Marketing Brew makes the case that the most human thing on the internet might be a GIF. Format defense, bought.",
+   "chip": {
+    "label": "Format defense",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/giphy/the-most-human-thing-on-the-internet-might-be-a-gif",
+   "brands": [
+    "Giphy",
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Audio Rewrites Its Own Rules, With a Sponsor Tag",
+   "summary": "Audacy's resource on tapping the power of the pod sits in the same slot, making two channel owners funding their own relevance in one week.",
+   "chip": {
+    "label": "Channel defense",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/audacy-audios-new-rules",
+   "brands": [
+    "Audacy",
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Attribution Books a Room for March",
+   "summary": "Marketing Brew's Data and Attribution Summit lands March 4 at 45 Rockefeller Plaza, which tells you where the 2027 budget argument is being held.",
+   "chip": {
+    "label": "Measurement spend",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/events/data-and-attribution-summit-2027",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Borrowed Equity",
+  "tracks": "Brands renting affection somebody else built: licensed universes, old IP, memes made about them, an athlete's gesture. The move is recasting recognition rather than creating it.",
+  "tally": [
+   {
+    "date": "2026-12-22",
+    "brand": "General Mills",
+    "what": "keeping nostalgic marketing fresh"
+   },
+   {
+    "date": "2026-12-22",
+    "brand": "CVS",
+    "what": "adopts the receipt meme made about it"
+   },
+   {
+    "date": "2026-12-23",
+    "brand": "Hershey",
+    "what": "co-markets HBO's Harry Potter series"
+   },
+   {
+    "date": "2026-12-25",
+    "brand": "Chase",
+    "what": "recasts Jalen Brunson's celebration"
+   }
+  ],
+  "reading": "Four brands in four days, then the trade went dark for the holidays. Borrowing did not stop, it just stopped being announced. Expect January to reopen with a licensing deal rather than a brand idea, and watch which brand wins by pointing at something it already owns."
+ },
+ "substack_prompt": "Write the owned-equity counterpunch. Start with Helms Workshop's quiet redraw of American Optical: a before-and-after, thirteen comments, no licensing deal attached. Put it next to December's actual highlight reel, a meme adopted, a wizard franchise co-marketed, a celebration borrowed, and ask what separates a brand that defends an asset from one that rents one. Second act is the register: Giphy and Audacy both paid for research arguing their format still matters, which is what defending equity looks like when you are not sure you have any. Angle: an audit, not a manifesto. Pick three assets your brand owns outright, name the one a competitor could license tomorrow, and cut the rest. Timely because 2027 plans get signed in two weeks and the trade is quiet enough that nobody will notice you thinking.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 0,
+   "adweek": 0,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}

@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-26",
- "count": 143,
+ "latest": "2026-12-27",
+ "count": 144,
  "editions": [
+  {
+   "date": "2026-12-27",
+   "edition": 145,
+   "headline": "American Optical Redraws the One Thing It Already Owns",
+   "chips": [
+    {
+     "label": "Heritage defense",
+     "hot": false
+    },
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Before and after",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "edition": 144,
@@ -2721,6 +2740,164 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-27",
+   "date_label": "Dec 27, 2026",
+   "edition": 145,
+   "section": "The Big One",
+   "headline": "American Optical Redraws the One Thing It Already Owns",
+   "summary": "Helms Workshop's new logo and identity for American Optical landed on Brand New as a Spotted post: before, after, thirteen comments, no fanfare. Which is roughly the point. December's loudest brand moves were all rentals -- a meme adopted, a wizard franchise co-marketed, somebody else's three-point celebration recast -- and here is a heritage eyewear name quietly sharpening a mark it already has. Nobody licensed anything. Nobody cast a comedian. It pulled a fraction of the attention last week's big cloud rebrand did, and it is the more useful case study, because this is the version of the job most brands actually have.",
+   "brands": [
+    "American Optical",
+    "Helms Workshop"
+   ],
+   "chips": [
+    {
+     "label": "Heritage defense",
+     "hot": false
+    },
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Before and after",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_american_optical_by_helms_workshop.php"
+  },
+  {
+   "date": "2026-12-27",
+   "date_label": "Dec 27, 2026",
+   "edition": 145,
+   "section": "Fresh on the Shelf",
+   "headline": "Red River Park Swings at a From-Scratch Identity",
+   "summary": "A Studio That Works got the full Reviewed treatment for Red River Park, tagged New rather than a refresh, filed under Sweet Home Run Alabama.",
+   "brands": [
+    "Red River Park",
+    "A Studio That Works"
+   ],
+   "chips": [
+    {
+     "label": "Ground-up identity",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_red_river_park_by_a_studio_that_works.php"
+  },
+  {
+   "date": "2026-12-27",
+   "date_label": "Dec 27, 2026",
+   "edition": 145,
+   "section": "Fresh on the Shelf",
+   "headline": "The Fox of Wall Street Reports for Duty",
+   "summary": "WeWantMore's identity for YES, or Young Early Starters, went up under Noted with that headline, which sets a high bar for whatever is in the mark.",
+   "brands": [
+    "Young Early Starters",
+    "WeWantMore"
+   ],
+   "chips": [
+    {
+     "label": "New brand character",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_yes_young_early_starters_by_wewantmore.php"
+  },
+  {
+   "date": "2026-12-27",
+   "date_label": "Dec 27, 2026",
+   "edition": 145,
+   "section": "Fresh on the Shelf",
+   "headline": "The Best Friday Likes of 2026, Collected",
+   "summary": "Part four of Brand New's year-end series rounds up the Friday Likes, which is where the small-studio work that never gets a press release lives.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Year-end audit",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_4_the_best_friday_likes_2026.php#respond"
+  },
+  {
+   "date": "2026-12-27",
+   "date_label": "Dec 27, 2026",
+   "edition": 145,
+   "section": "Fresh on the Shelf",
+   "headline": "Mont Sutton Gets a Quiet Redraw",
+   "summary": "Agence Oasis's before-and-after for Mont Sutton slipped in as a Spotted with two comments, which is about what a careful refresh earns.",
+   "brands": [
+    "Mont Sutton",
+    "Agence Oasis"
+   ],
+   "chips": [
+    {
+     "label": "Destination refresh",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_mont_sutton_by_agence_oasis.php"
+  },
+  {
+   "date": "2026-12-27",
+   "date_label": "Dec 27, 2026",
+   "edition": 145,
+   "section": "At the Register",
+   "headline": "Giphy Pays to Argue the GIF Still Counts",
+   "summary": "A sponsored white paper on Marketing Brew makes the case that the most human thing on the internet might be a GIF. Format defense, bought.",
+   "brands": [
+    "Giphy",
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Format defense",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/giphy/the-most-human-thing-on-the-internet-might-be-a-gif"
+  },
+  {
+   "date": "2026-12-27",
+   "date_label": "Dec 27, 2026",
+   "edition": 145,
+   "section": "At the Register",
+   "headline": "Audio Rewrites Its Own Rules, With a Sponsor Tag",
+   "summary": "Audacy's resource on tapping the power of the pod sits in the same slot, making two channel owners funding their own relevance in one week.",
+   "brands": [
+    "Audacy",
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Channel defense",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/audacy-audios-new-rules"
+  },
+  {
+   "date": "2026-12-27",
+   "date_label": "Dec 27, 2026",
+   "edition": 145,
+   "section": "At the Register",
+   "headline": "Attribution Books a Room for March",
+   "summary": "Marketing Brew's Data and Attribution Summit lands March 4 at 45 Rockefeller Plaza, which tells you where the 2027 budget argument is being held.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Measurement spend",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/events/data-and-attribution-summit-2027"
+  },
   {
    "date": "2026-12-26",
    "date_label": "Dec 26, 2026",
