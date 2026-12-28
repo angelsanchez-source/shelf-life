@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-27",
- "count": 144,
+ "latest": "2026-12-28",
+ "count": 145,
  "editions": [
+  {
+   "date": "2026-12-28",
+   "edition": 146,
+   "headline": "The Muppets Did Not Just Wander Into Your Holiday Ad",
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Nostalgia play",
+     "hot": false
+    },
+    {
+     "label": "Licensing mechanics",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "edition": 145,
@@ -2740,6 +2759,160 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-28",
+   "date_label": "Dec 28, 2026",
+   "edition": 146,
+   "section": "The Big One",
+   "headline": "The Muppets Did Not Just Wander Into Your Holiday Ad",
+   "summary": "Marketing Brew's lead brand strategy piece this week is not a campaign, it is a how-to: the actual mechanics of building a holiday ad around an old show or movie. This year's batch leaned on The Muppet Christmas Carol, Friends and Ferris Bueller's Day Off, and the story walks through how those deals come together rather than just admiring the finished spot. That is the useful version. Every trade spent December cataloguing nostalgia plays and almost nobody showed the rights conversation, the lead time, or how many people have to say yes before a beloved puppet can sell you a sweater.",
+   "brands": [
+    "Walmart",
+    "Quince",
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Nostalgia play",
+     "hot": false
+    },
+    {
+     "label": "Licensing mechanics",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/nostalgic-ip-holiday-ads-strategy-walmart-quince-home-away"
+  },
+  {
+   "date": "2026-12-28",
+   "date_label": "Dec 28, 2026",
+   "edition": 146,
+   "section": "Fresh on the Shelf",
+   "headline": "Netflix Scores The Body With Other People's Memories",
+   "summary": "Marketing Brew goes inside the campaign for The Body, where the strategy was nostalgia plus needle drops. Borrowed equity, this time with a soundtrack.",
+   "brands": [
+    "Netflix"
+   ],
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music"
+  },
+  {
+   "date": "2026-12-28",
+   "date_label": "Dec 28, 2026",
+   "edition": 146,
+   "section": "Fresh on the Shelf",
+   "headline": "The Brandwagon Gets Named Out Loud",
+   "summary": "Executives told Marketing Brew that fake content and jumping on the brandwagon were 2026's most overhyped strategies. The year's favorite move, panned by the people running it.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Brandwagon backlash",
+     "hot": true
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026"
+  },
+  {
+   "date": "2026-12-28",
+   "date_label": "Dec 28, 2026",
+   "edition": 146,
+   "section": "Fresh on the Shelf",
+   "headline": "Brand New Hands Out Trophies to the Mascots",
+   "summary": "Part five of the year-end series sorts the best icons, monograms, wordmarks and mascots, which is as close as design press gets to a character audit.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Character audit",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_5_the_best_in_icons_monograms_wordmarks_and_mascots_2026.php"
+  },
+  {
+   "date": "2026-12-28",
+   "date_label": "Dec 28, 2026",
+   "edition": 146,
+   "section": "Fresh on the Shelf",
+   "headline": "Somebody Else Is Counting the Trends Too",
+   "summary": "Part two of the year in review catalogues 2026's recurring identity trends, filed while regular publishing stays dark until January 4.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Pattern audit",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_2_recurring_trends_2026.php#respond"
+  },
+  {
+   "date": "2026-12-28",
+   "date_label": "Dec 28, 2026",
+   "edition": 146,
+   "section": "At the Register",
+   "headline": "Flat Budget, Longer Job Description",
+   "summary": "Marketing Brew's State of the CMO reads the squeeze: AI raises expectations and responsibilities while budgets stay largely flat. Same money, more jobs.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Budget squeeze",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/the-state-of-the-cmo"
+  },
+  {
+   "date": "2026-12-28",
+   "date_label": "Dec 28, 2026",
+   "edition": 146,
+   "section": "At the Register",
+   "headline": "Agentic Shopping Was a Rounding Error",
+   "summary": "A tiny slice of 2026 sales actually came through agents. The only live question is how much bigger 2027 makes that number.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Channel bet",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption"
+  },
+  {
+   "date": "2026-12-28",
+   "date_label": "Dec 28, 2026",
+   "edition": 146,
+   "section": "At the Register",
+   "headline": "The Pop-Up Gets a Field Manual",
+   "summary": "A deep dive on how to actually pull off a brand pop-up, which is the cheapest way left to rent a storefront for a weekend.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Physical retail play",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/how-to-pull-off-a-brand-pop-up"
+  },
   {
    "date": "2026-12-27",
    "date_label": "Dec 27, 2026",

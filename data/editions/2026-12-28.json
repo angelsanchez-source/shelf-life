@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-28",
+ "edition": 146,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "Borrowed equity",
+    "hot": true
+   },
+   {
+    "label": "Nostalgia play",
+    "hot": false
+   },
+   {
+    "label": "Licensing mechanics",
+    "hot": false
+   }
+  ],
+  "headline": "The Muppets Did Not Just Wander Into Your Holiday Ad",
+  "summary": "Marketing Brew's lead brand strategy piece this week is not a campaign, it is a how-to: the actual mechanics of building a holiday ad around an old show or movie. This year's batch leaned on The Muppet Christmas Carol, Friends and Ferris Bueller's Day Off, and the story walks through how those deals come together rather than just admiring the finished spot. That is the useful version. Every trade spent December cataloguing nostalgia plays and almost nobody showed the rights conversation, the lead time, or how many people have to say yes before a beloved puppet can sell you a sweater.",
+  "why_it_matters": "Borrowed equity was December's default move, and now the path is visible: getting to licensed nostalgia is a known, repeatable process. When a play becomes a process it stops being a differentiator and turns into table stakes, which means the 2027 advantage belongs to whoever is building recognition instead of renting it.",
+  "take_starter": "If licensing nostalgia is now a repeatable process, what does your brand own that nobody else can rent?",
+  "url": "https://www.marketingbrew.com/stories/nostalgic-ip-holiday-ads-strategy-walmart-quince-home-away",
+  "brands": [
+   "Walmart",
+   "Quince",
+   "Marketing Brew"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Netflix Scores The Body With Other People's Memories",
+   "summary": "Marketing Brew goes inside the campaign for The Body, where the strategy was nostalgia plus needle drops. Borrowed equity, this time with a soundtrack.",
+   "chip": {
+    "label": "Borrowed equity",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music",
+   "brands": [
+    "Netflix"
+   ]
+  },
+  {
+   "headline": "The Brandwagon Gets Named Out Loud",
+   "summary": "Executives told Marketing Brew that fake content and jumping on the brandwagon were 2026's most overhyped strategies. The year's favorite move, panned by the people running it.",
+   "chip": {
+    "label": "Brandwagon backlash",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Brand New Hands Out Trophies to the Mascots",
+   "summary": "Part five of the year-end series sorts the best icons, monograms, wordmarks and mascots, which is as close as design press gets to a character audit.",
+   "chip": {
+    "label": "Character audit",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_5_the_best_in_icons_monograms_wordmarks_and_mascots_2026.php",
+   "brands": [
+    "Brand New"
+   ]
+  },
+  {
+   "headline": "Somebody Else Is Counting the Trends Too",
+   "summary": "Part two of the year in review catalogues 2026's recurring identity trends, filed while regular publishing stays dark until January 4.",
+   "chip": {
+    "label": "Pattern audit",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_2_recurring_trends_2026.php#respond",
+   "brands": [
+    "Brand New"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "Flat Budget, Longer Job Description",
+   "summary": "Marketing Brew's State of the CMO reads the squeeze: AI raises expectations and responsibilities while budgets stay largely flat. Same money, more jobs.",
+   "chip": {
+    "label": "Budget squeeze",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/the-state-of-the-cmo",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "Agentic Shopping Was a Rounding Error",
+   "summary": "A tiny slice of 2026 sales actually came through agents. The only live question is how much bigger 2027 makes that number.",
+   "chip": {
+    "label": "Channel bet",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "The Pop-Up Gets a Field Manual",
+   "summary": "A deep dive on how to actually pull off a brand pop-up, which is the cheapest way left to rent a storefront for a weekend.",
+   "chip": {
+    "label": "Physical retail play",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/resources/how-to-pull-off-a-brand-pop-up",
+   "brands": [
+    "Marketing Brew"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Borrowed Equity",
+  "tracks": "Brands renting affection somebody else built: licensed universes, old IP, memes made about them, an athlete's gesture. The move is recasting recognition rather than creating it.",
+  "tally": [
+   {
+    "date": "2026-12-22",
+    "brand": "General Mills",
+    "what": "keeping nostalgic marketing fresh"
+   },
+   {
+    "date": "2026-12-22",
+    "brand": "CVS",
+    "what": "adopts the receipt meme made about it"
+   },
+   {
+    "date": "2026-12-23",
+    "brand": "Hershey",
+    "what": "co-markets HBO's Harry Potter series"
+   },
+   {
+    "date": "2026-12-25",
+    "brand": "Chase",
+    "what": "recasts Jalen Brunson's celebration"
+   },
+   {
+    "date": "2026-12-28",
+    "brand": "Netflix",
+    "what": "nostalgia and needle drops for The Body"
+   }
+  ],
+  "reading": "Five brands in seven days, and now the trade is publishing the instruction manual. Borrowed equity has graduated from tactic to process, which is usually the moment it stops paying. Expect January's first big campaign to lean on a license, and the first interesting one to refuse."
+ },
+ "substack_prompt": "Write the licensing supply chain post. Marketing Brew just showed the mechanics behind this year's nostalgic holiday ads, the ones built on The Muppet Christmas Carol, Friends and Ferris Bueller's Day Off, and the reveal is that it is a process, not a stroke of genius. Put that next to executives in the same publication calling jumping on the brandwagon the year's most overhyped strategy, and you have a contradiction worth 900 words: the industry has operationalized a move it already says it is tired of. Angle: treat borrowed IP as a supply chain. Who approves it, what it costs in months, and what happens when every competitor can source the same childhood. Timely because 2027 briefs get signed in two weeks and January's licensing announcements are already sitting in legal.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 0,
+   "adweek": 0,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}
