@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-29",
+ "edition": 147,
+ "read_time_min": 6,
+ "big_one": {
+  "chips": [
+   {
+    "label": "AI limits",
+    "hot": false
+   },
+   {
+    "label": "Craft defense",
+    "hot": false
+   },
+   {
+    "label": "Year-end audit",
+    "hot": false
+   }
+  ],
+  "headline": "Turns Out AI Does Not Get the Joke",
+  "summary": "Marketing Brew asked marketers where AI was least useful in 2026 and the answers came back unusually specific: punchlines, slide decks, human connection. The companion piece, on where AI actually earned its keep, lands on dynamic personalization and pressure-testing ideas. Read them side by side and you get the year's real settlement. AI took volume, variants and the first draft of the argument. It did not take humor, persuasion, or the room. After twelve months of every brand announcing an AI stack, the most useful output is a fence line drawn by practitioners instead of vendors, and it sits almost exactly where brand craft lives.",
+  "why_it_matters": "The year-long fear was that AI commoditizes brand craft. The actual division of labor is narrower and far more workable: machines get scale and iteration, humans keep taste, humor and judgment. That makes distinctiveness the scarce input again, right as 2027 budgets and scopes are being signed.",
+  "take_starter": "Which parts of your brand's voice would you refuse to hand to a model, and can you defend that line with anything other than instinct?",
+  "url": "https://www.marketingbrew.com/stories/AI-least-useful-to-marketers-in-2026",
+  "brands": [
+   "Marketing Brew"
+  ]
+ },
+ "fresh": [
+  {
+   "headline": "Teach the Machine Your Brand Before It Teaches You",
+   "summary": "Adweek's podcast with Ollie's Allison Stadd flips the usual order of operations: AI should learn your brand before your brand learns AI.",
+   "chip": {
+    "label": "Brand-first AI",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/brand-marketing/keep-the-messy-middle-human-ft-ollies-allison-stadd/",
+   "brands": [
+    "Ollie",
+    "Adweek"
+   ]
+  },
+  {
+   "headline": "2026's Most Overlooked Strategy Was Talking to People",
+   "summary": "Executives told Marketing Brew the year's underrated moves were talking to customers and embracing imperfection. The cheapest plays, naturally, got the least credit.",
+   "chip": {
+    "label": "Back to basics",
+    "hot": false
+   },
+   "url": "https://www.marketingbrew.com/stories/overlooked-marketing-trends-2026",
+   "brands": [
+    "Marketing Brew"
+   ]
+  },
+  {
+   "headline": "The Year's Best Identities Came With Their Own Alphabet",
+   "summary": "Part six of Brand New's year in review sorts the best proprietary type and typography, which is the most ownable asset on the whole list.",
+   "chip": {
+    "label": "Owned asset",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_6_the_best_in_proprietary_type_and_use_of_typography_2026.php",
+   "brands": [
+    "Brand New"
+   ]
+  },
+  {
+   "headline": "Brand New Also Publishes a Naughty List",
+   "summary": "Part three collects the year's most not great identity work, which is the rarer and more instructive half of any year-end roundup.",
+   "chip": {
+    "label": "Rebrand autopsy",
+    "hot": false
+   },
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_3_the_most_not_great_2026.php#respond",
+   "brands": [
+    "Brand New"
+   ]
+  }
+ ],
+ "register": [
+  {
+   "headline": "NBCUniversal Will Sell You a Seat Next to the Moment",
+   "summary": "Marketing Brew reports NBCUniversal wants advertisers riding shotgun with viral moments, which productizes adjacency to culture somebody else made.",
+   "chip": {
+    "label": "Borrowed equity",
+    "hot": true
+   },
+   "url": "https://www.marketingbrew.com/stories/nbcuniversal-viral-moments-youtube-tiktok-contextual-targeting",
+   "brands": [
+    "NBCUniversal"
+   ]
+  },
+  {
+   "headline": "The Agency Deals That Actually Moved the Board",
+   "summary": "Adweek's list of 2026's seven consequential agency deals runs from a Publicis data play to a creator economy land grab. Follow the buying, find the bet.",
+   "chip": {
+    "label": "Consolidation",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/agencies/7-agency-deals-that-mattered-in-2026/",
+   "brands": [
+    "Publicis",
+    "Adweek"
+   ]
+  },
+  {
+   "headline": "Agents Moved Into the Cart, and Amazon Set the Terms",
+   "summary": "Adweek traces the year agents came for ad buying and shopping, including Amazon opening its ad stack while locking Meta's Muse out of its store.",
+   "chip": {
+    "label": "Channel shift",
+    "hot": false
+   },
+   "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
+   "brands": [
+    "Amazon",
+    "Meta",
+    "Adweek"
+   ]
+  }
+ ],
+ "pattern": {
+  "name": "Borrowed Equity",
+  "tracks": "Brands renting affection somebody else built: licensed universes, old IP, memes made about them, an athlete's gesture. The move is recasting recognition rather than creating it.",
+  "tally": [
+   {
+    "date": "2026-12-18",
+    "brand": "NBCUniversal",
+    "what": "sells adjacency to viral moments"
+   },
+   {
+    "date": "2026-12-22",
+    "brand": "General Mills",
+    "what": "keeping nostalgic marketing fresh"
+   },
+   {
+    "date": "2026-12-22",
+    "brand": "CVS",
+    "what": "adopts the receipt meme made about it"
+   },
+   {
+    "date": "2026-12-23",
+    "brand": "Hershey",
+    "what": "co-markets HBO's Harry Potter series"
+   },
+   {
+    "date": "2026-12-25",
+    "brand": "Chase",
+    "what": "recasts Jalen Brunson's celebration"
+   },
+   {
+    "date": "2026-12-28",
+    "brand": "Netflix",
+    "what": "nostalgia and needle drops for The Body"
+   }
+  ],
+  "reading": "Six moves in under two weeks, and now a network is selling proximity to moments it did not make either. The counterweight finally showed up this week: proprietary type, teaching AI your own brand, talking to actual customers. January splits the field into renters and owners."
+ },
+ "substack_prompt": "Write the post about what you will not hand to the model. Angle: pair Marketing Brew's list of where AI was least useful in 2026 - punchlines, slide decks, human connection - with Allison Stadd telling Adweek that AI should learn your brand before your brand learns AI. The thesis is that 2026 quietly settled the division of labor. AI gets volume, variants and the first draft; humor, taste and the client room stay human. Then make it operational for a brand team: name the three outputs you would never ship model-first, and state the evidence that would change your mind. Timely because 2027 scopes and agency briefs get signed in the next two weeks, and 'AI-enabled' is about to appear in every one of them with no definition attached.",
+ "footer": {
+  "time_et": "05:00",
+  "counts": {
+   "marketingdive": 0,
+   "adweek": 6,
+   "page_scans": 2
+  },
+  "made_cut": 8
+ }
+}
