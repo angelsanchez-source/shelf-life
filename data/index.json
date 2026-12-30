@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-29",
- "count": 146,
+ "latest": "2026-12-30",
+ "count": 147,
  "editions": [
+  {
+   "date": "2026-12-30",
+   "edition": 148,
+   "headline": "Sweetgreen Hired Taste to Explain a Salad",
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Celeb casting",
+     "hot": false
+    },
+    {
+     "label": "Customization",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "edition": 147,
@@ -2778,6 +2797,160 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "edition": 148,
+   "section": "The Big One",
+   "headline": "Sweetgreen Hired Taste to Explain a Salad",
+   "summary": "Sweetgreen is stepping up customization and chose two names from music and fashion, Tinashe and Law Roach, to carry the message. Chief Commercial Officer Zipporah Allen tells Marketing Dive the tie-ups are an opportunity to broaden awareness with younger audiences, which is the polite version of a sharper idea: the bowl is a styling exercise now. The casting is the strategy. Build-your-own is a feature every fast casual chain already sells, usually as a list of toppings and a price. Sweetgreen is instead borrowing a ready-made vocabulary for personal taste and letting the partners do the explaining.",
+   "brands": [
+    "Sweetgreen",
+    "Marketing Dive"
+   ],
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Celeb casting",
+     "hot": false
+    },
+    {
+     "label": "Customization",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/"
+  },
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "edition": 148,
+   "section": "Fresh on the Shelf",
+   "headline": "The Mascot Ledger for 2026 Is Open",
+   "summary": "Brand New's part five sorts the year's best icons, monograms, wordmarks and mascots. The character column is the one worth reading twice.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Brand character audit",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_5_the_best_in_icons_monograms_wordmarks_and_mascots_2026.php#respond"
+  },
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "edition": 148,
+   "section": "Fresh on the Shelf",
+   "headline": "Nobody Remembers a Logo, They Remember the Trim",
+   "summary": "Part seven collects the best supporting identity elements of 2026, the patterns and props that do the recognition work the logo gets credit for.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "System over logo",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_7_the_best_in_supporting_identity_elements_2026.php"
+  },
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "edition": 148,
+   "section": "Fresh on the Shelf",
+   "headline": "Brand New Named the Copycats Out Loud",
+   "summary": "Part two of the year in review is the recurring trends list, which is the fastest way to find out whether your next identity already exists.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Trend taxonomy",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_2_recurring_trends_2026.php#respond"
+  },
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "edition": 148,
+   "section": "Fresh on the Shelf",
+   "headline": "The Brandwagon Made the Overhyped List",
+   "summary": "Executives told Marketing Brew that 2026's most overhyped plays were fake content and jumping on the brandwagon. Both are cheap and both are visible.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Hype autopsy",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026"
+  },
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "edition": 148,
+   "section": "At the Register",
+   "headline": "Creators Stopped Being a Line Item",
+   "summary": "Adweek's year in review on the creator economy runs from MrBeast's 500 million subscribers to a record run of agency deals. The channel became the business.",
+   "brands": [
+    "MrBeast",
+    "Adweek"
+   ],
+   "chips": [
+    {
+     "label": "Power shift",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/media/creators-became-media-business-adweek-coverage-2026/"
+  },
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "edition": 148,
+   "section": "At the Register",
+   "headline": "Agentic Shopping Is Still a Rounding Error",
+   "summary": "Marketing Brew puts agentic shopping at a tiny share of 2026 sales and asks how big it gets in 2027. Useful number to keep in your back pocket.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Channel watch",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption"
+  },
+  {
+   "date": "2026-12-30",
+   "date_label": "Dec 30, 2026",
+   "edition": 148,
+   "section": "At the Register",
+   "headline": "Thirteen Execs, One Hedge About AI and TV",
+   "summary": "Adweek asks where AI takes television in 2027 and gets efficiency, a few viewer-friendly promises, and plenty of doubt in the same breath.",
+   "brands": [
+    "Adweek"
+   ],
+   "chips": [
+    {
+     "label": "Efficiency bet",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/convergent-tv/how-experts-see-ai-reshaping-the-tv-industry-in-2027/"
+  },
   {
    "date": "2026-12-29",
    "date_label": "Dec 29, 2026",
