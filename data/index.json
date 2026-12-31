@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-30",
- "count": 147,
+ "latest": "2026-12-31",
+ "count": 148,
  "editions": [
+  {
+   "date": "2026-12-31",
+   "edition": 149,
+   "headline": "The Rebrand Is a Film Now",
+   "chips": [
+    {
+     "label": "Rebrand",
+     "hot": false
+    },
+    {
+     "label": "Launch film",
+     "hot": false
+    },
+    {
+     "label": "Motion identity",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "edition": 148,
@@ -2797,6 +2816,164 @@
   }
  ],
  "stories": [
+  {
+   "date": "2026-12-31",
+   "date_label": "Dec 31, 2026",
+   "edition": 149,
+   "section": "The Big One",
+   "headline": "The Rebrand Is a Film Now",
+   "summary": "Brand New closed its ten-part year in review with part eight, and the category list is the actual story. Logo evolutions get their own ranking. So do logo animations. So do introduction videos, the launch films studios now cut to explain a new identity before anyone has seen it in the wild. The deliverable used to be a mark and a guidelines document. This year the work being judged includes how the thing moves and how it was announced. The same post ranks the most posted firms and the best post titles, which is its own quiet scoreboard of who got loud in 2026.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Rebrand",
+     "hot": false
+    },
+    {
+     "label": "Launch film",
+     "hot": false
+    },
+    {
+     "label": "Motion identity",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_8_the_best_in_logo_evolutions_logo_animations_introduction_videos_most_posted_firms_and_post_titles_2026.php"
+  },
+  {
+   "date": "2026-12-31",
+   "date_label": "Dec 31, 2026",
+   "edition": 149,
+   "section": "Fresh on the Shelf",
+   "headline": "The Most Notable List Is the Only Scoreboard Anyone Reads",
+   "summary": "Part one of the year in review names 2026's most notable identity work. If your category made it, your January deck already has its benchmark.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Year-end scoreboard",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_1_the_most_notable_2026.php#respond"
+  },
+  {
+   "date": "2026-12-31",
+   "date_label": "Dec 31, 2026",
+   "edition": 149,
+   "section": "Fresh on the Shelf",
+   "headline": "And Now, the Not Great",
+   "summary": "Part three collects the year's misfires. Worth reading before you sign off on a 2027 identity, rather than after everyone else has.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Public critique",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_3_the_most_not_great_2026.php#respond"
+  },
+  {
+   "date": "2026-12-31",
+   "date_label": "Dec 31, 2026",
+   "edition": 149,
+   "section": "Fresh on the Shelf",
+   "headline": "Custom Type Was the Year's Quietest Moat",
+   "summary": "Part six ranks the best proprietary type and typography of 2026, which is the one identity asset a competitor cannot simply go download.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Owned asset",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_6_the_best_in_proprietary_type_and_use_of_typography_2026.php#respond"
+  },
+  {
+   "date": "2026-12-31",
+   "date_label": "Dec 31, 2026",
+   "edition": 149,
+   "section": "Fresh on the Shelf",
+   "headline": "The Most Overlooked Play of 2026 Was Talking to People",
+   "summary": "Executives told Marketing Brew the year's most underrated strategies were talking to customers and embracing imperfection. Cheapest research line any CMO will ever approve.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Back to basics",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/overlooked-marketing-trends-2026"
+  },
+  {
+   "date": "2026-12-31",
+   "date_label": "Dec 31, 2026",
+   "edition": 149,
+   "section": "At the Register",
+   "headline": "Trade Dollars Just Became Media Dollars",
+   "summary": "Albertsons Media Collective and Razorfish are wiring retail media into merchandising, which means shopper marketing and media are now one budget argument.",
+   "brands": [
+    "Albertsons",
+    "Razorfish",
+    "Adweek"
+   ],
+   "chips": [
+    {
+     "label": "Budget collision",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/"
+  },
+  {
+   "date": "2026-12-31",
+   "date_label": "Dec 31, 2026",
+   "edition": 149,
+   "section": "At the Register",
+   "headline": "The Platforms Moved the Goalposts Again",
+   "summary": "Adweek's month-by-month creator recap runs from the World Cup to consequential changes at TikTok and Instagram, with a dozen-plus execs naming the breakthroughs.",
+   "brands": [
+    "Adweek",
+    "TikTok",
+    "Instagram",
+    "World Cup"
+   ],
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    }
+   ],
+   "url": "https://www.adweek.com/social-marketing/biggest-moments-creator-marketing-2026-month-by-month/"
+  },
+  {
+   "date": "2026-12-31",
+   "date_label": "Dec 31, 2026",
+   "edition": 149,
+   "section": "At the Register",
+   "headline": "Consolidation, Sports Rights, and Netflix Wobbles",
+   "summary": "Adweek's six trends that changed TV in 2026, including layoffs that went beyond merger fallout. Useful context before anyone talks 2027 budgets at you.",
+   "brands": [
+    "Adweek",
+    "Netflix"
+   ],
+   "chips": [
+    {
+     "label": "Consolidation",
+     "hot": false
+    }
+   ],
+   "url": "https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/"
+  },
   {
    "date": "2026-12-30",
    "date_label": "Dec 30, 2026",
