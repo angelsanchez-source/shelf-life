@@ -1,7 +1,26 @@
 {
- "latest": "2026-12-31",
- "count": 148,
+ "latest": "2027-01-01",
+ "count": 149,
  "editions": [
+  {
+   "date": "2027-01-01",
+   "edition": 150,
+   "headline": "Planet Fitness Flunked January, So It Hired the Funny People",
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Stunt hire",
+     "hot": false
+    },
+    {
+     "label": "Post-refresh launch",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "edition": 149,
@@ -2816,6 +2835,160 @@
   }
  ],
  "stories": [
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "edition": 150,
+   "section": "The Big One",
+   "headline": "Planet Fitness Flunked January, So It Hired the Funny People",
+   "summary": "Planet Fitness whiffed on its 2026 New Year's push. For 2027 it is not retooling the offer, it is retooling the delivery: a New Year's campaign built on SNL talent and jokes, arriving right after a brand refresh. Marketing Dive frames the play as doubling down on entertainment and relatability, which is a polite way of saying the gym category's usual January register - shame, transformation, before-and-after - stopped converting on the one weekend of the year when everybody is already predisposed to sign up. Deciding comedy is the proposition rather than the garnish is a positioning move dressed up as a casting choice.",
+   "brands": [
+    "Planet Fitness",
+    "SNL"
+   ],
+   "chips": [
+    {
+     "label": "Borrowed equity",
+     "hot": true
+    },
+    {
+     "label": "Stunt hire",
+     "hot": false
+    },
+    {
+     "label": "Post-refresh launch",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/"
+  },
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "edition": 150,
+   "section": "Fresh on the Shelf",
+   "headline": "The Packaging List Landed, and That One Is Yours",
+   "summary": "Brand New closed its year in review with the best packaging of 2026. The only year-end list a CPG brand manager can actually bring to a shelf review.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Shelf proof",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_9_the_best_in_packaging_2026.php"
+  },
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "edition": 150,
+   "section": "Fresh on the Shelf",
+   "headline": "Mascots Got a Ranking of Their Own",
+   "summary": "Part five of the year in review puts icons, monograms, wordmarks and mascots in one category. Characters are now an identity deliverable, not a campaign accessory.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "New brand character",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_5_the_best_in_icons_monograms_wordmarks_and_mascots_2026.php#respond"
+  },
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "edition": 150,
+   "section": "Fresh on the Shelf",
+   "headline": "Somebody Finally Named the Recurring Trends",
+   "summary": "Part two catalogs what kept showing up in 2026 identity work. Read it as a list of moves that will look dated by summer, because everyone else read it too.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Trend scoreboard",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_2_recurring_trends_2026.php#respond"
+  },
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "edition": 150,
+   "section": "Fresh on the Shelf",
+   "headline": "The Brandwagon Has Been Officially Called Out",
+   "summary": "Executives told Marketing Brew the year's most overhyped plays were fake content and jumping on the brandwagon. Two things that cost real money and buy borrowed relevance.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Brandwagon check",
+     "hot": true
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "edition": 150,
+   "section": "At the Register",
+   "headline": "Agentic Shopping Was a Rounding Error in 2026",
+   "summary": "Marketing Brew puts agentic shopping at a tiny slice of sales last year and asks how big 2027 gets. Small number, but it is a new shelf nobody owns yet.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Channel land grab",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption"
+  },
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "edition": 150,
+   "section": "At the Register",
+   "headline": "Somebody Has to Pay for the Content the Models Eat",
+   "summary": "The push for content compensation in the AI era is now a live negotiation between brands, creators and publishers. Translation: a new line item is coming.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Rights repricing",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ai-agentic-content-compensation-brands-creators-publishers"
+  },
+  {
+   "date": "2027-01-01",
+   "date_label": "Jan 1, 2027",
+   "edition": 150,
+   "section": "At the Register",
+   "headline": "Meta Got More Expensive and Nobody Voted on It",
+   "summary": "Buyers are working around higher ad prices on Meta, which means the cheap reach assumption baked into your 2027 plan needs a second look before Q1 closes.",
+   "brands": [
+    "Meta",
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Price squeeze",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/media-buyers-navigating-higher-ad-prices-on-meta"
+  },
   {
    "date": "2026-12-31",
    "date_label": "Dec 31, 2026",
