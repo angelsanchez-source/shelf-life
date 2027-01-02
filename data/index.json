@@ -1,7 +1,26 @@
 {
- "latest": "2027-01-01",
- "count": 149,
+ "latest": "2027-01-02",
+ "count": 150,
  "editions": [
+  {
+   "date": "2027-01-02",
+   "edition": 151,
+   "headline": "Brand New Crowned 2026, and Your Agency Already Screenshotted It",
+   "chips": [
+    {
+     "label": "Year-end scoreboard",
+     "hot": false
+    },
+    {
+     "label": "Identity work",
+     "hot": false
+    },
+    {
+     "label": "Trend forecast",
+     "hot": false
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "edition": 150,
@@ -2835,6 +2854,163 @@
   }
  ],
  "stories": [
+  {
+   "date": "2027-01-02",
+   "date_label": "Jan 2, 2027",
+   "edition": 151,
+   "section": "The Big One",
+   "headline": "Brand New Crowned 2026, and Your Agency Already Screenshotted It",
+   "summary": "Brand New closed its 10-part year in review on January 1 with Part 10: The Best, the capstone ranking of the year's identity work, with regular publishing resuming January 4. The interesting part is the timing. The list lands the same week brand teams come back to their 2027 plans, and it is the closest thing the identity business has to a scoreboard. Whatever it rewarded becomes the reference image in every agency pitch deck for the next six months. A year-end ranking is also a forecast: it tells you which moves are about to get crowded.",
+   "brands": [
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Year-end scoreboard",
+     "hot": false
+    },
+    {
+     "label": "Identity work",
+     "hot": false
+    },
+    {
+     "label": "Trend forecast",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_10_the_best_2026.php"
+  },
+  {
+   "date": "2027-01-02",
+   "date_label": "Jan 2, 2027",
+   "edition": 151,
+   "section": "Fresh on the Shelf",
+   "headline": "Docker Shipped a New Logo Into the Holiday Dead Zone",
+   "summary": "Motto's new Docker logo turned up in Brand New's Spotted column with a before and after. Launching an identity the week everyone logs off is a choice.",
+   "brands": [
+    "Docker",
+    "Motto"
+   ],
+   "chips": [
+    {
+     "label": "Quiet rebrand",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_for_docker_by_motto.php"
+  },
+  {
+   "date": "2027-01-02",
+   "date_label": "Jan 2, 2027",
+   "edition": 151,
+   "section": "Fresh on the Shelf",
+   "headline": "Sphere Redrew the Most Literal Brand in Entertainment",
+   "summary": "Together's new logo and identity for Sphere posted to Brand New with a before and after. When your brand is a shape, every redraw is a high-wire act.",
+   "brands": [
+    "Sphere",
+    "Together"
+   ],
+   "chips": [
+    {
+     "label": "Rebrand",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_sphere_by_together.php"
+  },
+  {
+   "date": "2027-01-02",
+   "date_label": "Jan 2, 2027",
+   "edition": 151,
+   "section": "Fresh on the Shelf",
+   "headline": "The Credit Line Says In-house, and That Is the Story",
+   "summary": "Definely's new logo and identity is credited to In-house and Studio DRAMA. When the brand team shares the byline, the studio is renting the house, not building it.",
+   "brands": [
+    "Definely",
+    "Studio DRAMA"
+   ],
+   "chips": [
+    {
+     "label": "In-house byline",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_definely_by_sam_ratcliffe_and_studio_drama.php"
+  },
+  {
+   "date": "2027-01-02",
+   "date_label": "Jan 2, 2027",
+   "edition": 151,
+   "section": "Fresh on the Shelf",
+   "headline": "Client and Designer, Same Microphone",
+   "summary": "Brand New's podcast puts PORTO ROCHA and PAC NYC in one room to talk through the identity they made together. Rare to hear both sides of an approval.",
+   "brands": [
+    "PAC NYC",
+    "PORTO ROCHA",
+    "Brand New"
+   ],
+   "chips": [
+    {
+     "label": "Process receipts",
+     "hot": false
+    }
+   ],
+   "url": "https://www.underconsideration.com/brandnew/archives/thefollowup/pac_nyc"
+  },
+  {
+   "date": "2027-01-02",
+   "date_label": "Jan 2, 2027",
+   "edition": 151,
+   "section": "At the Register",
+   "headline": "Flat Budgets, Bigger Job Description",
+   "summary": "Marketing Brew's CMO research lands on expectations and responsibilities growing while budgets stay flat. AI is somehow the reason for both halves of that sentence.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Budget squeeze",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/resources/the-state-of-the-cmo"
+  },
+  {
+   "date": "2027-01-02",
+   "date_label": "Jan 2, 2027",
+   "edition": 151,
+   "section": "At the Register",
+   "headline": "Data Centers Discovered Advertising",
+   "summary": "Ad spend on data center messaging is surging ahead of the midterms. A category nobody tracked last year is now a real buyer with real money.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "Category spend surge",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/ad-spend-data-center-messaging-midterm-surge"
+  },
+  {
+   "date": "2027-01-02",
+   "date_label": "Jan 2, 2027",
+   "edition": 151,
+   "section": "At the Register",
+   "headline": "Somebody Is About to Sell You an AI Visibility Dashboard",
+   "summary": "Agencies are working through the AEO platform landscape, per Marketing Brew. Whether the machines mention your brand is becoming a line item with vendors attached.",
+   "brands": [
+    "Marketing Brew"
+   ],
+   "chips": [
+    {
+     "label": "New shelf",
+     "hot": false
+    }
+   ],
+   "url": "https://www.marketingbrew.com/stories/agencies-evaluating-aeo-platforms"
+  },
   {
    "date": "2027-01-01",
    "date_label": "Jan 1, 2027",
